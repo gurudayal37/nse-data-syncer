@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 153162.63,
-      "total_fees_paid": 3433.51,
+      "end_value": 156732.6,
+      "total_fees_paid": 3442.05,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 53.16,
-      "benchmark_return": -2.0,
-      "expectancy": 4.4,
-      "net_return_after_fees": 49.73
+      "total_return": 56.73,
+      "benchmark_return": 0.09,
+      "expectancy": 4.62,
+      "net_return_after_fees": 53.29
     },
     "risk_metrics": {
       "max_drawdown": -9.35,
       "max_drawdown_duration": 2,
-      "sharpe_ratio": 1.56,
-      "calmar_ratio": 6.33,
-      "omega_ratio": 3.14,
-      "sortino_ratio": 4.86
+      "sharpe_ratio": 1.64,
+      "calmar_ratio": 6.77,
+      "omega_ratio": 3.25,
+      "sortino_ratio": 5.1
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -79,11 +79,11 @@
       "win_rate": 63.64,
       "best_trade": 24.57,
       "worst_trade": -9.35,
-      "avg_winning_trade": 10.15,
+      "avg_winning_trade": 10.48,
       "avg_losing_trade": -5.65,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 3.14,
+      "profit_factor": 3.25,
       "total_stock_transactions": 158
     }
   },
@@ -15164,13 +15164,13 @@
   "current_performance": [
     {
       "month": "2026-11",
-      "portfolio_return": 1.68,
-      "benchmark_return": 11.08,
+      "portfolio_return": 4.05,
+      "benchmark_return": 13.44,
       "holdings": [
         {
           "symbol": "STLTECH",
           "return": -16.66,
-          "score": 4.88,
+          "score": 4.89,
           "entry_price": 824.5,
           "stop_triggered": true,
           "stop_type": "close_stop",
@@ -15179,8 +15179,8 @@
         },
         {
           "symbol": "NRL",
-          "return": 7.54,
-          "score": 4.7,
+          "return": 14.52,
+          "score": 4.71,
           "entry_price": 160.0,
           "stop_triggered": false,
           "stop_type": null,
@@ -15189,8 +15189,8 @@
         },
         {
           "symbol": "SBC",
-          "return": 2.95,
-          "score": 4.68,
+          "return": 5.97,
+          "score": 4.69,
           "entry_price": 66.15,
           "stop_triggered": false,
           "stop_type": null,
@@ -15199,8 +15199,8 @@
         },
         {
           "symbol": "SIGMAADV",
-          "return": 4.26,
-          "score": 4.6,
+          "return": 9.47,
+          "score": 4.61,
           "entry_price": 890.6,
           "stop_triggered": false,
           "stop_type": null,
@@ -15209,7 +15209,7 @@
         },
         {
           "symbol": "CUPID",
-          "return": 20.01,
+          "return": 29.39,
           "score": 4.56,
           "entry_price": 324.55,
           "stop_triggered": false,
@@ -15219,8 +15219,8 @@
         },
         {
           "symbol": "BAFNAPH",
-          "return": 24.85,
-          "score": 4.45,
+          "return": 31.09,
+          "score": 4.46,
           "entry_price": 447.9,
           "stop_triggered": false,
           "stop_type": null,
@@ -15230,7 +15230,7 @@
         {
           "symbol": "TBZ",
           "return": -12.43,
-          "score": 4.39,
+          "score": 4.4,
           "entry_price": 607.8,
           "stop_triggered": true,
           "stop_type": "close_stop",
@@ -15239,8 +15239,8 @@
         },
         {
           "symbol": "LAURUSLABS",
-          "return": 4.11,
-          "score": 3.99,
+          "return": 6.99,
+          "score": 4.0,
           "entry_price": 2405.5,
           "stop_triggered": false,
           "stop_type": null,
@@ -15250,7 +15250,7 @@
         {
           "symbol": "BODALCHEM",
           "return": -12.46,
-          "score": 3.72,
+          "score": 3.73,
           "entry_price": 164.52,
           "stop_triggered": true,
           "stop_type": "close_stop",
@@ -15259,8 +15259,8 @@
         },
         {
           "symbol": "SPECTRUM",
-          "return": -6.81,
-          "score": 3.68,
+          "return": -2.23,
+          "score": 3.69,
           "entry_price": 3954.1,
           "stop_triggered": false,
           "stop_type": null,
@@ -15269,7 +15269,7 @@
         },
         {
           "symbol": "SHREEJISPG",
-          "return": 9.53,
+          "return": 9.4,
           "score": 3.59,
           "entry_price": 843.3,
           "stop_triggered": false,
@@ -15280,7 +15280,7 @@
         {
           "symbol": "SHILPAMED",
           "return": -11.59,
-          "score": 3.48,
+          "score": 3.49,
           "entry_price": 955.6,
           "stop_triggered": true,
           "stop_type": "close_stop",
@@ -15289,8 +15289,8 @@
         },
         {
           "symbol": "GCSL",
-          "return": 10.96,
-          "score": 3.41,
+          "return": 11.25,
+          "score": 3.42,
           "entry_price": 767.45,
           "stop_triggered": false,
           "stop_type": null,
@@ -15300,7 +15300,7 @@
         {
           "symbol": "INDSWFTLAB",
           "return": -9.68,
-          "score": 3.35,
+          "score": 3.36,
           "entry_price": 368.2,
           "stop_triggered": true,
           "stop_type": "close_stop",
@@ -15309,8 +15309,8 @@
         },
         {
           "symbol": "RATNAVEER",
-          "return": 10.56,
-          "score": 3.18,
+          "return": 7.73,
+          "score": 3.19,
           "entry_price": 360.25,
           "stop_triggered": false,
           "stop_type": null,
