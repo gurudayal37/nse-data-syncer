@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 127033.46,
-      "total_fees_paid": 2420.88,
+      "end_value": 131017.62,
+      "total_fees_paid": 2428.6,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 27.03,
-      "benchmark_return": -2.0,
-      "expectancy": 2.53,
-      "net_return_after_fees": 24.61
+      "total_return": 31.02,
+      "benchmark_return": 0.09,
+      "expectancy": 2.81,
+      "net_return_after_fees": 28.59
     },
     "risk_metrics": {
       "max_drawdown": -12.53,
       "max_drawdown_duration": 2,
-      "sharpe_ratio": 1.06,
-      "calmar_ratio": 2.38,
-      "omega_ratio": 2.23,
-      "sortino_ratio": 2.06
+      "sharpe_ratio": 1.19,
+      "calmar_ratio": 2.74,
+      "omega_ratio": 2.4,
+      "sortino_ratio": 2.32
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -76,14 +76,14 @@
       "total_trades": 11,
       "total_closed_trades": 10,
       "total_open_trades": 1,
-      "win_rate": 54.55,
+      "win_rate": 63.64,
       "best_trade": 16.32,
       "worst_trade": -12.53,
-      "avg_winning_trade": 8.41,
-      "avg_losing_trade": -4.52,
+      "avg_winning_trade": 7.58,
+      "avg_losing_trade": -5.52,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 2.23,
+      "profit_factor": 2.4,
       "total_stock_transactions": 128
     }
   },
@@ -7964,82 +7964,82 @@
   "current_performance": [
     {
       "month": "2026-11",
-      "portfolio_return": -0.52,
-      "benchmark_return": 11.08,
+      "portfolio_return": 2.6,
+      "benchmark_return": 13.44,
       "holdings": [
         {
           "symbol": "STLTECH",
-          "return": -24.95,
+          "return": -22.01,
           "score": 7.22
         },
         {
           "symbol": "LAURUSLABS",
-          "return": 4.11,
+          "return": 6.99,
           "score": 5.46
         },
         {
           "symbol": "SHILPAMED",
-          "return": -11.44,
+          "return": -6.78,
           "score": 4.34
         },
         {
           "symbol": "HFCL",
-          "return": -25.43,
+          "return": -21.86,
           "score": 3.83
         },
         {
           "symbol": "WELCORP",
-          "return": -1.7,
+          "return": -0.93,
           "score": 3.34
         },
         {
           "symbol": "SANSERA",
-          "return": 15.34,
+          "return": 18.47,
           "score": 3.21
         },
         {
           "symbol": "DIACABS",
-          "return": 5.39,
+          "return": 3.27,
           "score": 3.21
         },
         {
           "symbol": "SKYGOLD",
-          "return": -5.06,
+          "return": -1.22,
           "score": 3.17
         },
         {
           "symbol": "ATHERENERG",
-          "return": 7.54,
+          "return": 14.05,
           "score": 3.06
         },
         {
           "symbol": "DIVISLAB",
-          "return": 18.2,
+          "return": 24.32,
           "score": 2.72
         },
         {
           "symbol": "GLAND",
-          "return": 8.6,
+          "return": 12.04,
           "score": 2.71
         },
         {
           "symbol": "SONACOMS",
-          "return": -1.29,
+          "return": 3.19,
           "score": 2.67
         },
         {
           "symbol": "ACUTAAS",
-          "return": 1.78,
+          "return": 2.03,
           "score": 2.6
         },
         {
           "symbol": "SYRMA",
-          "return": -7.59,
+          "return": -0.89,
           "score": 2.4
         },
         {
           "symbol": "GRWRHITECH",
-          "return": 8.68,
+          "return": 8.3,
           "score": 2.29
         }
       ]
