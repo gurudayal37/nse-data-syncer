@@ -46,45 +46,45 @@
   "current_metrics": {
     "time_metrics": {
       "start": "2026-01",
-      "end": "2026-11",
-      "period": "11 months (0.9 years)"
+      "end": "2026-12",
+      "period": "12 months (1.0 years)"
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 137384.25,
-      "total_fees_paid": 2808.16,
+      "end_value": 138606.97,
+      "total_fees_paid": 2972.55,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 37.38,
-      "benchmark_return": 0.09,
-      "expectancy": 3.43,
-      "net_return_after_fees": 34.58
+      "total_return": 38.61,
+      "benchmark_return": -0.9,
+      "expectancy": 3.22,
+      "net_return_after_fees": 35.63
     },
     "risk_metrics": {
       "max_drawdown": -10.93,
-      "max_drawdown_duration": 2,
-      "sharpe_ratio": 1.17,
-      "calmar_ratio": 3.79,
-      "omega_ratio": 2.12,
-      "sortino_ratio": 7.98
+      "max_drawdown_duration": 3,
+      "sharpe_ratio": 1.15,
+      "calmar_ratio": 3.53,
+      "omega_ratio": 2.14,
+      "sortino_ratio": 7.48
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
     },
     "trade_statistics": {
-      "total_trades": 11,
-      "total_closed_trades": 10,
+      "total_trades": 12,
+      "total_closed_trades": 11,
       "total_open_trades": 1,
-      "win_rate": 63.64,
+      "win_rate": 66.67,
       "best_trade": 18.34,
       "worst_trade": -10.93,
-      "avg_winning_trade": 10.21,
+      "avg_winning_trade": 9.05,
       "avg_losing_trade": -8.45,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 2.12,
-      "total_stock_transactions": 146
+      "profit_factor": 2.14,
+      "total_stock_transactions": 152
     }
   },
   "backtest_results": [
@@ -7962,6 +7962,88 @@
     }
   ],
   "current_performance": [
+    {
+      "month": "2026-12",
+      "portfolio_return": 0.89,
+      "benchmark_return": -0.98,
+      "holdings": [
+        {
+          "symbol": "BAFNAPH",
+          "return": 5.0,
+          "score": 6.64
+        },
+        {
+          "symbol": "CUPID",
+          "return": 2.76,
+          "score": 6.46
+        },
+        {
+          "symbol": "NRL",
+          "return": 0.26,
+          "score": 6.08
+        },
+        {
+          "symbol": "SIGMAADV",
+          "return": 5.0,
+          "score": 4.83
+        },
+        {
+          "symbol": "SBC",
+          "return": 2.51,
+          "score": 4.28
+        },
+        {
+          "symbol": "TBZ",
+          "return": 2.92,
+          "score": 4.15
+        },
+        {
+          "symbol": "SHREEJISPG",
+          "return": 0.21,
+          "score": 3.87
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": -2.11,
+          "score": 3.82
+        },
+        {
+          "symbol": "KABRAEXTRU",
+          "return": 1.44,
+          "score": 3.7
+        },
+        {
+          "symbol": "STLTECH",
+          "return": -0.04,
+          "score": 3.66
+        },
+        {
+          "symbol": "GCSL",
+          "return": 0.14,
+          "score": 3.28
+        },
+        {
+          "symbol": "SPECTRUM",
+          "return": 0.45,
+          "score": 3.27
+        },
+        {
+          "symbol": "DIVISLAB",
+          "return": -0.2,
+          "score": 3.23
+        },
+        {
+          "symbol": "BLISSGVS",
+          "return": -2.67,
+          "score": 3.19
+        },
+        {
+          "symbol": "ATHERENERG",
+          "return": -2.39,
+          "score": 3.18
+        }
+      ]
+    },
     {
       "month": "2026-11",
       "portfolio_return": 3.04,
