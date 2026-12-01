@@ -46,45 +46,45 @@
   "current_metrics": {
     "time_metrics": {
       "start": "2026-01",
-      "end": "2026-11",
-      "period": "11 months (0.9 years)"
+      "end": "2026-12",
+      "period": "12 months (1.0 years)"
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 131017.62,
-      "total_fees_paid": 2428.6,
+      "end_value": 131646.51,
+      "total_fees_paid": 2614.02,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 31.02,
-      "benchmark_return": 0.09,
-      "expectancy": 2.81,
-      "net_return_after_fees": 28.59
+      "total_return": 31.65,
+      "benchmark_return": -0.9,
+      "expectancy": 2.62,
+      "net_return_after_fees": 29.03
     },
     "risk_metrics": {
       "max_drawdown": -12.53,
-      "max_drawdown_duration": 2,
-      "sharpe_ratio": 1.19,
-      "calmar_ratio": 2.74,
-      "omega_ratio": 2.4,
-      "sortino_ratio": 2.32
+      "max_drawdown_duration": 3,
+      "sharpe_ratio": 1.15,
+      "calmar_ratio": 2.53,
+      "omega_ratio": 2.42,
+      "sortino_ratio": 2.16
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
     },
     "trade_statistics": {
-      "total_trades": 11,
-      "total_closed_trades": 10,
+      "total_trades": 12,
+      "total_closed_trades": 11,
       "total_open_trades": 1,
-      "win_rate": 63.64,
+      "win_rate": 66.67,
       "best_trade": 16.32,
       "worst_trade": -12.53,
-      "avg_winning_trade": 7.58,
+      "avg_winning_trade": 6.69,
       "avg_losing_trade": -5.52,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 2.4,
-      "total_stock_transactions": 128
+      "profit_factor": 2.42,
+      "total_stock_transactions": 136
     }
   },
   "backtest_results": [
@@ -7962,6 +7962,88 @@
     }
   ],
   "current_performance": [
+    {
+      "month": "2026-12",
+      "portfolio_return": 0.48,
+      "benchmark_return": -0.98,
+      "holdings": [
+        {
+          "symbol": "LAURUSLABS",
+          "return": -2.11,
+          "score": 4.5
+        },
+        {
+          "symbol": "STLTECH",
+          "return": -0.04,
+          "score": 4.27
+        },
+        {
+          "symbol": "DIVISLAB",
+          "return": -0.2,
+          "score": 3.84
+        },
+        {
+          "symbol": "ATHERENERG",
+          "return": -2.39,
+          "score": 3.77
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 0.08,
+          "score": 3.31
+        },
+        {
+          "symbol": "SANSERA",
+          "return": 1.95,
+          "score": 3.29
+        },
+        {
+          "symbol": "SHILPAMED",
+          "return": 0.8,
+          "score": 3.1
+        },
+        {
+          "symbol": "WELCORP",
+          "return": 1.81,
+          "score": 3.06
+        },
+        {
+          "symbol": "WELSPUNLIV",
+          "return": -1.32,
+          "score": 2.89
+        },
+        {
+          "symbol": "SAILIFE",
+          "return": 1.29,
+          "score": 2.73
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": 6.21,
+          "score": 2.72
+        },
+        {
+          "symbol": "DIACABS",
+          "return": -2.97,
+          "score": 2.72
+        },
+        {
+          "symbol": "THELEELA",
+          "return": 0.43,
+          "score": 2.72
+        },
+        {
+          "symbol": "GLAND",
+          "return": 1.1,
+          "score": 2.48
+        },
+        {
+          "symbol": "SONACOMS",
+          "return": 2.57,
+          "score": 2.44
+        }
+      ]
+    },
     {
       "month": "2026-11",
       "portfolio_return": 2.6,
