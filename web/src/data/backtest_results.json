@@ -46,45 +46,45 @@
   "current_metrics": {
     "time_metrics": {
       "start": "2026-01",
-      "end": "2026-11",
-      "period": "11 months (0.9 years)"
+      "end": "2026-12",
+      "period": "12 months (1.0 years)"
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 162031.4,
-      "total_fees_paid": 3641.44,
+      "end_value": 163457.27,
+      "total_fees_paid": 3938.64,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 62.03,
-      "benchmark_return": 0.09,
-      "expectancy": 5.01,
-      "net_return_after_fees": 58.39
+      "total_return": 63.46,
+      "benchmark_return": -0.9,
+      "expectancy": 4.67,
+      "net_return_after_fees": 59.52
     },
     "risk_metrics": {
       "max_drawdown": -9.76,
-      "max_drawdown_duration": 2,
-      "sharpe_ratio": 1.65,
-      "calmar_ratio": 7.1,
-      "omega_ratio": 3.14,
-      "sortino_ratio": 5.37
+      "max_drawdown_duration": 3,
+      "sharpe_ratio": 1.59,
+      "calmar_ratio": 6.5,
+      "omega_ratio": 3.18,
+      "sortino_ratio": 5.0
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
     },
     "trade_statistics": {
-      "total_trades": 11,
-      "total_closed_trades": 10,
+      "total_trades": 12,
+      "total_closed_trades": 11,
       "total_open_trades": 1,
-      "win_rate": 63.64,
+      "win_rate": 66.67,
       "best_trade": 24.4,
       "worst_trade": -9.76,
-      "avg_winning_trade": 11.55,
+      "avg_winning_trade": 10.22,
       "avg_losing_trade": -6.43,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 3.14,
-      "total_stock_transactions": 166
+      "profit_factor": 3.18,
+      "total_stock_transactions": 176
     }
   },
   "backtest_results": [
@@ -7962,6 +7962,88 @@
     }
   ],
   "current_performance": [
+    {
+      "month": "2026-12",
+      "portfolio_return": 0.88,
+      "benchmark_return": -0.98,
+      "holdings": [
+        {
+          "symbol": "BAFNAPH",
+          "return": 5.0,
+          "score": 6.35
+        },
+        {
+          "symbol": "NRL",
+          "return": 0.26,
+          "score": 5.19
+        },
+        {
+          "symbol": "CUPID",
+          "return": 2.76,
+          "score": 5.02
+        },
+        {
+          "symbol": "SBC",
+          "return": 2.51,
+          "score": 4.94
+        },
+        {
+          "symbol": "MBECL",
+          "return": 1.99,
+          "score": 4.22
+        },
+        {
+          "symbol": "TBZ",
+          "return": 2.92,
+          "score": 3.97
+        },
+        {
+          "symbol": "SIGMAADV",
+          "return": 5.0,
+          "score": 3.84
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": -2.11,
+          "score": 3.51
+        },
+        {
+          "symbol": "GCSL",
+          "return": 0.14,
+          "score": 3.49
+        },
+        {
+          "symbol": "RAYMOND",
+          "return": 3.48,
+          "score": 3.49
+        },
+        {
+          "symbol": "SHREEJISPG",
+          "return": 0.21,
+          "score": 3.47
+        },
+        {
+          "symbol": "DIVISLAB",
+          "return": -0.2,
+          "score": 3.34
+        },
+        {
+          "symbol": "SPECTRUM",
+          "return": 0.45,
+          "score": 3.28
+        },
+        {
+          "symbol": "SSWL",
+          "return": -11.26,
+          "score": 3.26
+        },
+        {
+          "symbol": "PANACHE",
+          "return": 2.0,
+          "score": 3.02
+        }
+      ]
+    },
     {
       "month": "2026-11",
       "portfolio_return": 3.89,
