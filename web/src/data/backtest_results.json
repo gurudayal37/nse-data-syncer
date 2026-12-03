@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 165109.99,
-      "total_fees_paid": 3942.68,
+      "end_value": 165353.04,
+      "total_fees_paid": 3943.27,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 65.11,
-      "benchmark_return": -1.76,
-      "expectancy": 4.75,
-      "net_return_after_fees": 61.17
+      "total_return": 65.35,
+      "benchmark_return": -1.84,
+      "expectancy": 4.77,
+      "net_return_after_fees": 61.41
     },
     "risk_metrics": {
       "max_drawdown": -9.76,
       "max_drawdown_duration": 3,
-      "sharpe_ratio": 1.62,
-      "calmar_ratio": 6.67,
+      "sharpe_ratio": 1.63,
+      "calmar_ratio": 6.7,
       "omega_ratio": 3.22,
-      "sortino_ratio": 5.09
+      "sortino_ratio": 5.11
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -79,7 +79,7 @@
       "win_rate": 66.67,
       "best_trade": 24.4,
       "worst_trade": -9.76,
-      "avg_winning_trade": 10.34,
+      "avg_winning_trade": 10.36,
       "avg_losing_trade": -6.43,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
@@ -7964,82 +7964,82 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": 1.9,
-      "benchmark_return": -1.84,
+      "portfolio_return": 2.05,
+      "benchmark_return": -1.92,
       "holdings": [
         {
           "symbol": "BAFNAPH",
-          "return": 10.24,
+          "return": 12.44,
           "score": 6.34
         },
         {
           "symbol": "NRL",
-          "return": -3.07,
+          "return": -2.65,
           "score": 5.18
         },
         {
           "symbol": "CUPID",
-          "return": 2.67,
+          "return": 2.19,
           "score": 5.01
         },
         {
           "symbol": "SBC",
-          "return": 3.27,
+          "return": 1.84,
           "score": 4.94
         },
         {
           "symbol": "MBECL",
-          "return": 4.02,
+          "return": 6.1,
           "score": 4.21
         },
         {
           "symbol": "TBZ",
-          "return": 2.24,
+          "return": 0.3,
           "score": 3.96
         },
         {
           "symbol": "SIGMAADV",
-          "return": 8.22,
+          "return": 3.64,
           "score": 3.84
         },
         {
           "symbol": "LAURUSLABS",
-          "return": -0.09,
+          "return": -0.8,
           "score": 3.51
         },
         {
           "symbol": "GCSL",
-          "return": 0.8,
+          "return": 1.73,
           "score": 3.49
         },
         {
           "symbol": "RAYMOND",
-          "return": 3.7,
+          "return": 2.69,
           "score": 3.48
         },
         {
           "symbol": "SHREEJISPG",
-          "return": 0.78,
+          "return": 0.43,
           "score": 3.47
         },
         {
           "symbol": "DIVISLAB",
-          "return": 2.4,
+          "return": 4.3,
           "score": 3.34
         },
         {
           "symbol": "SPECTRUM",
-          "return": 1.72,
+          "return": 3.49,
           "score": 3.27
         },
         {
           "symbol": "SSWL",
-          "return": -12.48,
+          "return": -11.03,
           "score": 3.25
         },
         {
           "symbol": "PANACHE",
-          "return": 4.03,
+          "return": 6.11,
           "score": 3.02
         }
       ]
