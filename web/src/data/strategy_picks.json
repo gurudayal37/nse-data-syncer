@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T11:06:08",
-  "as_of_date": "2026-12-03",
+  "generated_at": "2026-12-04T11:08:18",
+  "as_of_date": "2026-12-04",
   "universe": "High Cap (market_cap >= 2000 Cr)",
-  "universe_size": 1081,
+  "universe_size": 1080,
   "picks": {
     "momentum": {
       "description": "Top 15 by 3M + 6M + 1Y momentum (equal weight)",
@@ -13,153 +13,153 @@
       "stocks": [
         {
           "rank": 1,
-          "symbol": "SBC",
-          "name": "SBC Exports Ltd",
-          "market_cap_cr": 3400,
-          "weighted_z": 4.9877,
-          "mr_3m": 2.4267,
-          "mr_6m": 3.2374,
-          "mr_1y": 6.0921
+          "symbol": "CUPID",
+          "name": "Cupid Ltd-$",
+          "market_cap_cr": 59152,
+          "weighted_z": 5.2053,
+          "mr_3m": 0.9669,
+          "mr_6m": 4.1285,
+          "mr_1y": 9.4168
         },
         {
           "rank": 2,
-          "symbol": "CUPID",
-          "name": "Cupid Ltd-$",
-          "market_cap_cr": 57706,
-          "weighted_z": 4.9649,
-          "mr_3m": 0.8847,
-          "mr_6m": 3.9546,
-          "mr_1y": 9.1254
+          "symbol": "SBC",
+          "name": "SBC Exports Ltd",
+          "market_cap_cr": 3384,
+          "weighted_z": 4.9366,
+          "mr_3m": 2.3684,
+          "mr_6m": 3.2129,
+          "mr_1y": 6.065
         },
         {
           "rank": 3,
-          "symbol": "SPECTRUM",
-          "name": "Spectrum Electrical Industries Ltd",
-          "market_cap_cr": 6837,
-          "weighted_z": 3.8609,
-          "mr_3m": 1.6029,
-          "mr_6m": 3.1677,
-          "mr_1y": 4.4882
+          "symbol": "SIGMAADV",
+          "name": "SIGMA ADVANCED SYSTEMS LIMITED",
+          "market_cap_cr": 20105,
+          "weighted_z": 4.0394,
+          "mr_3m": 0.6196,
+          "mr_6m": 2.7046,
+          "mr_1y": 8.4878
         },
         {
           "rank": 4,
-          "symbol": "SIGMAADV",
-          "name": "SIGMA ADVANCED SYSTEMS LIMITED",
-          "market_cap_cr": 19189,
-          "weighted_z": 3.8219,
-          "mr_3m": 0.5256,
-          "mr_6m": 2.3983,
-          "mr_1y": 8.5077
+          "symbol": "SPECTRUM",
+          "name": "Spectrum Electrical Industries Ltd",
+          "market_cap_cr": 6831,
+          "weighted_z": 3.7597,
+          "mr_3m": 1.5988,
+          "mr_6m": 3.0931,
+          "mr_1y": 4.2104
         },
         {
           "rank": 5,
           "symbol": "RAYMOND",
           "name": "Raymond Limited",
-          "market_cap_cr": 8765,
-          "weighted_z": 3.8085,
-          "mr_3m": 2.1322,
-          "mr_6m": 2.8774,
-          "mr_1y": 3.3032
+          "market_cap_cr": 8662,
+          "weighted_z": 3.6972,
+          "mr_3m": 2.0516,
+          "mr_6m": 2.8026,
+          "mr_1y": 3.2048
         },
         {
           "rank": 6,
           "symbol": "DIVISLAB",
           "name": "Divi's Laboratories Limited",
-          "market_cap_cr": 336641,
-          "weighted_z": 3.5643,
-          "mr_3m": 1.3782,
-          "mr_6m": 3.4589,
-          "mr_1y": 3.6049
+          "market_cap_cr": 340888,
+          "weighted_z": 3.6087,
+          "mr_3m": 1.3177,
+          "mr_6m": 3.5699,
+          "mr_1y": 3.7007
         },
         {
           "rank": 7,
-          "symbol": "KABRAEXTRU",
-          "name": "Kabra Extrusiontechnik Ltd",
-          "market_cap_cr": 3103,
-          "weighted_z": 3.4033,
-          "mr_3m": 0.5423,
-          "mr_6m": 4.2579,
-          "mr_1y": 4.0854
+          "symbol": "RATNAVEER",
+          "name": "Ratnaveer Precision Engineering Ltd",
+          "market_cap_cr": 4029,
+          "weighted_z": 3.4598,
+          "mr_3m": 1.0665,
+          "mr_6m": 3.3733,
+          "mr_1y": 4.1718
         },
         {
           "rank": 8,
-          "symbol": "GCSL",
-          "name": "Gretex Corporate Services Ltd",
-          "market_cap_cr": 2172,
-          "weighted_z": 3.3642,
-          "mr_3m": 1.5542,
-          "mr_6m": 2.7812,
-          "mr_1y": 3.473
+          "symbol": "KABRAEXTRU",
+          "name": "Kabra Extrusiontechnik Ltd",
+          "market_cap_cr": 3151,
+          "weighted_z": 3.413,
+          "mr_3m": 0.5889,
+          "mr_6m": 4.1939,
+          "mr_1y": 4.0284
         },
         {
           "rank": 9,
-          "symbol": "TBZ",
-          "name": "Tribhovandas Bhimji Zaveri Ltd",
-          "market_cap_cr": 3728,
-          "weighted_z": 3.3496,
-          "mr_3m": 1.2687,
-          "mr_6m": 3.3108,
-          "mr_1y": 3.379
+          "symbol": "GCSL",
+          "name": "Gretex Corporate Services Ltd",
+          "market_cap_cr": 2179,
+          "weighted_z": 3.3709,
+          "mr_3m": 1.4576,
+          "mr_6m": 2.8297,
+          "mr_1y": 3.6387
         },
         {
           "rank": 10,
-          "symbol": "SHREEJISPG",
-          "name": "Shreeji Shipping Global Ltd",
-          "market_cap_cr": 15094,
-          "weighted_z": 3.2857,
-          "mr_3m": 1.0575,
-          "mr_6m": 2.464,
-          "mr_1y": 5.0545
+          "symbol": "TBZ",
+          "name": "Tribhovandas Bhimji Zaveri Ltd",
+          "market_cap_cr": 3779,
+          "weighted_z": 3.333,
+          "mr_3m": 1.2703,
+          "mr_6m": 3.2283,
+          "mr_1y": 3.3932
         },
         {
           "rank": 11,
-          "symbol": "RATNAVEER",
-          "name": "Ratnaveer Precision Engineering Ltd",
-          "market_cap_cr": 3805,
-          "weighted_z": 3.2646,
-          "mr_3m": 1.0123,
-          "mr_6m": 3.2339,
-          "mr_1y": 3.9031
+          "symbol": "LAURUSLABS",
+          "name": "Laurus Labs Limited",
+          "market_cap_cr": 140049,
+          "weighted_z": 3.3306,
+          "mr_3m": 1.0865,
+          "mr_6m": 2.6882,
+          "mr_1y": 4.7349
         },
         {
           "rank": 12,
-          "symbol": "LAURUSLABS",
-          "name": "Laurus Labs Limited",
-          "market_cap_cr": 137942,
-          "weighted_z": 3.1274,
-          "mr_3m": 0.9741,
-          "mr_6m": 2.5775,
-          "mr_1y": 4.5481
+          "symbol": "SHREEJISPG",
+          "name": "Shreeji Shipping Global Ltd",
+          "market_cap_cr": 15147,
+          "weighted_z": 3.3098,
+          "mr_3m": 1.1167,
+          "mr_6m": 2.5161,
+          "mr_1y": 4.8485
         },
         {
           "rank": 13,
           "symbol": "NINSYS",
           "name": "NINtec Systems Ltd",
-          "market_cap_cr": 2125,
-          "weighted_z": 2.6817,
-          "mr_3m": 1.3262,
-          "mr_6m": 1.2684,
-          "mr_1y": 4.0516
+          "market_cap_cr": 2228,
+          "weighted_z": 3.0406,
+          "mr_3m": 1.5401,
+          "mr_6m": 1.5014,
+          "mr_1y": 4.3297
         },
         {
           "rank": 14,
           "symbol": "HMAAGRO",
           "name": "HMA Agro Industries Ltd",
-          "market_cap_cr": 2206,
-          "weighted_z": 2.6723,
-          "mr_3m": 2.1597,
-          "mr_6m": 1.7845,
-          "mr_1y": 0.9257
+          "market_cap_cr": 2187,
+          "weighted_z": 2.5729,
+          "mr_3m": 2.1219,
+          "mr_6m": 1.6335,
+          "mr_1y": 0.8798
         },
         {
           "rank": 15,
-          "symbol": "SSWL",
-          "name": "Steel Strips Wheels Ltd-$",
-          "market_cap_cr": 7073,
-          "weighted_z": 2.6102,
-          "mr_3m": 1.0317,
-          "mr_6m": 2.5509,
-          "mr_1y": 2.6074
+          "symbol": "FILATEX",
+          "name": "Filatex India Ltd-$",
+          "market_cap_cr": 4982,
+          "weighted_z": 2.5659,
+          "mr_3m": 0.9679,
+          "mr_6m": 2.8026,
+          "mr_1y": 2.1836
         }
       ]
     },
@@ -174,151 +174,151 @@
           "rank": 1,
           "symbol": "CUPID",
           "name": "Cupid Ltd-$",
-          "market_cap_cr": 57706,
-          "weighted_z": 6.3047,
-          "mr_3m": 0.8847,
-          "mr_6m": 3.9546,
-          "mr_1y": 9.1254
+          "market_cap_cr": 59152,
+          "weighted_z": 6.5755,
+          "mr_3m": 0.9669,
+          "mr_6m": 4.1285,
+          "mr_1y": 9.4168
         },
         {
           "rank": 2,
           "symbol": "SIGMAADV",
           "name": "SIGMA ADVANCED SYSTEMS LIMITED",
-          "market_cap_cr": 19189,
-          "weighted_z": 5.0095,
-          "mr_3m": 0.5256,
-          "mr_6m": 2.3983,
-          "mr_1y": 8.5077
+          "market_cap_cr": 20105,
+          "weighted_z": 5.2312,
+          "mr_3m": 0.6196,
+          "mr_6m": 2.7046,
+          "mr_1y": 8.4878
         },
         {
           "rank": 3,
           "symbol": "SBC",
           "name": "SBC Exports Ltd",
-          "market_cap_cr": 3400,
-          "weighted_z": 4.5387,
-          "mr_3m": 2.4267,
-          "mr_6m": 3.2374,
-          "mr_1y": 6.0921
+          "market_cap_cr": 3384,
+          "weighted_z": 4.5396,
+          "mr_3m": 2.3684,
+          "mr_6m": 3.2129,
+          "mr_1y": 6.065
         },
         {
           "rank": 4,
           "symbol": "KABRAEXTRU",
           "name": "Kabra Extrusiontechnik Ltd",
-          "market_cap_cr": 3103,
-          "weighted_z": 4.3621,
-          "mr_3m": 0.5423,
-          "mr_6m": 4.2579,
-          "mr_1y": 4.0854
+          "market_cap_cr": 3151,
+          "weighted_z": 4.3274,
+          "mr_3m": 0.5889,
+          "mr_6m": 4.1939,
+          "mr_1y": 4.0284
         },
         {
           "rank": 5,
-          "symbol": "SPECTRUM",
-          "name": "Spectrum Electrical Industries Ltd",
-          "market_cap_cr": 6837,
-          "weighted_z": 3.8103,
-          "mr_3m": 1.6029,
-          "mr_6m": 3.1677,
-          "mr_1y": 4.4882
+          "symbol": "RATNAVEER",
+          "name": "Ratnaveer Precision Engineering Ltd",
+          "market_cap_cr": 4029,
+          "weighted_z": 3.8413,
+          "mr_3m": 1.0665,
+          "mr_6m": 3.3733,
+          "mr_1y": 4.1718
         },
         {
           "rank": 6,
           "symbol": "DIVISLAB",
           "name": "Divi's Laboratories Limited",
-          "market_cap_cr": 336641,
-          "weighted_z": 3.6277,
-          "mr_3m": 1.3782,
-          "mr_6m": 3.4589,
-          "mr_1y": 3.6049
+          "market_cap_cr": 340888,
+          "weighted_z": 3.772,
+          "mr_3m": 1.3177,
+          "mr_6m": 3.5699,
+          "mr_1y": 3.7007
         },
         {
           "rank": 7,
-          "symbol": "RATNAVEER",
-          "name": "Ratnaveer Precision Engineering Ltd",
-          "market_cap_cr": 3805,
-          "weighted_z": 3.6053,
-          "mr_3m": 1.0123,
-          "mr_6m": 3.2339,
-          "mr_1y": 3.9031
+          "symbol": "SPECTRUM",
+          "name": "Spectrum Electrical Industries Ltd",
+          "market_cap_cr": 6831,
+          "weighted_z": 3.671,
+          "mr_3m": 1.5988,
+          "mr_6m": 3.0931,
+          "mr_1y": 4.2104
         },
         {
           "rank": 8,
-          "symbol": "SHREEJISPG",
-          "name": "Shreeji Shipping Global Ltd",
-          "market_cap_cr": 15094,
-          "weighted_z": 3.5843,
-          "mr_3m": 1.0575,
-          "mr_6m": 2.464,
-          "mr_1y": 5.0545
+          "symbol": "LAURUSLABS",
+          "name": "Laurus Labs Limited",
+          "market_cap_cr": 140049,
+          "weighted_z": 3.6241,
+          "mr_3m": 1.0865,
+          "mr_6m": 2.6882,
+          "mr_1y": 4.7349
         },
         {
           "rank": 9,
-          "symbol": "STLTECH",
-          "name": "Sterlite Technologies Ltd",
-          "market_cap_cr": 34432,
-          "weighted_z": 3.5746,
-          "mr_3m": -0.1174,
-          "mr_6m": 0.2973,
-          "mr_1y": 8.4113
+          "symbol": "SHREEJISPG",
+          "name": "Shreeji Shipping Global Ltd",
+          "market_cap_cr": 15147,
+          "weighted_z": 3.5577,
+          "mr_3m": 1.1167,
+          "mr_6m": 2.5161,
+          "mr_1y": 4.8485
         },
         {
           "rank": 10,
-          "symbol": "LAURUSLABS",
-          "name": "Laurus Labs Limited",
-          "market_cap_cr": 137942,
-          "weighted_z": 3.4442,
-          "mr_3m": 0.9741,
-          "mr_6m": 2.5775,
-          "mr_1y": 4.5481
+          "symbol": "SETL",
+          "name": "Standard Engineering Technology Limited",
+          "market_cap_cr": 8248,
+          "weighted_z": 3.4865,
+          "mr_3m": 0.2195,
+          "mr_6m": 3.6158,
+          "mr_1y": 2.9575
         },
         {
           "rank": 11,
           "symbol": "TBZ",
           "name": "Tribhovandas Bhimji Zaveri Ltd",
-          "market_cap_cr": 3728,
-          "weighted_z": 3.4334,
-          "mr_3m": 1.2687,
-          "mr_6m": 3.3108,
-          "mr_1y": 3.379
+          "market_cap_cr": 3779,
+          "weighted_z": 3.4136,
+          "mr_3m": 1.2703,
+          "mr_6m": 3.2283,
+          "mr_1y": 3.3932
         },
         {
           "rank": 12,
-          "symbol": "SETL",
-          "name": "Standard Engineering Technology Limited",
-          "market_cap_cr": 8041,
-          "weighted_z": 3.2822,
-          "mr_3m": 0.1968,
-          "mr_6m": 3.4915,
-          "mr_1y": 2.7417
+          "symbol": "STLTECH",
+          "name": "Sterlite Technologies Ltd",
+          "market_cap_cr": 32717,
+          "weighted_z": 3.3053,
+          "mr_3m": -0.1981,
+          "mr_6m": 0.1193,
+          "mr_1y": 8.0118
         },
         {
           "rank": 13,
-          "symbol": "MACPOWER",
-          "name": "Macpower CNC Machines Limited",
-          "market_cap_cr": 2506,
-          "weighted_z": 3.1369,
-          "mr_3m": 0.4437,
-          "mr_6m": 3.11,
-          "mr_1y": 2.9952
+          "symbol": "GCSL",
+          "name": "Gretex Corporate Services Ltd",
+          "market_cap_cr": 2179,
+          "weighted_z": 3.2522,
+          "mr_3m": 1.4576,
+          "mr_6m": 2.8297,
+          "mr_1y": 3.6387
         },
         {
           "rank": 14,
-          "symbol": "GCSL",
-          "name": "Gretex Corporate Services Ltd",
-          "market_cap_cr": 2172,
-          "weighted_z": 3.122,
-          "mr_3m": 1.5542,
-          "mr_6m": 2.7812,
-          "mr_1y": 3.473
+          "symbol": "MACPOWER",
+          "name": "Macpower CNC Machines Limited",
+          "market_cap_cr": 2502,
+          "weighted_z": 3.0644,
+          "mr_3m": 0.4607,
+          "mr_6m": 3.0175,
+          "mr_1y": 2.9027
         },
         {
           "rank": 15,
           "symbol": "RAYMOND",
           "name": "Raymond Limited",
-          "market_cap_cr": 8765,
-          "weighted_z": 3.1136,
-          "mr_3m": 2.1322,
-          "mr_6m": 2.8774,
-          "mr_1y": 3.3032
+          "market_cap_cr": 8662,
+          "weighted_z": 3.0496,
+          "mr_3m": 2.0516,
+          "mr_6m": 2.8026,
+          "mr_1y": 3.2048
         }
       ]
     }
