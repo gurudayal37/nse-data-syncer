@@ -47,23 +47,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 148931.48,
-      "total_fees_paid": 2974.14,
+      "end_value": 150377.42,
+      "total_fees_paid": 2977.07,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 48.93,
-      "benchmark_return": -0.74,
-      "expectancy": 3.8,
-      "net_return_after_fees": 45.96
+      "total_return": 50.38,
+      "benchmark_return": -0.64,
+      "expectancy": 3.89,
+      "net_return_after_fees": 47.4
     },
     "risk_metrics": {
       "max_drawdown": -9.91,
-      "max_drawdown_duration": 3,
-      "sharpe_ratio": 1.39,
-      "calmar_ratio": 4.94,
-      "omega_ratio": 2.59,
-      "sortino_ratio": 4.89
+      "max_drawdown_duration": 2,
+      "sharpe_ratio": 1.42,
+      "calmar_ratio": 5.09,
+      "omega_ratio": 2.63,
+      "sortino_ratio": 5.0
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -74,9 +74,9 @@
       "win_rate": 58.33,
       "best_trade": 21.8,
       "worst_trade": -8.84,
-      "avg_winning_trade": 10.61,
+      "avg_winning_trade": 10.76,
       "avg_losing_trade": -5.73,
-      "profit_factor": 2.59
+      "profit_factor": 2.63
     }
   },
   "backtest_results": [
@@ -15156,12 +15156,12 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": 4.03,
-      "benchmark_return": -0.82,
+      "portfolio_return": 5.04,
+      "benchmark_return": -0.72,
       "holdings": [
         {
           "symbol": "BAFNAPH",
-          "return": 14.65,
+          "return": 12.36,
           "score": 6.63,
           "entry_price": 587.15,
           "stop_triggered": false,
@@ -15171,8 +15171,8 @@
         },
         {
           "symbol": "CUPID",
-          "return": 5.61,
-          "score": 6.45,
+          "return": 11.8,
+          "score": 6.46,
           "entry_price": 419.95,
           "stop_triggered": false,
           "stop_type": null,
@@ -15181,7 +15181,7 @@
         },
         {
           "symbol": "NRL",
-          "return": 3.27,
+          "return": 10.69,
           "score": 6.07,
           "entry_price": 183.23,
           "stop_triggered": false,
@@ -15191,7 +15191,7 @@
         },
         {
           "symbol": "SIGMAADV",
-          "return": 7.72,
+          "return": 8.76,
           "score": 4.83,
           "entry_price": 974.9,
           "stop_triggered": false,
@@ -15201,7 +15201,7 @@
         },
         {
           "symbol": "SBC",
-          "return": 4.94,
+          "return": 5.66,
           "score": 4.28,
           "entry_price": 70.1,
           "stop_triggered": false,
@@ -15211,7 +15211,7 @@
         },
         {
           "symbol": "TBZ",
-          "return": 1.17,
+          "return": -3.23,
           "score": 4.15,
           "entry_price": 556.95,
           "stop_triggered": false,
@@ -15221,7 +15221,7 @@
         },
         {
           "symbol": "SHREEJISPG",
-          "return": 0.36,
+          "return": 0.58,
           "score": 3.87,
           "entry_price": 922.55,
           "stop_triggered": false,
@@ -15231,7 +15231,7 @@
         },
         {
           "symbol": "LAURUSLABS",
-          "return": 6.85,
+          "return": 5.51,
           "score": 3.82,
           "entry_price": 2573.7,
           "stop_triggered": false,
@@ -15241,7 +15241,7 @@
         },
         {
           "symbol": "KABRAEXTRU",
-          "return": 13.54,
+          "return": 17.17,
           "score": 3.7,
           "entry_price": 716.3,
           "stop_triggered": false,
@@ -15251,7 +15251,7 @@
         },
         {
           "symbol": "STLTECH",
-          "return": -8.55,
+          "return": -3.84,
           "score": 3.66,
           "entry_price": 643.0,
           "stop_triggered": false,
@@ -15261,7 +15261,7 @@
         },
         {
           "symbol": "GCSL",
-          "return": 3.86,
+          "return": 3.71,
           "score": 3.27,
           "entry_price": 853.8,
           "stop_triggered": false,
@@ -15271,7 +15271,7 @@
         },
         {
           "symbol": "SPECTRUM",
-          "return": 3.46,
+          "return": 3.45,
           "score": 3.27,
           "entry_price": 3866.1,
           "stop_triggered": false,
@@ -15281,7 +15281,7 @@
         },
         {
           "symbol": "DIVISLAB",
-          "return": 4.49,
+          "return": 3.86,
           "score": 3.23,
           "entry_price": 12158.5,
           "stop_triggered": false,
@@ -15291,7 +15291,7 @@
         },
         {
           "symbol": "BLISSGVS",
-          "return": -2.38,
+          "return": -1.02,
           "score": 3.19,
           "entry_price": 665.7,
           "stop_triggered": false,
@@ -15301,7 +15301,7 @@
         },
         {
           "symbol": "ATHERENERG",
-          "return": 1.5,
+          "return": 0.16,
           "score": 3.18,
           "entry_price": 2002.8,
           "stop_triggered": false,
