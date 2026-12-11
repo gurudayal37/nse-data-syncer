@@ -51,35 +51,35 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 176571.11,
-      "total_fees_paid": 3998.24,
+      "end_value": 171378.35,
+      "total_fees_paid": 3987.49,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 76.57,
-      "benchmark_return": 5.23,
-      "expectancy": 5.31,
-      "net_return_after_fees": 72.57
+      "total_return": 71.38,
+      "benchmark_return": 2.17,
+      "expectancy": 5.07,
+      "net_return_after_fees": 67.39
     },
     "risk_metrics": {
       "max_drawdown": -9.16,
       "max_drawdown_duration": 3,
-      "sharpe_ratio": 1.85,
-      "calmar_ratio": 8.36,
-      "omega_ratio": 3.74,
-      "sortino_ratio": 7.19
+      "sharpe_ratio": 1.74,
+      "calmar_ratio": 7.79,
+      "omega_ratio": 3.37,
+      "sortino_ratio": 6.53
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
     },
     "trade_statistics": {
       "total_trades": 12,
-      "win_rate": 66.67,
+      "win_rate": 58.33,
       "best_trade": 25.33,
       "worst_trade": -9.16,
-      "avg_winning_trade": 10.88,
-      "avg_losing_trade": -5.82,
-      "profit_factor": 3.74,
+      "avg_winning_trade": 12.35,
+      "avg_losing_trade": -5.12,
+      "profit_factor": 3.37,
       "total_stock_transactions": 149,
       "total_closed_trades": 11,
       "total_open_trades": 1,
@@ -9404,96 +9404,96 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": 0.65,
-      "benchmark_return": -1.18,
+      "portfolio_return": -2.31,
+      "benchmark_return": -4.06,
       "holdings": [
         {
           "symbol": "MRNA",
-          "return": 2.69,
+          "return": -2.09,
           "score": 6.48,
           "stop_triggered": false
         },
         {
           "symbol": "CLDT",
-          "return": 2.35,
+          "return": 0.89,
           "score": 3.77,
           "stop_triggered": false
         },
         {
           "symbol": "SN",
-          "return": 5.61,
+          "return": 4.72,
           "score": 3.59,
           "stop_triggered": false
         },
         {
           "symbol": "TAK",
-          "return": -1.72,
+          "return": -2.52,
           "score": 3.15,
           "stop_triggered": false
         },
         {
           "symbol": "DD",
-          "return": 3.11,
+          "return": -1.63,
           "score": 2.94,
           "stop_triggered": false
         },
         {
           "symbol": "APLE",
-          "return": 3.62,
+          "return": 1.02,
           "score": 2.83,
           "stop_triggered": false
         },
         {
           "symbol": "RPRX",
-          "return": 3.15,
+          "return": 1.5,
           "score": 2.75,
           "stop_triggered": false
         },
         {
           "symbol": "TGT",
-          "return": 0.46,
+          "return": -3.51,
           "score": 2.55,
           "stop_triggered": false
         },
         {
           "symbol": "CRL",
-          "return": -1.53,
+          "return": -5.48,
           "score": 2.43,
           "stop_triggered": false
         },
         {
           "symbol": "RGA",
-          "return": -3.04,
+          "return": -9.25,
           "score": 2.42,
           "stop_triggered": false
         },
         {
           "symbol": "TRV",
-          "return": 0.62,
+          "return": -3.18,
           "score": 2.42,
           "stop_triggered": false
         },
         {
           "symbol": "BDX",
-          "return": -2.44,
+          "return": -5.3,
           "score": 2.32,
           "stop_triggered": false
         },
         {
           "symbol": "CBC",
-          "return": -6.74,
+          "return": -8.09,
           "score": 2.31,
           "stop_triggered": false
         },
         {
           "symbol": "PEB",
-          "return": 3.79,
+          "return": 2.84,
           "score": 2.31,
           "stop_triggered": false
         },
         {
           "symbol": "VTRS",
-          "return": -0.25,
+          "return": -4.59,
           "score": 2.3,
           "stop_triggered": false
         }
