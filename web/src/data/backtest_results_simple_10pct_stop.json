@@ -51,15 +51,15 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 136274.37,
-      "total_fees_paid": 2592.59,
+      "end_value": 136261.14,
+      "total_fees_paid": 2592.56,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 36.27,
-      "benchmark_return": -0.79,
+      "total_return": 36.26,
+      "benchmark_return": -0.76,
       "expectancy": 2.85,
-      "net_return_after_fees": 33.68
+      "net_return_after_fees": 33.67
     },
     "risk_metrics": {
       "max_drawdown": -9.21,
@@ -15164,12 +15164,12 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": 3.01,
-      "benchmark_return": -0.87,
+      "portfolio_return": 3.0,
+      "benchmark_return": -0.84,
       "holdings": [
         {
           "symbol": "LAURUSLABS",
-          "return": 5.84,
+          "return": 7.82,
           "score": 4.5,
           "entry_price": 2573.7,
           "stop_triggered": false,
@@ -15179,17 +15179,17 @@
         },
         {
           "symbol": "STLTECH",
-          "return": -9.04,
+          "return": -13.58,
           "score": 4.27,
           "entry_price": 643.0,
-          "stop_triggered": false,
-          "stop_type": null,
-          "stop_date": null,
+          "stop_triggered": true,
+          "stop_type": "close_stop",
+          "stop_date": "2026-12-14",
           "exit_date": null
         },
         {
           "symbol": "DIVISLAB",
-          "return": 4.63,
+          "return": 6.06,
           "score": 3.84,
           "entry_price": 12158.5,
           "stop_triggered": false,
@@ -15199,7 +15199,7 @@
         },
         {
           "symbol": "ATHERENERG",
-          "return": 0.96,
+          "return": 1.36,
           "score": 3.77,
           "entry_price": 2002.8,
           "stop_triggered": false,
@@ -15219,7 +15219,7 @@
         },
         {
           "symbol": "SANSERA",
-          "return": 10.94,
+          "return": 9.47,
           "score": 3.29,
           "entry_price": 4871.1,
           "stop_triggered": false,
@@ -15229,7 +15229,7 @@
         },
         {
           "symbol": "SHILPAMED",
-          "return": 0.57,
+          "return": 7.32,
           "score": 3.1,
           "entry_price": 890.85,
           "stop_triggered": false,
@@ -15239,7 +15239,7 @@
         },
         {
           "symbol": "WELCORP",
-          "return": -5.05,
+          "return": -6.92,
           "score": 3.06,
           "entry_price": 2319.8,
           "stop_triggered": false,
@@ -15249,7 +15249,7 @@
         },
         {
           "symbol": "WELSPUNLIV",
-          "return": -1.14,
+          "return": -0.76,
           "score": 2.89,
           "entry_price": 286.78,
           "stop_triggered": false,
@@ -15259,7 +15259,7 @@
         },
         {
           "symbol": "SAILIFE",
-          "return": 10.21,
+          "return": 11.05,
           "score": 2.73,
           "entry_price": 1827.6,
           "stop_triggered": false,
@@ -15269,7 +15269,7 @@
         },
         {
           "symbol": "SKYGOLD",
-          "return": 1.65,
+          "return": -1.74,
           "score": 2.72,
           "entry_price": 872.4,
           "stop_triggered": false,
@@ -15279,7 +15279,7 @@
         },
         {
           "symbol": "DIACABS",
-          "return": 17.29,
+          "return": 16.29,
           "score": 2.72,
           "entry_price": 355.65,
           "stop_triggered": false,
@@ -15289,7 +15289,7 @@
         },
         {
           "symbol": "THELEELA",
-          "return": 5.69,
+          "return": 5.72,
           "score": 2.72,
           "entry_price": 709.85,
           "stop_triggered": false,
@@ -15299,7 +15299,7 @@
         },
         {
           "symbol": "GLAND",
-          "return": -4.28,
+          "return": -3.7,
           "score": 2.48,
           "entry_price": 3468.8,
           "stop_triggered": false,
@@ -15309,7 +15309,7 @@
         },
         {
           "symbol": "SONACOMS",
-          "return": 6.93,
+          "return": 6.65,
           "score": 2.44,
           "entry_price": 918.9,
           "stop_triggered": false,
