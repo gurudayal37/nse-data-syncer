@@ -51,15 +51,15 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 134961.25,
-      "total_fees_paid": 2620.28,
+      "end_value": 134948.15,
+      "total_fees_paid": 2620.26,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 34.96,
-      "benchmark_return": -0.79,
+      "total_return": 34.95,
+      "benchmark_return": -0.76,
       "expectancy": 2.83,
-      "net_return_after_fees": 32.34
+      "net_return_after_fees": 32.33
     },
     "risk_metrics": {
       "max_drawdown": -12.53,
@@ -79,7 +79,7 @@
       "win_rate": 66.67,
       "best_trade": 16.32,
       "worst_trade": -12.53,
-      "avg_winning_trade": 7.01,
+      "avg_winning_trade": 7.0,
       "avg_losing_trade": -5.52,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
@@ -7964,27 +7964,27 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": 3.01,
-      "benchmark_return": -0.87,
+      "portfolio_return": 3.0,
+      "benchmark_return": -0.84,
       "holdings": [
         {
           "symbol": "LAURUSLABS",
-          "return": 5.84,
+          "return": 7.82,
           "score": 4.5
         },
         {
           "symbol": "STLTECH",
-          "return": -9.04,
+          "return": -13.58,
           "score": 4.27
         },
         {
           "symbol": "DIVISLAB",
-          "return": 4.63,
+          "return": 6.06,
           "score": 3.84
         },
         {
           "symbol": "ATHERENERG",
-          "return": 0.96,
+          "return": 1.36,
           "score": 3.77
         },
         {
@@ -7994,52 +7994,52 @@
         },
         {
           "symbol": "SANSERA",
-          "return": 10.94,
+          "return": 9.47,
           "score": 3.29
         },
         {
           "symbol": "SHILPAMED",
-          "return": 0.57,
+          "return": 7.32,
           "score": 3.1
         },
         {
           "symbol": "WELCORP",
-          "return": -5.05,
+          "return": -6.92,
           "score": 3.06
         },
         {
           "symbol": "WELSPUNLIV",
-          "return": -1.14,
+          "return": -0.76,
           "score": 2.89
         },
         {
           "symbol": "SAILIFE",
-          "return": 10.21,
+          "return": 11.05,
           "score": 2.73
         },
         {
           "symbol": "SKYGOLD",
-          "return": 1.65,
+          "return": -1.74,
           "score": 2.72
         },
         {
           "symbol": "DIACABS",
-          "return": 17.29,
+          "return": 16.29,
           "score": 2.72
         },
         {
           "symbol": "THELEELA",
-          "return": 5.69,
+          "return": 5.72,
           "score": 2.72
         },
         {
           "symbol": "GLAND",
-          "return": -4.28,
+          "return": -3.7,
           "score": 2.48
         },
         {
           "symbol": "SONACOMS",
-          "return": 6.93,
+          "return": 6.65,
           "score": 2.44
         }
       ]
