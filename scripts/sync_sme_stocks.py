@@ -34,6 +34,8 @@ load_dotenv(os.path.join(base_dir, 'web', '.env'))
 sys.path.append(base_dir)
 from app.database import DatabaseManager
 from app.helpers import dhan_to_date
+from app.price_sanity import SUSPECT_RATIO, break_dates, sanitize_ohlcv, window_has_break
+from app.fetcher import fetch_split_factors
 
 DHAN_CLIENT_ID = os.getenv('DHAN_CLIENT_ID')
 DHAN_PIN = os.getenv('DHAN_PIN')
@@ -255,8 +257,23 @@ def compute_performance(session, sme_stock_id: int):
     df['date'] = pd.to_datetime(df['date'])
     df = df.sort_values('date').reset_index(drop=True)
 
+    # Dhan prices are not split/bonus-adjusted. If the series has a suspicious
+    # jump, adjust it in memory with Yahoo's split events (stored rows are left
+    # as Dhan sends them: the daily 90-day upsert would undo a stored repair).
+    ratios = df['close'] / df['close'].shift(1)
+    if ((ratios > SUSPECT_RATIO) | (ratios < 1 / SUSPECT_RATIO)).any():
+        symbol = session.execute(text("SELECT symbol FROM sme_stocks WHERE id = :id"),
+                                 {'id': sme_stock_id}).scalar()
+        frame = df.rename(columns={'close': 'Close'}).set_index('date')
+        clean, report = sanitize_ohlcv(frame, fetch_split_factors(symbol) if symbol else [])
+        if report.changed:
+            print(f"    🧹 {symbol}: {report.summary()} (returns only, rows untouched)")
+            df = clean[['Close']].rename(columns={'Close': 'close'}).reset_index()
+
     latest_price = df.iloc[-1]['close']
     latest_date = df.iloc[-1]['date']
+    # Never report a return across a jump nothing explains - NULL beats garbage.
+    breaks = break_dates(list(df['date']), list(df['close']))
 
     def pct(days):
         cutoff = latest_date - timedelta(days=days)
@@ -264,6 +281,8 @@ def compute_performance(session, sme_stock_id: int):
         if ref.empty:
             return None
         ref_price = ref.iloc[-1]['close']
+        if window_has_break(breaks, ref.iloc[-1]['date'], latest_date):
+            return None
         return float(round((latest_price - ref_price) / ref_price * 100, 2)) if ref_price else None
 
     session.execute(text("""

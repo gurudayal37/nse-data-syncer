@@ -69,7 +69,10 @@ def fetch_batch_data(symbols, start_date=None):
             "group_by": 'ticker',
             "auto_adjust": True,
             "threads": True,
-            "progress": False
+            "progress": False,
+            # Include 'Stock Splits' so price_sanity can explain/repair
+            # unadjusted split breaks without an extra request per symbol.
+            "actions": True,
         }
         
         if start_date:
@@ -92,7 +95,9 @@ def fetch_batch_data(symbols, start_date=None):
             symbol = symbols[0]
             # If standard dataframe (not MultiIndex columns)
             if isinstance(df.columns, pd.Index) and not isinstance(df.columns, pd.MultiIndex):
-                clean_df = df[['Open', 'High', 'Low', 'Close', 'Volume']].copy()
+                cols = [c for c in ('Open', 'High', 'Low', 'Close', 'Volume', 'Stock Splits') if c in df.columns]
+                clean_df = df[cols].copy()
+                clean_df.dropna(subset=['Close'], inplace=True)
                 clean_df.index = clean_df.index.date
                 clean_df.index.name = 'Date'
                 result[symbol] = clean_df
@@ -118,6 +123,8 @@ def fetch_batch_data(symbols, start_date=None):
                 if not all(col in stock_df.columns for col in required_cols):
                     continue
                     
+                if 'Stock Splits' in stock_df.columns:
+                    required_cols = required_cols + ['Stock Splits']
                 stock_df = stock_df[required_cols]
                 stock_df.index = stock_df.index.date
                 stock_df.index.name = 'Date'
@@ -133,6 +140,18 @@ def fetch_batch_data(symbols, start_date=None):
     except Exception as e:
         print(f"Error fetching batch data: {e}")
         return {}
+
+def fetch_split_factors(symbol):
+    """All split/bonus/consolidation events Yahoo knows for a symbol, as
+    [(date, ratio)] e.g. [(2024-10-04, 5.0)], or [(2024-08-30, 0.02)] for a
+    50:1 consolidation. [] on failure."""
+    try:
+        splits = yf.Ticker(f"{symbol}.NS").splits
+        return [(ts.date(), float(v)) for ts, v in splits.items() if v and v > 0 and v != 1]
+    except Exception as e:
+        print(f"  Could not fetch splits for {symbol}: {e}")
+        return []
+
 
 def fetch_current_market_caps(symbols):
     """

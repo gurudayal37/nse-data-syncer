@@ -25,6 +25,29 @@ from .constants import (
     VALIDATION_RECORDS_COUNT,
 )
 from .helpers import validate_data_mismatch
+from .fetcher import fetch_split_factors
+from .price_sanity import sanitize_ohlcv
+
+OHLCV_COLS = ['Open', 'High', 'Low', 'Close', 'Volume']
+
+
+def clean_fetched(sym, df):
+    """Repair bad ticks and unadjusted split breaks in a freshly fetched frame
+    (see app/price_sanity.py). Uses the split events inside the frame first;
+    only if a break is still unexplained does it ask Yahoo for the symbol's
+    full split list (a split can be dated far outside the fetch window, e.g.
+    across a long suspension). Returns (clean_df, report)."""
+    splits_in_window = []
+    if 'Stock Splits' in df.columns:
+        splits_in_window = [(d, float(v)) for d, v in df['Stock Splits'].items() if v and v > 0 and v != 1]
+    raw = df[[c for c in OHLCV_COLS if c in df.columns]]
+
+    clean, report = sanitize_ohlcv(raw, splits_in_window)
+    if report.unexplained:
+        clean, report = sanitize_ohlcv(raw, splits_in_window + fetch_split_factors(sym))
+    if report.changed or report.unexplained:
+        print(f"    🧹 {sym}: {report.summary()}")
+    return clean, report
 
 def main():
     parser = argparse.ArgumentParser(description="NSE Stock Data Syncer (Optimized)")
@@ -193,33 +216,32 @@ def main():
             valid_data_dict = {}
             resync_list = []
             
-            for sym, df_new in data_dict.items():
+            for sym, df_raw in data_dict.items():
                 last_records = validation_data.get(sym, {})
-                if validate_data_mismatch(sym, df_new, last_records):
-                    print(f"    ⚠️  Mismatch confirmed for {sym}. Cleaning up and re-syncing...")
-                    sid = symbol_map.get(sym)
-                    if sid:
-                        db_manager.delete_stock_prices(sid)
+                df_new, sanity = clean_fetched(sym, df_raw)
+
+                sid_check = symbol_map.get(sym)
+                raw_last = last_synced_dates.get(sid_check) if sid_check else None
+                last_known_date = raw_last.date() if isinstance(raw_last, datetime) else raw_last
+
+                # A jump no corporate action explains, landing in data we have
+                # not stored yet (or at the seam with stored data), means our
+                # stored history and the provider's no longer agree on units.
+                # Rebuild from full history, where the split list is complete.
+                # Breaks already stored are left alone so this cannot loop daily.
+                fresh_break = last_known_date and any(
+                    d > last_known_date for d, _, _ in sanity.unexplained)
+
+                if fresh_break or validate_data_mismatch(sym, df_new, last_records):
+                    reason = "unexplained price break in new data" if fresh_break else "mismatch with stored history"
+                    print(f"    ⚠️  {sym}: {reason}. Re-syncing full history...")
+                    if symbol_map.get(sym):
                         resync_list.append(sym)
                 else:
                     # VALIDATION PASSED using valid_data_dict
                     # Now we must filter out the overlap data to avoid duplicates
                     # We only want to insert records strictly AFTER the last synced date
                     input_df = df_new.copy()
-                    
-                    # Get the last synced date for this specific symbol
-                    # We use validation_data keys (dates) to find the max, or look up in last_synced_dates global map?
-                    # Using global map is safer/faster here since we have it.
-                    sid_check = symbol_map.get(sym)
-                    last_known_date = None
-                    
-                    if sid_check:
-                         raw_date = last_synced_dates.get(sid_check)
-                         if isinstance(raw_date, datetime):
-                             last_known_date = raw_date.date()
-                         else:
-                             last_known_date = raw_date
-                    
                     if last_known_date:
                         input_df = input_df[input_df.index > last_known_date]
                     
@@ -232,9 +254,18 @@ def main():
                 # Fetch full history (start_date=None)
                 full_data_dict = fetch_batch_data(resync_list, start_date=None)
                 for sym, df_full in full_data_dict.items():
-                     if not df_full.empty:
-                         valid_data_dict[sym] = df_full
-                         print(f"       Resynced {sym} ({len(df_full)} records).")
+                     if df_full.empty:
+                         continue
+                     df_full, _ = clean_fetched(sym, df_full)
+                     # Delete only once the replacement is in hand: a failed
+                     # refetch must not wipe a stock's history.
+                     if not args.dry_run:
+                         db_manager.delete_stock_prices(symbol_map[sym])
+                     valid_data_dict[sym] = df_full
+                     print(f"       Resynced {sym} ({len(df_full)} records).")
+                missing = set(resync_list) - set(full_data_dict)
+                if missing:
+                    print(f"       ⚠️  Full refetch returned nothing for {sorted(missing)}; kept existing history.")
 
             if not valid_data_dict:
                  print("    No valid data to insert after validation.")

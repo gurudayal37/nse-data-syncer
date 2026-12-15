@@ -3,8 +3,10 @@ from sqlalchemy import create_engine, Column, Integer, String, DateTime, Float, 
 from sqlalchemy.orm import declarative_base, sessionmaker
 from sqlalchemy.exc import SQLAlchemyError
 import pandas as pd
+from bisect import bisect_right
 from datetime import datetime, timedelta
 from dateutil.relativedelta import relativedelta
+from .price_sanity import break_dates, window_has_break
 
 # Database URL from environment variable
 DB_URL = os.getenv('DATABASE_URL')
@@ -338,29 +340,33 @@ class DatabaseManager:
     def update_performance_metrics(self, stock_id):
         """
         Calculates and updates performance metrics (1w, 1m, 3m, 6m, 1y, 3y, 5y) for a stock.
+
+        A return whose window straddles an implausible one-day jump (see
+        app/price_sanity.py: an unadjusted split/consolidation the provider
+        never explained) is stored as NULL rather than a garbage number.
         """
         session = self.Session()
         try:
-            # Get latest date and price
-            latest_record = session.query(DailyPrice.date, DailyPrice.close_price)\
-                .filter(DailyPrice.stock_id == stock_id)\
-                .order_by(DailyPrice.date.desc())\
-                .first()
-            
-            if not latest_record:
+            latest_date = session.query(func.max(DailyPrice.date))\
+                .filter(DailyPrice.stock_id == stock_id).scalar()
+            if not latest_date:
                 return
 
-            latest_date, latest_price = latest_record
-            
-            # Get latest volume
-            latest_volume_record = session.query(DailyPrice.volume)\
+            # One read covering the longest window (+ slack for holidays).
+            rows = session.query(DailyPrice.date, DailyPrice.close_price, DailyPrice.volume)\
                 .filter(DailyPrice.stock_id == stock_id)\
-                .order_by(DailyPrice.date.desc())\
-                .first()
-            latest_volume = latest_volume_record[0] if latest_volume_record else None
-            
-            # Define time deltas
-            # Define time deltas
+                .filter(DailyPrice.date >= latest_date - relativedelta(years=5, days=60))\
+                .filter(DailyPrice.close_price.isnot(None))\
+                .order_by(DailyPrice.date.asc())\
+                .all()
+            if not rows:
+                return
+
+            dates = [r[0] for r in rows]
+            closes = [r[1] for r in rows]
+            latest_date, latest_price, latest_volume = rows[-1]
+            breaks = break_dates(dates, closes)
+
             deltas = {
                 '1w': relativedelta(weeks=1),
                 '1m': relativedelta(months=1),
@@ -370,28 +376,17 @@ class DatabaseManager:
                 '3y': relativedelta(years=3),
                 '5y': relativedelta(years=5)
             }
-            
+
             metrics = {}
-            
             for period, delta in deltas.items():
-                target_date = latest_date - delta
-                
-                # Find nearest record on or before target_date
-                past_record = session.query(DailyPrice.close_price)\
-                    .filter(DailyPrice.stock_id == stock_id)\
-                    .filter(DailyPrice.date <= target_date)\
-                    .order_by(DailyPrice.date.desc())\
-                    .first()
-                
-                if past_record:
-                    past_price = past_record[0]
-                    if past_price:
+                # Nearest record on or before the target date
+                idx = bisect_right(dates, latest_date - delta) - 1
+                change = None
+                if idx >= 0:
+                    past_date, past_price = dates[idx], closes[idx]
+                    if past_price and not window_has_break(breaks, past_date, latest_date):
                         change = ((latest_price - past_price) / past_price) * 100
-                        metrics[f'change_{period}'] = change
-                    else:
-                        metrics[f'change_{period}'] = None
-                else:
-                    metrics[f'change_{period}'] = None
+                metrics[f'change_{period}'] = change
 
             # Upsert into stock_performance
             # Check if record exists
