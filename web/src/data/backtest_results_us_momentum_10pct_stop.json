@@ -57,7 +57,7 @@
     },
     "return_metrics": {
       "total_return": 40.96,
-      "benchmark_return": 1.04,
+      "benchmark_return": 1.27,
       "expectancy": 3.3,
       "net_return_after_fees": 36.73
     },
@@ -9405,7 +9405,7 @@
     {
       "month": "2026-12",
       "portfolio_return": -4.8,
-      "benchmark_return": -5.12,
+      "benchmark_return": -4.9,
       "holdings": [
         {
           "symbol": "MRNA",
