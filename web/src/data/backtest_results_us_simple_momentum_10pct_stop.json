@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 167027.67,
-      "total_fees_paid": 3978.49,
+      "end_value": 166939.95,
+      "total_fees_paid": 3978.31,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 67.03,
-      "benchmark_return": 1.27,
+      "total_return": 66.94,
+      "benchmark_return": 1.11,
       "expectancy": 4.86,
-      "net_return_after_fees": 63.05
+      "net_return_after_fees": 62.96
     },
     "risk_metrics": {
-      "max_drawdown": -11.41,
+      "max_drawdown": -11.45,
       "max_drawdown_duration": 3,
       "sharpe_ratio": 1.64,
-      "calmar_ratio": 5.88,
-      "omega_ratio": 3.08,
-      "sortino_ratio": 7.23
+      "calmar_ratio": 5.84,
+      "omega_ratio": 3.07,
+      "sortino_ratio": 7.24
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -78,8 +78,8 @@
       "best_trade": 25.33,
       "worst_trade": -9.16,
       "avg_winning_trade": 12.35,
-      "avg_losing_trade": -5.62,
-      "profit_factor": 3.08,
+      "avg_losing_trade": -5.63,
+      "profit_factor": 3.07,
       "total_stock_transactions": 149,
       "total_closed_trades": 11,
       "total_open_trades": 1,
@@ -9404,12 +9404,12 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": -4.79,
-      "benchmark_return": -4.9,
+      "portfolio_return": -4.84,
+      "benchmark_return": -5.05,
       "holdings": [
         {
           "symbol": "MRNA",
-          "return": -8.71,
+          "return": -9.42,
           "score": 6.48,
           "stop_triggered": false
         },
