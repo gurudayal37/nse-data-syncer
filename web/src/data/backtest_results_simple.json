@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 134777.83,
-      "total_fees_paid": 2619.94,
+      "end_value": 137712.62,
+      "total_fees_paid": 2625.48,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 34.78,
-      "benchmark_return": -1.77,
-      "expectancy": 2.82,
-      "net_return_after_fees": 32.16
+      "total_return": 37.71,
+      "benchmark_return": -1.79,
+      "expectancy": 3.01,
+      "net_return_after_fees": 35.09
     },
     "risk_metrics": {
       "max_drawdown": -12.53,
       "max_drawdown_duration": 2,
-      "sharpe_ratio": 1.24,
-      "calmar_ratio": 2.78,
-      "omega_ratio": 2.53,
-      "sortino_ratio": 2.32
+      "sharpe_ratio": 1.32,
+      "calmar_ratio": 3.01,
+      "omega_ratio": 2.63,
+      "sortino_ratio": 2.48
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -79,11 +79,11 @@
       "win_rate": 66.67,
       "best_trade": 16.32,
       "worst_trade": -12.53,
-      "avg_winning_trade": 6.99,
+      "avg_winning_trade": 7.27,
       "avg_losing_trade": -5.52,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 2.53,
+      "profit_factor": 2.63,
       "total_stock_transactions": 136
     }
   },
@@ -7964,82 +7964,82 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": 2.87,
-      "benchmark_return": -1.85,
+      "portfolio_return": 5.11,
+      "benchmark_return": -1.87,
       "holdings": [
         {
           "symbol": "LAURUSLABS",
-          "return": 3.43,
+          "return": 6.66,
           "score": 4.5
         },
         {
           "symbol": "STLTECH",
-          "return": -18.69,
+          "return": -16.65,
           "score": 4.27
         },
         {
           "symbol": "DIVISLAB",
-          "return": 3.65,
+          "return": 4.73,
           "score": 3.84
         },
         {
           "symbol": "ATHERENERG",
-          "return": 2.36,
+          "return": 8.6,
           "score": 3.77
         },
         {
           "symbol": "ANANDRATHI",
-          "return": -1.31,
+          "return": 2.66,
           "score": 3.31
         },
         {
           "symbol": "SANSERA",
-          "return": 8.22,
+          "return": 7.73,
           "score": 3.29
         },
         {
           "symbol": "SHILPAMED",
-          "return": 8.78,
+          "return": 11.62,
           "score": 3.1
         },
         {
           "symbol": "WELCORP",
-          "return": -5.63,
+          "return": -3.92,
           "score": 3.06
         },
         {
           "symbol": "WELSPUNLIV",
-          "return": -0.2,
+          "return": 1.92,
           "score": 2.89
         },
         {
           "symbol": "SAILIFE",
-          "return": 13.2,
+          "return": 18.02,
           "score": 2.73
         },
         {
           "symbol": "SKYGOLD",
-          "return": 1.83,
+          "return": 0.79,
           "score": 2.72
         },
         {
           "symbol": "DIACABS",
-          "return": 16.39,
+          "return": 18.18,
           "score": 2.72
         },
         {
           "symbol": "THELEELA",
-          "return": 8.3,
+          "return": 10.27,
           "score": 2.72
         },
         {
           "symbol": "GLAND",
-          "return": -4.06,
+          "return": -3.34,
           "score": 2.48
         },
         {
           "symbol": "SONACOMS",
-          "return": 6.76,
+          "return": 9.37,
           "score": 2.44
         }
       ]
