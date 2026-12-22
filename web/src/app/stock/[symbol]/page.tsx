@@ -10,6 +10,7 @@ import { ArrowLeft, TrendingUp } from 'lucide-react'
 import { notFound } from 'next/navigation'
 import athData from '@/data/backtest_results_ath.json'
 import simpleData from '@/data/backtest_results_simple.json'
+import { FnoTag } from '@/components/Fno'
 
 export const dynamic = 'force-dynamic'
 
@@ -570,7 +571,7 @@ export default async function StockPage(props: { params: Promise<{ symbol: strin
                     <div className="px-6 pt-5 pb-4 flex items-start justify-between gap-4 border-b border-slate-100">
                         <div>
                             <div className="flex items-center gap-3 flex-wrap">
-                                <h1 className="text-3xl font-bold text-slate-900 tracking-tight">{stock.name}</h1>
+                                <h1 className="text-3xl font-bold text-slate-900 tracking-tight">{stock.name}<FnoTag symbol={stock.nse_symbol} /></h1>
                                 <div className="flex items-baseline gap-2">
                                     <span className="text-2xl font-bold text-slate-800">
                                         {latest ? `₹${latest.close_price.toFixed(2)}` : '—'}

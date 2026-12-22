@@ -4,6 +4,7 @@ import prisma from '@/lib/prisma'
 import PercentageChange from '@/components/PercentageChange'
 import KeywordTabs from './KeywordTabs'
 import SeasonTabs from './SeasonTabs'
+import { FnoTag } from '@/components/Fno'
 
 export const dynamic = 'force-dynamic'
 
@@ -340,7 +341,7 @@ export default async function AnalysePage({ searchParams }: PageProps) {
 
                     <td className="px-4 py-3 font-semibold">
                       <Link href={`/stock/${row.symbol}`} className="text-blue-600 hover:underline">
-                        {row.symbol}
+                        {row.symbol}<FnoTag symbol={row.symbol} />
                       </Link>
                     </td>
 

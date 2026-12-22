@@ -231,6 +231,10 @@ model stocks {
   updated_at            DateTime?               @db.Timestamp(6)
   last_updated          DateTime?               @db.Timestamp(6)
   long_business_summary String?
+  is_fno                Boolean                 @default(false)
+  fno_lot_size          Int?
+  fno_last_expiry       DateTime?               @db.Date
+  fno_updated_at        DateTime?               @db.Timestamp(6)
   announcements         announcements[]
   concalls              concalls[]
   credit_ratings        credit_ratings[]

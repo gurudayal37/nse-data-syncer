@@ -4,6 +4,7 @@ import prisma from '@/lib/prisma'
 import AnalyseButton, { AnalysisDisplay } from './AnalyseButton'
 import TradingViewWatchlist from './TradingViewWatchlist'
 import AutoRefresh from './AutoRefresh'
+import { FnoTag } from '@/components/Fno'
 
 export const dynamic = 'force-dynamic'
 
@@ -254,7 +255,7 @@ export default async function TimelinePage({
                       <td className="px-4 py-4 font-bold whitespace-nowrap">
                         <a href={`/stock/${doc.symbol}`} target="_blank" rel="noopener noreferrer"
                           className="text-blue-600 hover:underline">
-                          {doc.symbol}
+                          {doc.symbol}<FnoTag symbol={doc.symbol} />
                         </a>
                       </td>
                       <td className="px-4 py-4 text-slate-600 text-xs">{doc.company_name}</td>
@@ -333,7 +334,7 @@ export default async function TimelinePage({
               {pending.map(s => (
                 <span key={s.symbol}
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-sm">
-                  <span className="font-semibold text-slate-700">{s.symbol}</span>
+                  <span className="font-semibold text-slate-700">{s.symbol}<FnoTag symbol={s.symbol} /></span>
                   {s.company_name && (
                     <span className="text-xs text-slate-400 max-w-[140px] truncate">{s.company_name}</span>
                   )}

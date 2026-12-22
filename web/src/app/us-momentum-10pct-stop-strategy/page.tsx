@@ -101,7 +101,7 @@ export default function USMomentum10PctStopStrategyPage() {
                             <PerformanceChart data={currentAsc} title="Equity Curve (Live Period)" showBenchmark={true} benchmarkName="S&P 500" />
                         </div>
                         <div className="mt-8">
-                            <PerformanceTable data={currentDesc} title="Monthly Live Performance" />
+                            <PerformanceTable showFno={false} data={currentDesc} title="Monthly Live Performance" />
                         </div>
                     </div>
                 )}
@@ -130,7 +130,7 @@ export default function USMomentum10PctStopStrategyPage() {
                         <PerformanceChart data={backtestAsc} title="Historical Equity Curve" showBenchmark={true} benchmarkName="S&P 500" />
                     </div>
                     <div className="mt-8">
-                        <PerformanceTable data={backtestDesc} title="Monthly Backtest Returns" />
+                        <PerformanceTable showFno={false} data={backtestDesc} title="Monthly Backtest Returns" />
                     </div>
                 </div>
 

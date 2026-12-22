@@ -79,6 +79,15 @@ jobs:
         run: |
           python scripts/sync_new_listings.py
 
+      # No Dhan login here - the instrument master is a public file. Runs
+      # after new listings so a stock that enters F&O right after listing
+      # already has its stocks row.
+      - name: Sync F&O Eligibility Flags (Dhan)
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          python scripts/sync_fno_stocks.py
+
       - name: Sync ETF Data (Dhan)
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
@@ -98,4 +107,4 @@ jobs:
           python scripts/compute_etf_live_strategy.py
 
       - name: Log completion
-        run: echo "Dhan data sync (index, SME, new listings, ETFs, live strategy picks) completed at $(date)"
+        run: echo "Dhan data sync (index, SME, new listings, F&O flags, ETFs, live strategy picks) completed at $(date)"

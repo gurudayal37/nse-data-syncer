@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import { FnoProvider } from "@/components/Fno";
+import { getFnoSymbols } from "@/lib/fno";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,18 +20,21 @@ export const metadata: Metadata = {
   description: "Systematic momentum investing for Indian equities — live rankings, backtested strategies, and research tools.",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const fnoSymbols = await getFnoSymbols();
   return (
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navbar />
-        {children}
+        <FnoProvider symbols={fnoSymbols}>
+          <Navbar />
+          {children}
+        </FnoProvider>
       </body>
     </html>
   );

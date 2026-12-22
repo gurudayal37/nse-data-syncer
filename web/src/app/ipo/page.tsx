@@ -5,6 +5,7 @@ import PercentageChange from '@/components/PercentageChange'
 import Pagination from '@/components/Pagination'
 import Search from '@/components/Search'
 import CopyWatchlist from '@/components/CopyWatchlist'
+import { FnoTag } from '@/components/Fno'
 
 export const dynamic = 'force-dynamic'
 
@@ -295,7 +296,7 @@ export default async function IPOPage(props: IPOPageProps) {
                     <tr key={`${r.board}-${r.id}`} className="hover:bg-slate-50 transition-colors">
                       <td className="px-4 py-3 font-semibold">
                         <Link href={detailHref} className="text-blue-600 hover:underline">
-                          {r.symbol}
+                          {r.symbol}<FnoTag symbol={r.symbol} />
                         </Link>
                       </td>
                       <td className="px-4 py-3 text-slate-500 truncate max-w-[180px]" title={r.name || ''}>

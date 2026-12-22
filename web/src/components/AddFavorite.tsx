@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef, KeyboardEvent } from 'react'
 import { useRouter } from 'next/navigation'
 import { Search, Plus } from 'lucide-react'
+import { FnoTag } from '@/components/Fno'
 
 interface Result {
   symbol: string
@@ -91,7 +92,7 @@ export default function AddFavorite() {
               className={`flex items-center justify-between gap-2 px-3 py-2 cursor-pointer text-sm ${highlighted === i ? 'bg-indigo-50 text-indigo-700' : 'text-slate-700 hover:bg-slate-50'}`}
             >
               <div className="min-w-0">
-                <span className="font-semibold">{r.symbol}</span>
+                <span className="font-semibold">{r.symbol}<FnoTag symbol={r.symbol} /></span>
                 <span className="text-xs text-slate-500 ml-2 truncate">{r.name}</span>
               </div>
               <Plus className="w-3.5 h-3.5 shrink-0 text-slate-400" />

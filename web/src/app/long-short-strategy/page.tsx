@@ -11,6 +11,7 @@ import PerformanceChart from '@/components/strategy/PerformanceChart'
 import CagrCards from '@/components/strategy/CagrCards'
 import YearlyReturnsTable from '@/components/strategy/YearlyReturnsTable'
 import KeyInsights from '@/components/strategy/KeyInsights'
+import { FnoTag } from '@/components/Fno'
 
 // Inline monthly table that shows long + short leg breakdown
 function LongShortTable({ data, title }: { data: any[]; title: string }) {
@@ -82,7 +83,7 @@ function LongShortTable({ data, title }: { data: any[]; title: string }) {
                                                                 <div key={j} className="flex justify-between items-center bg-white px-3 py-1.5 rounded border border-green-100">
                                                                     <div className="flex items-center gap-2">
                                                                         <span className="text-[10px] font-bold text-green-700 bg-green-50 px-1.5 py-0.5 rounded">L</span>
-                                                                        <span className="font-medium text-gray-700 text-xs">{h.symbol}</span>
+                                                                        <span className="font-medium text-gray-700 text-xs">{h.symbol}<FnoTag symbol={h.symbol} /></span>
                                                                         <span className="text-[10px] text-gray-400">z={h.score}</span>
                                                                     </div>
                                                                     <span className={`text-xs font-semibold ${h.return >= 0 ? 'text-green-600' : 'text-red-500'}`}>
@@ -99,7 +100,7 @@ function LongShortTable({ data, title }: { data: any[]; title: string }) {
                                                                 <div key={j} className="flex justify-between items-center bg-white px-3 py-1.5 rounded border border-red-100">
                                                                     <div className="flex items-center gap-2">
                                                                         <span className="text-[10px] font-bold text-red-700 bg-red-50 px-1.5 py-0.5 rounded">S</span>
-                                                                        <span className="font-medium text-gray-700 text-xs">{h.symbol}</span>
+                                                                        <span className="font-medium text-gray-700 text-xs">{h.symbol}<FnoTag symbol={h.symbol} /></span>
                                                                         <span className="text-[10px] text-gray-400">z={h.score}</span>
                                                                     </div>
                                                                     <span className={`text-xs font-semibold ${h.return >= 0 ? 'text-green-600' : 'text-red-500'}`}>

@@ -7,6 +7,7 @@ import AddFavorite from '@/components/AddFavorite'
 import RemoveFavoriteButton from '@/components/RemoveFavoriteButton'
 import { daysAgo, fmtDaysAgo, pctFromHigh, fetchPriceStats } from '@/lib/priceStats'
 import type { Stock } from '@/types/stock'
+import { FnoTag } from '@/components/Fno'
 
 export const dynamic = 'force-dynamic'
 
@@ -176,7 +177,7 @@ export default async function FavoritesPage(props: PageProps) {
                     <tr key={row.id} className="hover:bg-slate-50 transition-colors">
                       <td className="px-4 py-3 font-semibold">
                         <Link href={`/stock/${row.symbol}`} className="text-blue-600 hover:underline">
-                          {row.symbol}
+                          {row.symbol}<FnoTag symbol={row.symbol} />
                         </Link>
                       </td>
 

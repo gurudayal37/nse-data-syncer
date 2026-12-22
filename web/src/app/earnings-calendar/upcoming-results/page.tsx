@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ChevronLeft, ChevronRight, Calendar, ArrowRight, Clock } from 'lucide-react'
 import prisma from '@/lib/prisma'
 import ScrollToToday from './ScrollToToday'
+import { FnoTag } from '@/components/Fno'
 
 export const dynamic = 'force-dynamic'
 
@@ -174,7 +175,7 @@ export default async function EarningsCalendarPage({ searchParams }: PageProps) 
                       `}
                     >
                       <span className="font-bold text-xs text-slate-500 group-hover:text-sky-500 transition-colors">
-                        {m.symbol}
+                        {m.symbol}<FnoTag symbol={m.symbol} />
                       </span>
                       <span className={`text-[11px] max-w-[160px] truncate ${isPast ? 'text-slate-300' : 'text-slate-500'} group-hover:text-sky-600 transition-colors`}>
                         {m.company_name}

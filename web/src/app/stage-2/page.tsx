@@ -5,6 +5,7 @@ import prisma from '@/lib/prisma'
 import PercentageChange from '@/components/PercentageChange'
 import Search from '@/components/Search'
 import CopyWatchlist from '@/components/CopyWatchlist'
+import { FnoTag } from '@/components/Fno'
 
 export const dynamic = 'force-dynamic'
 
@@ -210,7 +211,7 @@ export default async function Stage2Page(props: PageProps) {
                                                 href={`/stock/${c.nse_symbol}`}
                                                 className="inline-flex flex-col bg-white border border-emerald-200 rounded-lg px-3 py-1.5 hover:border-emerald-400 hover:shadow-sm transition-all"
                                             >
-                                                <span className="text-xs font-bold text-emerald-700">{c.nse_symbol}</span>
+                                                <span className="text-xs font-bold text-emerald-700">{c.nse_symbol}<FnoTag symbol={c.nse_symbol} /></span>
                                                 <span className="text-[10px] text-gray-400 leading-tight max-w-[120px] truncate">{c.stock_name}</span>
                                             </Link>
                                         ))}
@@ -232,7 +233,7 @@ export default async function Stage2Page(props: PageProps) {
                                                 href={`/stock/${c.nse_symbol}`}
                                                 className="inline-flex flex-col bg-white border border-red-200 rounded-lg px-3 py-1.5 hover:border-red-400 hover:shadow-sm transition-all"
                                             >
-                                                <span className="text-xs font-bold text-red-600">{c.nse_symbol}</span>
+                                                <span className="text-xs font-bold text-red-600">{c.nse_symbol}<FnoTag symbol={c.nse_symbol} /></span>
                                                 <span className="text-[10px] text-gray-400 leading-tight max-w-[120px] truncate">{c.stock_name}</span>
                                             </Link>
                                         ))}
@@ -324,7 +325,7 @@ export default async function Stage2Page(props: PageProps) {
                                         <tr key={stock.id} className="hover:bg-gray-50 transition-colors">
                                             <td className="px-6 py-4 font-medium text-gray-900">
                                                 <Link href={`/stock/${stock.nse_symbol}`} className="hover:text-emerald-600 hover:underline">
-                                                    {stock.nse_symbol}
+                                                    {stock.nse_symbol}<FnoTag symbol={stock.nse_symbol} />
                                                 </Link>
                                             </td>
                                             <td className="px-6 py-4 text-gray-600 max-w-[200px] truncate" title={stock.name}>

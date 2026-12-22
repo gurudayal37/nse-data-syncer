@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { TrendingUp, TrendingDown, ChevronDown, ChevronRight } from 'lucide-react';
+import { FnoTag } from '@/components/Fno'
 
 interface PerformanceTableProps {
     data: any[];
@@ -8,6 +9,7 @@ interface PerformanceTableProps {
     indexOffset?: number; // Used to avoid key collision if multiple tables exist
     timeKey?: string;
     timeLabel?: string;
+    showFno?: boolean; // false for non-NSE (US) strategies
 }
 
 export default function PerformanceTable({
@@ -16,7 +18,8 @@ export default function PerformanceTable({
     subtitle,
     indexOffset = 0,
     timeKey = 'month',
-    timeLabel = 'Month'
+    timeLabel = 'Month',
+    showFno = true,
 }: PerformanceTableProps) {
     const [expandedRows, setExpandedRows] = useState<Set<number>>(new Set());
 
@@ -93,7 +96,7 @@ export default function PerformanceTable({
                                                         <div key={j} className={`px-3 py-2 rounded border ${holding.stop_triggered ? 'bg-red-50 border-red-200' : 'bg-white border-gray-200'}`}>
                                                             <div className="flex justify-between items-center">
                                                                 <div className="flex items-center gap-2">
-                                                                    <span className="font-medium text-gray-700">{holding.symbol}</span>
+                                                                    <span className="font-medium text-gray-700">{holding.symbol}{showFno && <FnoTag symbol={holding.symbol} />}</span>
                                                                     {holding.score !== undefined && (
                                                                         <span className="text-[10px] text-gray-500 bg-gray-100 px-1.5 rounded" title="Momentum Score">
                                                                             {holding.score}

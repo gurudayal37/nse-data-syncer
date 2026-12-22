@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { ArrowLeft, TrendingUp, TrendingDown, Activity, Clock, Calendar } from 'lucide-react'
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts'
 import athData from '@/data/backtest_results_ath.json'
+import { FnoTag } from '@/components/Fno'
 
 // Define types based on our JSON structure
 type Trade = {
@@ -196,7 +197,7 @@ export default function ATHStrategyPage() {
                                                         href={`/stock/${stock.symbol}`}
                                                         className="font-semibold text-blue-700 hover:text-blue-900 hover:underline"
                                                     >
-                                                        {stock.symbol}
+                                                        {stock.symbol}<FnoTag symbol={stock.symbol} />
                                                     </Link>
                                                 </td>
                                                 <td className="px-4 py-3 text-gray-700">
@@ -412,7 +413,7 @@ export default function ATHStrategyPage() {
                                     <tr key={i} className="hover:bg-gray-50">
                                         <td className="px-6 py-4 font-medium text-gray-900">
                                             <Link href={`/stock/${trade.symbol}`} className="hover:text-blue-600 hover:underline">
-                                                {trade.symbol}
+                                                {trade.symbol}<FnoTag symbol={trade.symbol} />
                                             </Link>
                                         </td>
                                         <td className="px-6 py-4">

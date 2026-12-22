@@ -13,6 +13,7 @@ import PerformanceTable from '@/components/strategy/PerformanceTable'
 import CagrCards from '@/components/strategy/CagrCards'
 import YearlyReturnsTable from '@/components/strategy/YearlyReturnsTable'
 import KeyInsights from '@/components/strategy/KeyInsights'
+import { FnoTag } from '@/components/Fno'
 
 export default function MomentumStrategyPage() {
     const data = backtestData as any
@@ -84,7 +85,7 @@ export default function MomentumStrategyPage() {
                                         {picks.stocks.map((s: any) => (
                                             <tr key={s.symbol} className="hover:bg-gray-50 transition-colors">
                                                 <td className="px-4 py-2.5 text-center text-gray-400 text-xs font-mono">{s.rank}</td>
-                                                <td className="px-4 py-2.5 font-bold text-gray-900 font-mono text-xs">{s.symbol}</td>
+                                                <td className="px-4 py-2.5 font-bold text-gray-900 font-mono text-xs">{s.symbol}<FnoTag symbol={s.symbol} /></td>
                                                 <td className="px-4 py-2.5 text-gray-600 text-xs">{s.name}</td>
                                                 <td className="px-4 py-2.5 text-right text-gray-600 text-xs font-mono">
                                                     {s.market_cap_cr != null ? `₹${s.market_cap_cr.toLocaleString('en-IN')}` : '—'}

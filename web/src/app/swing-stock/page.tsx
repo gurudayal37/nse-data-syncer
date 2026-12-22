@@ -5,6 +5,7 @@ import prisma from '@/lib/prisma'
 import PercentageChange from '@/components/PercentageChange'
 import Search from '@/components/Search'
 import CopyWatchlist from '@/components/CopyWatchlist'
+import { FnoTag } from '@/components/Fno'
 
 const TOP_N = 25
 
@@ -232,7 +233,7 @@ export default async function SwingStockPage(props: PageProps) {
                                         <tr key={stock.id} className="hover:bg-gray-50 transition-colors">
                                             <td className="px-6 py-4 font-medium text-gray-900">
                                                 <Link href={`/stock/${stock.nse_symbol}`} className="hover:text-orange-600 hover:underline">
-                                                    {stock.nse_symbol}
+                                                    {stock.nse_symbol}<FnoTag symbol={stock.nse_symbol} />
                                                 </Link>
                                             </td>
                                             <td className="px-6 py-4 text-gray-600 max-w-[200px] truncate" title={stock.name ?? undefined}>

@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef, KeyboardEvent } from 'react'
 import { useRouter } from 'next/navigation'
 import { Search, TrendingUp, BarChart2, Building2 } from 'lucide-react'
+import { FnoTag } from '@/components/Fno'
 
 interface Result {
   symbol: string
@@ -96,7 +97,7 @@ export default function GlobalSearch({ compact = false }: { compact?: boolean })
                 {r.type === 'etf' ? <BarChart2 className="w-3.5 h-3.5" /> : r.type === 'sme' ? <Building2 className="w-3.5 h-3.5" /> : <TrendingUp className="w-3.5 h-3.5" />}
               </div>
               <div className="min-w-0 flex-1">
-                <span className="text-sm font-semibold text-slate-800">{r.symbol}</span>
+                <span className="text-sm font-semibold text-slate-800">{r.symbol}{r.type === 'stock' && <FnoTag symbol={r.symbol} />}</span>
                 <span className="text-xs text-slate-500 ml-2">{r.name}</span>
               </div>
               <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full shrink-0 ${r.type === 'etf' ? 'bg-emerald-50 text-emerald-600 border border-emerald-100' : r.type === 'sme' ? 'bg-amber-50 text-amber-600 border border-amber-100' : 'bg-blue-50 text-blue-600 border border-blue-100'}`}>

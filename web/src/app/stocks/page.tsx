@@ -8,6 +8,7 @@ import Search from '@/components/Search'
 import StocksFilters from '@/components/StocksFilters'
 import type { Stock } from '@/types/stock'
 import { daysAgo, fmtDaysAgo, pctFromHigh, fetchPriceStats, type PriceStats } from '@/lib/priceStats'
+import { FnoTag } from '@/components/Fno'
 
 export const dynamic = 'force-dynamic'
 
@@ -362,7 +363,7 @@ export default async function Dashboard(props: DashboardProps) {
                       {/* Symbol */}
                       <td className="px-4 py-3 font-semibold">
                         <Link href={detailHref} className="text-blue-600 hover:underline">
-                          {row.symbol}
+                          {row.symbol}<FnoTag symbol={row.symbol} />
                         </Link>
                       </td>
 

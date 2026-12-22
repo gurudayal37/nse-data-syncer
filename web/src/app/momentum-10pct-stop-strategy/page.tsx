@@ -14,6 +14,7 @@ import PerformanceTable from '@/components/strategy/PerformanceTable'
 import CagrCards from '@/components/strategy/CagrCards'
 import YearlyReturnsTable from '@/components/strategy/YearlyReturnsTable'
 import KeyInsights from '@/components/strategy/KeyInsights'
+import { FnoTag } from '@/components/Fno'
 
 export default function Momentum10PctStopStrategyPage() {
     const data = backtestData as any
@@ -116,7 +117,7 @@ export default function Momentum10PctStopStrategyPage() {
                                             <tbody className="divide-y divide-red-50">
                                                 {actionHits.map((a: any) => (
                                                     <tr key={a.symbol} className="bg-white">
-                                                        <td className="px-4 py-2.5 font-bold text-red-700 font-mono text-xs">{a.symbol}</td>
+                                                        <td className="px-4 py-2.5 font-bold text-red-700 font-mono text-xs">{a.symbol}<FnoTag symbol={a.symbol} /></td>
                                                         <td className="px-4 py-2.5 text-gray-600 text-xs">{a.name}</td>
                                                         <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-600">₹{a.entry_price.toLocaleString('en-IN')}</td>
                                                         <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-600">₹{a.current_close.toLocaleString('en-IN')}</td>
@@ -156,7 +157,7 @@ export default function Momentum10PctStopStrategyPage() {
                                             <tbody className="divide-y divide-orange-50">
                                                 {exitedHits.map((a: any) => (
                                                     <tr key={a.symbol} className="bg-white">
-                                                        <td className="px-4 py-2.5 font-bold text-orange-700 font-mono text-xs">{a.symbol}</td>
+                                                        <td className="px-4 py-2.5 font-bold text-orange-700 font-mono text-xs">{a.symbol}<FnoTag symbol={a.symbol} /></td>
                                                         <td className="px-4 py-2.5 text-gray-600 text-xs">{a.name}</td>
                                                         <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-600">₹{a.entry_price.toLocaleString('en-IN')}</td>
                                                         <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-500">{a.stop_date}</td>
@@ -218,7 +219,7 @@ export default function Momentum10PctStopStrategyPage() {
                                         {picks.stocks.map((s: any) => (
                                             <tr key={s.symbol} className="hover:bg-gray-50 transition-colors">
                                                 <td className="px-4 py-2.5 text-center text-gray-400 text-xs font-mono">{s.rank}</td>
-                                                <td className="px-4 py-2.5 font-bold text-gray-900 font-mono text-xs">{s.symbol}</td>
+                                                <td className="px-4 py-2.5 font-bold text-gray-900 font-mono text-xs">{s.symbol}<FnoTag symbol={s.symbol} /></td>
                                                 <td className="px-4 py-2.5 text-gray-600 text-xs">{s.name}</td>
                                                 <td className="px-4 py-2.5 text-right text-gray-600 text-xs font-mono">
                                                     {s.market_cap_cr != null ? `₹${s.market_cap_cr.toLocaleString('en-IN')}` : '—'}

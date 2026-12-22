@@ -5,6 +5,7 @@ import PercentageChange from '@/components/PercentageChange'
 import Search from '@/components/Search'
 import CopyWatchlist from '@/components/CopyWatchlist'
 import TightFlagFilters from '@/components/TightFlagFilters'
+import { FnoTag } from '@/components/Fno'
 
 export const dynamic = 'force-dynamic'
 
@@ -256,7 +257,7 @@ export default async function TightFlagPage(props: PageProps) {
                                         <tr key={row.stock_id} className="hover:bg-slate-50 transition-colors">
                                             <td className="px-4 py-3 font-semibold">
                                                 <Link href={`/stock/${stock!.nse_symbol}`} className="text-blue-600 hover:underline">
-                                                    {stock!.nse_symbol}
+                                                    {stock!.nse_symbol}<FnoTag symbol={stock!.nse_symbol} />
                                                 </Link>
                                             </td>
                                             <td className="px-4 py-3 text-slate-500 truncate max-w-[180px]" title={stock!.name || ''}>

@@ -4,6 +4,7 @@ import { Fragment, useState } from 'react'
 import Link from 'next/link'
 import { ArrowLeft, TrendingDown, ChevronDown, ChevronRight } from 'lucide-react'
 import swingData from '@/data/backtest_results_swing_setup.json'
+import { FnoTag } from '@/components/Fno'
 
 type HorizonStats = {
     n: number
@@ -150,7 +151,7 @@ function MonthTradesTable({ trades }: { trades: Trade[] }) {
                     {trades.map((t, i) => (
                         <tr key={`${t.symbol}-${t.date}-${i}`} className="hover:bg-gray-50 transition-colors">
                             <td className="px-6 py-3 font-medium text-gray-900">
-                                <Link href={`/stock/${encodeURIComponent(t.symbol)}`} className="hover:underline text-blue-600">{t.symbol}</Link>
+                                <Link href={`/stock/${encodeURIComponent(t.symbol)}`} className="hover:underline text-blue-600">{t.symbol}</Link><FnoTag symbol={t.symbol} />
                             </td>
                             <td className="px-6 py-3">{t.date}</td>
                             <td className="px-6 py-3 text-right">₹{t.entry_price.toFixed(2)}</td>
