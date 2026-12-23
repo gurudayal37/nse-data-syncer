@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 136949.06,
-      "total_fees_paid": 2593.82,
+      "end_value": 138682.09,
+      "total_fees_paid": 2597.0,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 36.95,
-      "benchmark_return": -2.54,
-      "expectancy": 2.89,
-      "net_return_after_fees": 34.36
+      "total_return": 38.68,
+      "benchmark_return": -2.31,
+      "expectancy": 3.0,
+      "net_return_after_fees": 36.09
     },
     "risk_metrics": {
       "max_drawdown": -9.21,
       "max_drawdown_duration": 2,
-      "sharpe_ratio": 1.42,
-      "calmar_ratio": 4.01,
-      "omega_ratio": 3.0,
-      "sortino_ratio": 4.0
+      "sharpe_ratio": 1.47,
+      "calmar_ratio": 4.2,
+      "omega_ratio": 3.08,
+      "sortino_ratio": 4.15
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -79,11 +79,11 @@
       "win_rate": 75.0,
       "best_trade": 16.32,
       "worst_trade": -9.21,
-      "avg_winning_trade": 5.78,
+      "avg_winning_trade": 5.93,
       "avg_losing_trade": -5.78,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 3.0,
+      "profit_factor": 3.08,
       "total_stock_transactions": 132
     }
   },
@@ -15164,12 +15164,12 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": 3.52,
-      "benchmark_return": -2.62,
+      "portfolio_return": 4.83,
+      "benchmark_return": -2.39,
       "holdings": [
         {
           "symbol": "LAURUSLABS",
-          "return": 11.12,
+          "return": 11.95,
           "score": 4.5,
           "entry_price": 2573.7,
           "stop_triggered": false,
@@ -15189,7 +15189,7 @@
         },
         {
           "symbol": "DIVISLAB",
-          "return": 6.3,
+          "return": 5.99,
           "score": 3.84,
           "entry_price": 12158.5,
           "stop_triggered": false,
@@ -15199,7 +15199,7 @@
         },
         {
           "symbol": "ATHERENERG",
-          "return": 7.85,
+          "return": 7.84,
           "score": 3.77,
           "entry_price": 2002.8,
           "stop_triggered": false,
@@ -15209,7 +15209,7 @@
         },
         {
           "symbol": "ANANDRATHI",
-          "return": 1.96,
+          "return": 2.54,
           "score": 3.31,
           "entry_price": 2440.0,
           "stop_triggered": false,
@@ -15219,7 +15219,7 @@
         },
         {
           "symbol": "SANSERA",
-          "return": 7.15,
+          "return": 9.78,
           "score": 3.29,
           "entry_price": 4871.1,
           "stop_triggered": false,
@@ -15229,7 +15229,7 @@
         },
         {
           "symbol": "SHILPAMED",
-          "return": 5.6,
+          "return": 8.17,
           "score": 3.1,
           "entry_price": 890.85,
           "stop_triggered": false,
@@ -15239,7 +15239,7 @@
         },
         {
           "symbol": "WELCORP",
-          "return": -1.1,
+          "return": -0.1,
           "score": 3.06,
           "entry_price": 2319.8,
           "stop_triggered": false,
@@ -15249,7 +15249,7 @@
         },
         {
           "symbol": "WELSPUNLIV",
-          "return": -8.92,
+          "return": -4.93,
           "score": 2.89,
           "entry_price": 286.78,
           "stop_triggered": false,
@@ -15259,7 +15259,7 @@
         },
         {
           "symbol": "SAILIFE",
-          "return": 15.9,
+          "return": 21.36,
           "score": 2.73,
           "entry_price": 1827.6,
           "stop_triggered": false,
@@ -15269,7 +15269,7 @@
         },
         {
           "symbol": "SKYGOLD",
-          "return": 2.95,
+          "return": 3.42,
           "score": 2.72,
           "entry_price": 872.4,
           "stop_triggered": false,
@@ -15279,7 +15279,7 @@
         },
         {
           "symbol": "DIACABS",
-          "return": 10.38,
+          "return": 12.64,
           "score": 2.72,
           "entry_price": 355.65,
           "stop_triggered": false,
@@ -15289,7 +15289,7 @@
         },
         {
           "symbol": "THELEELA",
-          "return": 9.73,
+          "return": 7.68,
           "score": 2.72,
           "entry_price": 709.85,
           "stop_triggered": false,
@@ -15299,7 +15299,7 @@
         },
         {
           "symbol": "GLAND",
-          "return": -4.05,
+          "return": -3.27,
           "score": 2.48,
           "entry_price": 3468.8,
           "stop_triggered": false,
@@ -15309,7 +15309,7 @@
         },
         {
           "symbol": "SONACOMS",
-          "return": 5.12,
+          "return": 6.52,
           "score": 2.44,
           "entry_price": 918.9,
           "stop_triggered": false,
