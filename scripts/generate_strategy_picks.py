@@ -3,7 +3,7 @@ Generate next-month stock picks for active strategies.
 
 Reads current momentum ratios from stock_performance (already computed by
 app/momentum.py after each daily sync), re-normalises z-scores within the
-High Cap universe, and writes the top-15 selections to
+universe (market_cap >= MIN_MARKET_CAP_CR), and writes the top-15 selections to
 web/src/data/strategy_picks.json.
 
 Run this AFTER the momentum calculation step every day.  On the evening of
@@ -22,16 +22,19 @@ from sqlalchemy import text
 from dotenv import load_dotenv
 
 base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# Load only DATABASE_URL from web/.env — do NOT use MIN_MARKET_CAP_CR from there.
-# That env var controls the Vercel display filter (1500 Cr) which differs from
-# the backtest universe threshold (2000 Cr). Picks must match the backtest exactly.
+# DATABASE_URL and MIN_MARKET_CAP_CR come from the environment (GitHub secrets / repo variable
+# in CI, web/.env locally). The universe cutoff is the same MIN_MARKET_CAP_CR the backtest
+# scripts read, so the picks always match the stocks the strategies actually hold.
 load_dotenv(os.path.join(base_dir, 'web', '.env'))
 
 sys.path.append(base_dir)
 from app.database import DatabaseManager
 
-# Must match the backtest scripts — do not read from env.
-HIGH_CAP_THRESHOLD_CR = 2000
+def get_min_market_cap_cr() -> float:
+    val = os.getenv('MIN_MARKET_CAP_CR')
+    if not val:
+        raise SystemExit('MIN_MARKET_CAP_CR is not set (GitHub repo variable in CI, web/.env locally).')
+    return float(val)
 
 
 def zscore_col(series: pd.Series) -> pd.Series:
@@ -73,7 +76,7 @@ def main():
     db = DatabaseManager()
     session = db.Session()
 
-    min_mcap_cr = HIGH_CAP_THRESHOLD_CR
+    min_mcap_cr = get_min_market_cap_cr()
     min_mcap    = min_mcap_cr * 1e7
 
     print(f"Fetching High Cap stocks (market_cap >= {min_mcap_cr} Cr)...")
@@ -127,7 +130,8 @@ def main():
     output = {
         'generated_at': datetime.now().isoformat(timespec='seconds'),
         'as_of_date':   as_of,
-        'universe':     f'High Cap (market_cap >= {min_mcap_cr} Cr)',
+        'universe':     f'High Cap (market_cap >= {min_mcap_cr:g} Cr)',
+        'min_market_cap_cr': min_mcap_cr,
         'universe_size': int(len(df)),
         'picks': {
             'momentum': {
