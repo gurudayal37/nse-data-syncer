@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 141462.44,
-      "total_fees_paid": 4232.45,
+      "end_value": 141921.44,
+      "total_fees_paid": 4233.58,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 41.46,
-      "benchmark_return": 6.98,
-      "expectancy": 3.33,
-      "net_return_after_fees": 37.23
+      "total_return": 41.92,
+      "benchmark_return": 7.74,
+      "expectancy": 3.36,
+      "net_return_after_fees": 37.69
     },
     "risk_metrics": {
-      "max_drawdown": -13.54,
+      "max_drawdown": -13.26,
       "max_drawdown_duration": 6,
-      "sharpe_ratio": 1.27,
-      "calmar_ratio": 3.06,
-      "omega_ratio": 2.41,
-      "sortino_ratio": 4.09
+      "sharpe_ratio": 1.28,
+      "calmar_ratio": 3.16,
+      "omega_ratio": 2.43,
+      "sortino_ratio": 4.08
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -78,8 +78,8 @@
       "best_trade": 18.68,
       "worst_trade": -10.0,
       "avg_winning_trade": 9.76,
-      "avg_losing_trade": -5.68,
-      "profit_factor": 2.41,
+      "avg_losing_trade": -5.61,
+      "profit_factor": 2.43,
       "total_stock_transactions": 177,
       "total_closed_trades": 11,
       "total_open_trades": 1,
@@ -9404,18 +9404,18 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": -4.46,
-      "benchmark_return": 0.46,
+      "portfolio_return": -4.15,
+      "benchmark_return": 1.17,
       "holdings": [
         {
           "symbol": "MRNA",
-          "return": 3.41,
+          "return": 2.9,
           "score": 4.84,
           "stop_triggered": false
         },
         {
           "symbol": "TAK",
-          "return": -4.85,
+          "return": -5.16,
           "score": 3.18,
           "stop_triggered": false
         },
@@ -9427,31 +9427,31 @@
         },
         {
           "symbol": "SN",
-          "return": 0.03,
+          "return": 3.8,
           "score": 2.89,
           "stop_triggered": false
         },
         {
           "symbol": "APLE",
-          "return": -4.54,
+          "return": -4.95,
           "score": 2.79,
           "stop_triggered": false
         },
         {
           "symbol": "VNT",
-          "return": -4.26,
+          "return": -3.11,
           "score": 2.38,
           "stop_triggered": false
         },
         {
           "symbol": "RPRX",
-          "return": -3.61,
+          "return": -3.53,
           "score": 2.38,
           "stop_triggered": false
         },
         {
           "symbol": "VTRS",
-          "return": -2.77,
+          "return": -3.56,
           "score": 2.21,
           "stop_triggered": false
         },
@@ -9469,31 +9469,31 @@
         },
         {
           "symbol": "DD",
-          "return": -2.72,
+          "return": -2.24,
           "score": 2.1,
           "stop_triggered": false
         },
         {
           "symbol": "DRH",
-          "return": -1.19,
+          "return": -1.34,
           "score": 2.09,
           "stop_triggered": false
         },
         {
           "symbol": "BDX",
-          "return": -3.81,
+          "return": -2.84,
           "score": 2.08,
           "stop_triggered": false
         },
         {
           "symbol": "CBC",
-          "return": -7.59,
+          "return": -7.07,
           "score": 2.07,
           "stop_triggered": false
         },
         {
           "symbol": "TRV",
-          "return": -4.93,
+          "return": -5.08,
           "score": 2.07,
           "stop_triggered": false
         }
