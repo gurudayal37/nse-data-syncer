@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:56:30",
+  "generated_at": "2026-12-25T10:40:16",
   "current_month": "2026-12",
   "entry_date": "2026-12-01 00:00:00",
   "latest_date": "2026-12-24 00:00:00",
@@ -10,7 +10,7 @@
   "alerts": {
     "momentum": [
       {
-        "rank": 9,
+        "rank": 14,
         "symbol": "SIGMAADV",
         "name": "SIGMA ADVANCED SYSTEMS LIMITED",
         "entry_date": "2026-12-01 00:00:00",
@@ -40,7 +40,7 @@
         "overdue": false
       },
       {
-        "rank": 13,
+        "rank": 11,
         "symbol": "SHREEJISPG",
         "name": "Shreeji Shipping Global Ltd",
         "entry_date": "2026-12-01 00:00:00",
@@ -70,7 +70,7 @@
         "overdue": false
       },
       {
-        "rank": 11,
+        "rank": 10,
         "symbol": "KABRAEXTRU",
         "name": "Kabra Extrusiontechnik Ltd",
         "entry_date": "2026-12-01 00:00:00",
@@ -115,7 +115,7 @@
         "overdue": false
       },
       {
-        "rank": 15,
+        "rank": 13,
         "symbol": "SANSERA",
         "name": "Sansera Engineering Ltd",
         "entry_date": "2026-12-01 00:00:00",
@@ -130,7 +130,7 @@
         "overdue": false
       },
       {
-        "rank": 12,
+        "rank": 15,
         "symbol": "GREAVESCOT",
         "name": "Greaves Cotton Ltd",
         "entry_date": "2026-12-01 00:00:00",
@@ -160,7 +160,7 @@
         "overdue": false
       },
       {
-        "rank": 14,
+        "rank": 12,
         "symbol": "BLISSGVS",
         "name": "Bliss GVS Pharma Ltd",
         "entry_date": "2026-12-01 00:00:00",
@@ -190,7 +190,7 @@
         "overdue": false
       },
       {
-        "rank": 10,
+        "rank": 9,
         "symbol": "SAILIFE",
         "name": "Sai Life Sciences Ltd",
         "entry_date": "2026-12-01 00:00:00",
@@ -237,7 +237,7 @@
     ],
     "simple_momentum_high_cap": [
       {
-        "rank": 5,
+        "rank": 6,
         "symbol": "SIGMAADV",
         "name": "SIGMA ADVANCED SYSTEMS LIMITED",
         "entry_date": "2026-12-01 00:00:00",
@@ -252,7 +252,7 @@
         "overdue": false
       },
       {
-        "rank": 2,
+        "rank": 3,
         "symbol": "CUPID",
         "name": "Cupid Ltd-$",
         "entry_date": "2026-12-01 00:00:00",
@@ -267,22 +267,7 @@
         "overdue": false
       },
       {
-        "rank": 14,
-        "symbol": "TBZ",
-        "name": "Tribhovandas Bhimji Zaveri Ltd",
-        "entry_date": "2026-12-01 00:00:00",
-        "entry_price": 550.0,
-        "current_close": 531.0,
-        "current_date": "2026-12-24 00:00:00",
-        "return_pct": -3.45,
-        "stop_hit": false,
-        "stop_type": null,
-        "stop_date": null,
-        "exit_date": null,
-        "overdue": false
-      },
-      {
-        "rank": 15,
+        "rank": 12,
         "symbol": "SHREEJISPG",
         "name": "Shreeji Shipping Global Ltd",
         "entry_date": "2026-12-01 00:00:00",
@@ -297,7 +282,7 @@
         "overdue": false
       },
       {
-        "rank": 12,
+        "rank": 11,
         "symbol": "GCSL",
         "name": "Gretex Corporate Services Ltd",
         "entry_date": "2026-12-01 00:00:00",
@@ -312,7 +297,7 @@
         "overdue": false
       },
       {
-        "rank": 6,
+        "rank": 4,
         "symbol": "KABRAEXTRU",
         "name": "Kabra Extrusiontechnik Ltd",
         "entry_date": "2026-12-01 00:00:00",
@@ -372,7 +357,7 @@
         "overdue": false
       },
       {
-        "rank": 11,
+        "rank": 15,
         "symbol": "MENONBE",
         "name": "Menon Bearings Ltd-$",
         "entry_date": "2026-12-01 00:00:00",
@@ -387,7 +372,7 @@
         "overdue": false
       },
       {
-        "rank": 3,
+        "rank": 1,
         "symbol": "LAURUSLABS",
         "name": "Laurus Labs Limited",
         "entry_date": "2026-12-01 00:00:00",
@@ -417,7 +402,7 @@
         "overdue": false
       },
       {
-        "rank": 4,
+        "rank": 2,
         "symbol": "SBC",
         "name": "SBC Exports Ltd",
         "entry_date": "2026-12-01 00:00:00",
@@ -425,6 +410,21 @@
         "current_close": 79.34,
         "current_date": "2026-12-24 00:00:00",
         "return_pct": 13.18,
+        "stop_hit": false,
+        "stop_type": null,
+        "stop_date": null,
+        "exit_date": null,
+        "overdue": false
+      },
+      {
+        "rank": 14,
+        "symbol": "SAILIFE",
+        "name": "Sai Life Sciences Ltd",
+        "entry_date": "2026-12-01 00:00:00",
+        "entry_price": 1845.0,
+        "current_close": 2250.6,
+        "current_date": "2026-12-24 00:00:00",
+        "return_pct": 21.98,
         "stop_hit": false,
         "stop_type": null,
         "stop_date": null,
@@ -447,7 +447,7 @@
         "overdue": false
       },
       {
-        "rank": 1,
+        "rank": 5,
         "symbol": "SETL",
         "name": "Standard Engineering Technology Limited",
         "entry_date": "2026-12-01 00:00:00",
