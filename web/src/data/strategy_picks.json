@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-12-24T10:55:50",
+  "generated_at": "2026-12-25T10:39:37",
   "as_of_date": "2026-12-24",
   "universe": "High Cap (market_cap >= 2000 Cr)",
+  "min_market_cap_cr": 2000.0,
   "universe_size": 1076,
   "picks": {
     "momentum": {
@@ -16,7 +17,7 @@
           "symbol": "SBC",
           "name": "SBC Exports Ltd",
           "market_cap_cr": 3778,
-          "weighted_z": 4.4505,
+          "weighted_z": 4.4504,
           "mr_3m": 2.0282,
           "mr_6m": 2.6484,
           "mr_1y": 6.0039
@@ -26,7 +27,7 @@
           "symbol": "NINSYS",
           "name": "NINtec Systems Ltd",
           "market_cap_cr": 2625,
-          "weighted_z": 4.1236,
+          "weighted_z": 4.1235,
           "mr_3m": 2.1864,
           "mr_6m": 1.9619,
           "mr_1y": 5.52
@@ -66,7 +67,7 @@
           "symbol": "SETL",
           "name": "Standard Engineering Technology Limited",
           "market_cap_cr": 11163,
-          "weighted_z": 3.2318,
+          "weighted_z": 3.2319,
           "mr_3m": 0.6549,
           "mr_6m": 3.1354,
           "mr_1y": 4.5666
@@ -86,7 +87,7 @@
           "symbol": "GCSL",
           "name": "Gretex Corporate Services Ltd",
           "market_cap_cr": 2197,
-          "weighted_z": 3.0962,
+          "weighted_z": 3.0961,
           "mr_3m": 0.9776,
           "mr_6m": 2.6484,
           "mr_1y": 3.9809
@@ -96,7 +97,7 @@
           "symbol": "SAILIFE",
           "name": "Sai Life Sciences Ltd",
           "market_cap_cr": 47844,
-          "weighted_z": 3.0935,
+          "weighted_z": 3.0934,
           "mr_3m": 1.0734,
           "mr_6m": 2.3544,
           "mr_1y": 4.2016
@@ -106,7 +107,7 @@
           "symbol": "KABRAEXTRU",
           "name": "Kabra Extrusiontechnik Ltd",
           "market_cap_cr": 2997,
-          "weighted_z": 3.0062,
+          "weighted_z": 3.0063,
           "mr_3m": 0.2416,
           "mr_6m": 3.6113,
           "mr_1y": 4.0927
@@ -126,7 +127,7 @@
           "symbol": "BLISSGVS",
           "name": "Bliss GVS Pharma Ltd",
           "market_cap_cr": 7954,
-          "weighted_z": 2.799,
+          "weighted_z": 2.7991,
           "mr_3m": 0.2382,
           "mr_6m": 1.0548,
           "mr_1y": 7.7104
@@ -146,7 +147,7 @@
           "symbol": "SIGMAADV",
           "name": "SIGMA ADVANCED SYSTEMS LIMITED",
           "market_cap_cr": 17990,
-          "weighted_z": 2.6961,
+          "weighted_z": 2.6962,
           "mr_3m": 0.0734,
           "mr_6m": 1.2686,
           "mr_1y": 7.4321
@@ -156,7 +157,7 @@
           "symbol": "GREAVESCOT",
           "name": "Greaves Cotton Ltd",
           "market_cap_cr": 8646,
-          "weighted_z": 2.6603,
+          "weighted_z": 2.6601,
           "mr_3m": 1.7404,
           "mr_6m": 1.4931,
           "mr_1y": 2.1772
@@ -175,7 +176,7 @@
           "symbol": "LAURUSLABS",
           "name": "Laurus Labs Limited",
           "market_cap_cr": 157555,
-          "weighted_z": 4.2672,
+          "weighted_z": 4.2674,
           "mr_3m": 1.3021,
           "mr_6m": 3.0137,
           "mr_1y": 5.5173
@@ -185,7 +186,7 @@
           "symbol": "SBC",
           "name": "SBC Exports Ltd",
           "market_cap_cr": 3778,
-          "weighted_z": 4.2111,
+          "weighted_z": 4.2112,
           "mr_3m": 2.0282,
           "mr_6m": 2.6484,
           "mr_1y": 6.0039
@@ -195,7 +196,7 @@
           "symbol": "CUPID",
           "name": "Cupid Ltd-$",
           "market_cap_cr": 54506,
-          "weighted_z": 4.1048,
+          "weighted_z": 4.105,
           "mr_3m": 1.0427,
           "mr_6m": 2.1139,
           "mr_1y": 6.6565
@@ -205,7 +206,7 @@
           "symbol": "KABRAEXTRU",
           "name": "Kabra Extrusiontechnik Ltd",
           "market_cap_cr": 2997,
-          "weighted_z": 4.1042,
+          "weighted_z": 4.1043,
           "mr_3m": 0.2416,
           "mr_6m": 3.6113,
           "mr_1y": 4.0927
@@ -215,7 +216,7 @@
           "symbol": "SETL",
           "name": "Standard Engineering Technology Limited",
           "market_cap_cr": 11163,
-          "weighted_z": 3.9661,
+          "weighted_z": 3.9662,
           "mr_3m": 0.6549,
           "mr_6m": 3.1354,
           "mr_1y": 4.5666
@@ -225,7 +226,7 @@
           "symbol": "SIGMAADV",
           "name": "SIGMA ADVANCED SYSTEMS LIMITED",
           "market_cap_cr": 17990,
-          "weighted_z": 3.8328,
+          "weighted_z": 3.833,
           "mr_3m": 0.0734,
           "mr_6m": 1.2686,
           "mr_1y": 7.4321
@@ -235,7 +236,7 @@
           "symbol": "DIVISLAB",
           "name": "Divi's Laboratories Limited",
           "market_cap_cr": 343224,
-          "weighted_z": 3.8265,
+          "weighted_z": 3.8266,
           "mr_3m": 1.3711,
           "mr_6m": 3.3329,
           "mr_1y": 3.8843
@@ -245,7 +246,7 @@
           "symbol": "BLISSGVS",
           "name": "Bliss GVS Pharma Ltd",
           "market_cap_cr": 7954,
-          "weighted_z": 3.7973,
+          "weighted_z": 3.7974,
           "mr_3m": 0.2382,
           "mr_6m": 1.0548,
           "mr_1y": 7.7104
@@ -255,7 +256,7 @@
           "symbol": "ATHERENERG",
           "name": "Ather Energy Ltd",
           "market_cap_cr": 85856,
-          "weighted_z": 3.7421,
+          "weighted_z": 3.7423,
           "mr_3m": 0.7565,
           "mr_6m": 2.6586,
           "mr_1y": 4.8303
@@ -265,7 +266,7 @@
           "symbol": "NINSYS",
           "name": "NINtec Systems Ltd",
           "market_cap_cr": 2625,
-          "weighted_z": 3.5384,
+          "weighted_z": 3.5386,
           "mr_3m": 2.1864,
           "mr_6m": 1.9619,
           "mr_1y": 5.52
@@ -275,7 +276,7 @@
           "symbol": "GCSL",
           "name": "Gretex Corporate Services Ltd",
           "market_cap_cr": 2197,
-          "weighted_z": 3.3906,
+          "weighted_z": 3.3907,
           "mr_3m": 0.9776,
           "mr_6m": 2.6484,
           "mr_1y": 3.9809
@@ -285,7 +286,7 @@
           "symbol": "SHREEJISPG",
           "name": "Shreeji Shipping Global Ltd",
           "market_cap_cr": 15287,
-          "weighted_z": 3.3166,
+          "weighted_z": 3.3167,
           "mr_3m": 0.8103,
           "mr_6m": 2.225,
           "mr_1y": 4.5228
@@ -295,7 +296,7 @@
           "symbol": "SANSERA",
           "name": "Sansera Engineering Ltd",
           "market_cap_cr": 33679,
-          "weighted_z": 3.2854,
+          "weighted_z": 3.2855,
           "mr_3m": 0.5827,
           "mr_6m": 1.8399,
           "mr_1y": 5.1049
@@ -305,7 +306,7 @@
           "symbol": "SAILIFE",
           "name": "Sai Life Sciences Ltd",
           "market_cap_cr": 47844,
-          "weighted_z": 3.2761,
+          "weighted_z": 3.2762,
           "mr_3m": 1.0734,
           "mr_6m": 2.3544,
           "mr_1y": 4.2016
@@ -315,7 +316,7 @@
           "symbol": "MENONBE",
           "name": "Menon Bearings Ltd-$",
           "market_cap_cr": 2082,
-          "weighted_z": 3.2106,
+          "weighted_z": 3.2107,
           "mr_3m": 0.4239,
           "mr_6m": 2.0826,
           "mr_1y": 4.5052
