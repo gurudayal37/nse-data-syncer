@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 141450.82,
-      "total_fees_paid": 2978.55,
+      "end_value": 144225.98,
+      "total_fees_paid": 3062.95,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 41.45,
-      "benchmark_return": -2.31,
-      "expectancy": 3.39,
-      "net_return_after_fees": 38.47
+      "total_return": 44.23,
+      "benchmark_return": -3.25,
+      "expectancy": 3.56,
+      "net_return_after_fees": 41.16
     },
     "risk_metrics": {
       "max_drawdown": -10.93,
       "max_drawdown_duration": 3,
-      "sharpe_ratio": 1.21,
-      "calmar_ratio": 3.79,
-      "omega_ratio": 2.2,
-      "sortino_ratio": 7.88
+      "sharpe_ratio": 1.27,
+      "calmar_ratio": 4.05,
+      "omega_ratio": 2.26,
+      "sortino_ratio": 8.28
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -79,12 +79,12 @@
       "win_rate": 66.67,
       "best_trade": 18.34,
       "worst_trade": -10.93,
-      "avg_winning_trade": 9.3,
+      "avg_winning_trade": 9.56,
       "avg_losing_trade": -8.45,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 2.2,
-      "total_stock_transactions": 152
+      "profit_factor": 2.26,
+      "total_stock_transactions": 156
     }
   },
   "backtest_results": [
@@ -7964,83 +7964,83 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": 2.96,
-      "benchmark_return": -2.39,
+      "portfolio_return": 4.98,
+      "benchmark_return": -3.33,
       "holdings": [
         {
-          "symbol": "BAFNAPH",
-          "return": 9.83,
-          "score": 6.59
-        },
-        {
           "symbol": "CUPID",
-          "return": -2.79,
-          "score": 6.42
-        },
-        {
-          "symbol": "NRL",
-          "return": 10.13,
-          "score": 6.04
+          "return": -3.48,
+          "score": 6.46
         },
         {
           "symbol": "SIGMAADV",
-          "return": 0.12,
-          "score": 4.8
+          "return": -2.84,
+          "score": 4.82
         },
         {
           "symbol": "SBC",
-          "return": 12.55,
-          "score": 4.25
+          "return": 13.18,
+          "score": 4.28
         },
         {
           "symbol": "TBZ",
-          "return": -3.51,
-          "score": 4.12
+          "return": -4.66,
+          "score": 4.22
         },
         {
           "symbol": "SHREEJISPG",
-          "return": -1.22,
-          "score": 3.84
+          "return": 1.71,
+          "score": 3.86
         },
         {
           "symbol": "LAURUSLABS",
-          "return": 11.95,
-          "score": 3.79
+          "return": 13.3,
+          "score": 3.83
         },
         {
           "symbol": "KABRAEXTRU",
-          "return": 2.87,
-          "score": 3.67
+          "return": 8.01,
+          "score": 3.74
         },
         {
           "symbol": "STLTECH",
-          "return": -12.9,
-          "score": 3.64
-        },
-        {
-          "symbol": "GCSL",
-          "return": 0.14,
-          "score": 3.25
+          "return": -10.23,
+          "score": 3.59
         },
         {
           "symbol": "SPECTRUM",
-          "return": -9.2,
-          "score": 3.25
+          "return": -10.47,
+          "score": 3.3
+        },
+        {
+          "symbol": "GCSL",
+          "return": 2.93,
+          "score": 3.3
         },
         {
           "symbol": "DIVISLAB",
-          "return": 5.99,
-          "score": 3.21
-        },
-        {
-          "symbol": "BLISSGVS",
-          "return": 12.65,
-          "score": 3.17
+          "return": 6.34,
+          "score": 3.26
         },
         {
           "symbol": "ATHERENERG",
-          "return": 7.84,
+          "return": 7.88,
+          "score": 3.18
+        },
+        {
+          "symbol": "TFCILTD",
+          "return": -7.68,
           "score": 3.16
+        },
+        {
+          "symbol": "BLISSGVS",
+          "return": 12.29,
+          "score": 3.15
+        },
+        {
+          "symbol": "SETL",
+          "return": 48.38,
+          "score": 3.1
         }
       ]
     },
