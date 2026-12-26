@@ -51,21 +51,21 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 112121.4,
-      "total_fees_paid": 3885.65,
+      "end_value": 112500.15,
+      "total_fees_paid": 3886.58,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 12.12,
+      "total_return": 12.5,
       "benchmark_return": 7.74,
-      "expectancy": 1.87,
-      "net_return_after_fees": 8.24
+      "expectancy": 1.9,
+      "net_return_after_fees": 8.61
     },
     "risk_metrics": {
-      "max_drawdown": -35.7,
+      "max_drawdown": -35.48,
       "max_drawdown_duration": 6,
-      "sharpe_ratio": 0.5,
-      "calmar_ratio": 0.34,
+      "sharpe_ratio": 0.51,
+      "calmar_ratio": 0.35,
       "omega_ratio": 1.42,
       "sortino_ratio": 0.69
     },
@@ -78,7 +78,7 @@
       "best_trade": 18.89,
       "worst_trade": -29.51,
       "avg_winning_trade": 10.91,
-      "avg_losing_trade": -10.78,
+      "avg_losing_trade": -10.72,
       "profit_factor": 1.42,
       "total_stock_transactions": 177,
       "total_closed_trades": 11,
@@ -7964,7 +7964,7 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": -5.27,
+      "portfolio_return": -4.95,
       "benchmark_return": 1.17,
       "holdings": [
         {
@@ -7974,42 +7974,42 @@
         },
         {
           "symbol": "TAK",
-          "return": -5.16,
+          "return": -4.37,
           "score": 3.18
         },
         {
           "symbol": "CLDT",
-          "return": -18.81,
+          "return": -18.61,
           "score": 3.14
         },
         {
           "symbol": "SN",
-          "return": 3.8,
+          "return": 4.34,
           "score": 2.89
         },
         {
           "symbol": "APLE",
-          "return": -4.95,
+          "return": -5.3,
           "score": 2.79
         },
         {
           "symbol": "VNT",
-          "return": -3.11,
+          "return": -2.45,
           "score": 2.38
         },
         {
           "symbol": "RPRX",
-          "return": -3.53,
+          "return": -3.06,
           "score": 2.38
         },
         {
           "symbol": "VTRS",
-          "return": -3.56,
+          "return": -3.26,
           "score": 2.21
         },
         {
           "symbol": "COTY",
-          "return": -18.86,
+          "return": -19.09,
           "score": 2.17
         },
         {
@@ -8019,27 +8019,27 @@
         },
         {
           "symbol": "DD",
-          "return": -2.24,
+          "return": -1.75,
           "score": 2.1
         },
         {
           "symbol": "DRH",
-          "return": -1.34,
+          "return": -1.55,
           "score": 2.09
         },
         {
           "symbol": "BDX",
-          "return": -2.84,
+          "return": -2.02,
           "score": 2.08
         },
         {
           "symbol": "CBC",
-          "return": -7.07,
+          "return": -6.47,
           "score": 2.07
         },
         {
           "symbol": "TRV",
-          "return": -5.08,
+          "return": -4.38,
           "score": 2.07
         }
       ]
