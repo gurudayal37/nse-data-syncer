@@ -5,7 +5,6 @@ import Link from 'next/link'
 import { ArrowLeft, TrendingDown, AlertTriangle, ListChecks, BellRing, CheckCircle2 } from 'lucide-react'
 import backtestData from '@/data/backtest_results_10pct_stop.json'
 import picksData from '@/data/strategy_picks.json'
-import stopAlerts from '@/data/stop_alerts.json'
 
 import MetricsGrid from '@/components/strategy/MetricsGrid'
 import DetailedMetrics from '@/components/strategy/DetailedMetrics'
@@ -67,121 +66,6 @@ export default function Momentum10PctStopStrategyPage() {
                         </p>
                     </div>
                 </div>
-
-                {/* ── Stop-Loss Alerts ─────────────────────────────────────── */}
-                {(() => {
-                    const alerts = (stopAlerts as any)?.alerts?.momentum ?? []
-                    const hits = alerts.filter((a: any) => a.stop_hit)
-                    const latestDate = (stopAlerts as any)?.latest_date?.slice(0, 10)
-                    const nextDay = (stopAlerts as any)?.next_trading_day
-                    if (alerts.length === 0) return null
-
-                    // exitedHits: GTT (auto-sold) + overdue close_stops (user already sold per rule)
-                    const exitedHits  = hits.filter((a: any) => a.stop_type === 'gtt_gap_down' || a.stop_type === 'gtt_intraday' || (a.stop_type === 'close_stop' && a.overdue))
-                    const actionHits  = hits.filter((a: any) => a.stop_type === 'close_stop' && !a.overdue)
-
-                    const stopTypeBadge = (t: string | null) => {
-                        if (t === 'gtt_gap_down')  return <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-orange-100 text-orange-700 border border-orange-200">GTT gap-down</span>
-                        if (t === 'gtt_intraday')  return <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-orange-100 text-orange-700 border border-orange-200">GTT intraday</span>
-                        if (t === 'close_stop')    return <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-red-100 text-red-700 border border-red-200">close stop</span>
-                        return null
-                    }
-
-                    const entryDate = hits[0]?.entry_date?.slice(0, 10) ?? ''
-
-                    return hits.length > 0 ? (
-                        <div className="mb-6 space-y-3">
-                            {/* Action required — close stop triggered, exit at tomorrow's open */}
-                            {actionHits.length > 0 && (
-                                <div className="bg-red-50 border border-red-200 rounded-xl shadow-sm overflow-hidden">
-                                    <div className="flex items-center gap-2.5 px-5 py-3.5 bg-red-100 border-b border-red-200">
-                                        <BellRing className="w-4 h-4 text-red-600 shrink-0" />
-                                        <span className="font-semibold text-red-900 text-sm">Stop-Loss Alert — Sell at Tomorrow's Open</span>
-                                        <span className="ml-auto text-[11px] text-red-500 font-mono">as of {latestDate}</span>
-                                    </div>
-                                    <div className="px-5 py-3 text-xs text-red-700">
-                                        {actionHits.length} stock{actionHits.length > 1 ? 's have' : ' has'} closed below the −10% stop.
-                                        Place a <strong>market sell order</strong> at <strong>{nextDay}</strong> open.
-                                    </div>
-                                    <div className="overflow-x-auto">
-                                        <table className="w-full text-sm border-t border-red-100">
-                                            <thead>
-                                                <tr className="bg-red-50 text-[11px] font-semibold uppercase tracking-wider text-red-400 border-b border-red-100">
-                                                    <th className="px-4 py-2 text-left">Symbol</th>
-                                                    <th className="px-4 py-2 text-left">Name</th>
-                                                    <th className="px-4 py-2 text-right">Entry ({entryDate})</th>
-                                                    <th className="px-4 py-2 text-right">Close ({latestDate})</th>
-                                                    <th className="px-4 py-2 text-right">Return</th>
-                                                </tr>
-                                            </thead>
-                                            <tbody className="divide-y divide-red-50">
-                                                {actionHits.map((a: any) => (
-                                                    <tr key={a.symbol} className="bg-white">
-                                                        <td className="px-4 py-2.5 font-bold text-red-700 font-mono text-xs">{a.symbol}<FnoTag symbol={a.symbol} /></td>
-                                                        <td className="px-4 py-2.5 text-gray-600 text-xs">{a.name}</td>
-                                                        <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-600">₹{a.entry_price.toLocaleString('en-IN')}</td>
-                                                        <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-600">₹{a.current_close.toLocaleString('en-IN')}</td>
-                                                        <td className="px-4 py-2.5 text-right text-xs font-mono font-bold text-red-600">{a.return_pct.toFixed(2)}%</td>
-                                                    </tr>
-                                                ))}
-                                            </tbody>
-                                        </table>
-                                    </div>
-                                    <div className="px-5 py-2.5 bg-red-50 border-t border-red-100 text-[11px] text-red-400">
-                                        Sell at market open when daily close ≤ entry × 0.90.
-                                    </div>
-                                </div>
-                            )}
-
-                            {/* Already exited — GTT auto-sold or close-stop exit already done */}
-                            {exitedHits.length > 0 && (
-                                <div className="bg-orange-50 border border-orange-200 rounded-xl shadow-sm overflow-hidden">
-                                    <div className="flex items-center gap-2.5 px-5 py-3.5 bg-orange-100 border-b border-orange-200">
-                                        <AlertTriangle className="w-4 h-4 text-orange-600 shrink-0" />
-                                        <span className="font-semibold text-orange-900 text-sm">Stop-Loss Exits This Month</span>
-                                        <span className="ml-auto text-[11px] text-orange-500 font-mono">as of {latestDate}</span>
-                                    </div>
-                                    <div className="overflow-x-auto">
-                                        <table className="w-full text-sm border-t border-orange-100">
-                                            <thead>
-                                                <tr className="bg-orange-50 text-[11px] font-semibold uppercase tracking-wider text-orange-400 border-b border-orange-100">
-                                                    <th className="px-4 py-2 text-left">Symbol</th>
-                                                    <th className="px-4 py-2 text-left">Name</th>
-                                                    <th className="px-4 py-2 text-right">Entry ({entryDate})</th>
-                                                    <th className="px-4 py-2 text-right">Stop Date</th>
-                                                    <th className="px-4 py-2 text-right">Exit Date</th>
-                                                    <th className="px-4 py-2 text-right">Return</th>
-                                                    <th className="px-4 py-2 text-left">Trigger</th>
-                                                </tr>
-                                            </thead>
-                                            <tbody className="divide-y divide-orange-50">
-                                                {exitedHits.map((a: any) => (
-                                                    <tr key={a.symbol} className="bg-white">
-                                                        <td className="px-4 py-2.5 font-bold text-orange-700 font-mono text-xs">{a.symbol}<FnoTag symbol={a.symbol} /></td>
-                                                        <td className="px-4 py-2.5 text-gray-600 text-xs">{a.name}</td>
-                                                        <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-600">₹{a.entry_price.toLocaleString('en-IN')}</td>
-                                                        <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-500">{a.stop_date}</td>
-                                                        <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-500">{a.exit_date}</td>
-                                                        <td className="px-4 py-2.5 text-right text-xs font-mono font-bold text-orange-600">{a.return_pct.toFixed(2)}%</td>
-                                                        <td className="px-4 py-2.5">{stopTypeBadge(a.stop_type)}</td>
-                                                    </tr>
-                                                ))}
-                                            </tbody>
-                                        </table>
-                                    </div>
-                                    <div className="px-5 py-2.5 bg-orange-50 border-t border-orange-100 text-[11px] text-orange-400">
-                                        GTT: sold at open or −15% trigger. Close stop: sold at exit-date open.
-                                    </div>
-                                </div>
-                            )}
-                        </div>
-                    ) : (
-                        <div className="flex items-center gap-2.5 px-4 py-3 bg-emerald-50 border border-emerald-200 rounded-lg mb-6 text-sm text-emerald-700">
-                            <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0" />
-                            <span>All {alerts.length} positions are within stop-loss limits as of {latestDate}.</span>
-                        </div>
-                    )
-                })()}
 
                 {/* ── Next-Month Picks ──────────────────────────────────────── */}
                 {(() => {
