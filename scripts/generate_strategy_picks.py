@@ -29,6 +29,7 @@ load_dotenv(os.path.join(base_dir, 'web', '.env'))
 
 sys.path.append(base_dir)
 from app.database import DatabaseManager
+from app.price_bands import latest_band_map, stop_pct_for_band
 
 def get_min_market_cap_cr() -> float:
     val = os.getenv('MIN_MARKET_CAP_CR')
@@ -56,9 +57,12 @@ def pick_top_n(df: pd.DataFrame, z_cols: list[str], n: int = 15) -> pd.DataFrame
     )
 
 
-def format_picks(df: pd.DataFrame) -> list[dict]:
+def format_picks(df: pd.DataFrame, bands: dict, last_close: dict) -> list[dict]:
     rows = []
     for _, r in df.iterrows():
+        band = bands.get(r['nse_symbol'])
+        stop_pct = stop_pct_for_band(band)
+        close = last_close.get(int(r['stock_id']))
         rows.append({
             'rank':    int(r['rank']),
             'symbol':  r['nse_symbol'],
@@ -68,6 +72,12 @@ def format_picks(df: pd.DataFrame) -> list[dict]:
             'mr_3m':   round(float(r['mr_3m']), 4) if pd.notna(r.get('mr_3m')) else None,
             'mr_6m':   round(float(r['mr_6m']), 4) if pd.notna(r.get('mr_6m')) else None,
             'mr_1y':   round(float(r['mr_1y']), 4) if pd.notna(r.get('mr_1y')) else None,
+            # GTT stop just inside the circuit limit (app/price_bands.py). The real stop price is
+            # buy price x (1 - stop_pct/100); stop_price_at_close uses the latest close as a guide.
+            'band':     band,
+            'stop_pct': stop_pct,
+            'last_close': round(close, 2) if close else None,
+            'stop_price_at_close': round(close * (1 - stop_pct / 100), 2) if close else None,
         })
     return rows
 
@@ -100,6 +110,13 @@ def main():
           AND sp.mr_1y IS NOT NULL
     """), {'min_mcap': min_mcap}).fetchall()
 
+    last_close = {int(r.stock_id): float(r.close_price) for r in session.execute(text("""
+        SELECT DISTINCT ON (stock_id) stock_id, close_price
+        FROM daily_prices
+        WHERE stock_id = ANY(:ids) AND close_price IS NOT NULL
+        ORDER BY stock_id, date DESC
+    """), {'ids': [int(r.stock_id) for r in rows]}).fetchall()} if rows else {}
+
     session.close()
 
     df = pd.DataFrame(rows, columns=[
@@ -119,6 +136,23 @@ def main():
     except Exception:
         as_of = datetime.now().date().isoformat()
 
+    # Circuit limits: today's NSE list; if NSE can't be reached keep the bands from the last run
+    out_path = os.path.join(base_dir, 'web', 'src', 'data', 'strategy_picks.json')
+    bands = latest_band_map()
+    bands_source = 'nse_sec_list'
+    if bands is None:
+        print("  Warning: NSE band list unavailable; reusing bands from the previous strategy_picks.json")
+        bands, bands_source = {}, 'previous_run'
+        try:
+            with open(out_path) as f:
+                prev = json.load(f)
+            for pk in prev.get('picks', {}).values():
+                for st in pk.get('stocks', []):
+                    if 'band' in st:
+                        bands[st['symbol']] = st['band']
+        except Exception:
+            pass
+
     # ── Strategy 1: Momentum (3M + 6M + 1Y) ─────────────────────────────────
     # Used by: Momentum Strategy, Momentum + 10% Stop
     mom_picks = pick_top_n(df.copy(), ['mr_3m', 'mr_6m', 'mr_1y'])
@@ -133,14 +167,15 @@ def main():
         'universe':     f'High Cap (market_cap >= {min_mcap_cr:g} Cr)',
         'min_market_cap_cr': min_mcap_cr,
         'universe_size': int(len(df)),
+        'bands_source': bands_source,
         'picks': {
             'momentum': {
                 'description': 'Top 15 by 3M + 6M + 1Y momentum (equal weight)',
                 'used_by': [
                     'Momentum Strategy',
-                    'Momentum + 10% Stop',
+                    'Momentum + Circuit Stop',
                 ],
-                'stocks': format_picks(mom_picks),
+                'stocks': format_picks(mom_picks, bands, last_close),
             },
             'simple_momentum_high_cap': {
                 'description': 'Top 15 by 6M + 1Y momentum (equal weight)',
@@ -148,12 +183,11 @@ def main():
                     'Simple Momentum (High Cap)',
                     'Simple Momentum (High Cap) + 10% Stop',
                 ],
-                'stocks': format_picks(simple_picks),
+                'stocks': format_picks(simple_picks, bands, last_close),
             },
         },
     }
 
-    out_path = os.path.join(base_dir, 'web', 'src', 'data', 'strategy_picks.json')
     with open(out_path, 'w') as f:
         json.dump(output, f, indent=2)
 
@@ -163,7 +197,7 @@ def main():
     print(f"  Universe   : {len(df)} stocks")
     print(f"\nMomentum (3M+6M+1Y) — Top 15:")
     for s in output['picks']['momentum']['stocks']:
-        print(f"  {s['rank']:>2}. {s['symbol']:<14}  z={s['weighted_z']:+.3f}")
+        print(f"  {s['rank']:>2}. {s['symbol']:<14}  z={s['weighted_z']:+.3f}  band={s['band']}  stop=-{s['stop_pct']:g}%")
     print(f"\nSimple Momentum High Cap (6M+1Y) — Top 15:")
     for s in output['picks']['simple_momentum_high_cap']['stocks']:
         print(f"  {s['rank']:>2}. {s['symbol']:<14}  z={s['weighted_z']:+.3f}")

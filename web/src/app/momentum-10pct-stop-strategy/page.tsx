@@ -37,7 +37,7 @@ export default function Momentum10PctStopStrategyPage() {
                             <ArrowLeft className="w-6 h-6 text-gray-600" />
                         </Link>
                         <div>
-                            <h1 className="text-3xl font-bold text-gray-900">Momentum + 10% Monthly Stop</h1>
+                            <h1 className="text-3xl font-bold text-gray-900">Momentum + Circuit Stop</h1>
                             <p className="text-gray-500 mt-1">Run the backtest script to generate results.</p>
                         </div>
                     </div>
@@ -60,9 +60,9 @@ export default function Momentum10PctStopStrategyPage() {
                         <ArrowLeft className="w-6 h-6 text-gray-600" />
                     </Link>
                     <div>
-                        <h1 className="text-3xl font-bold text-gray-900">Momentum + 10% Monthly Stop</h1>
+                        <h1 className="text-3xl font-bold text-gray-900">Momentum + Circuit Stop</h1>
                         <p className="text-gray-500 mt-1">
-                            Top 15 Momentum Stocks from High Cap (&gt; 2000 Cr) (3M, 6M &amp; 1Y) • Monthly Rebalancing • −10% close-price stop, exit next-day open
+                            Top 15 Momentum Stocks from High Cap (&gt; 2000 Cr) (3M, 6M &amp; 1Y) • Monthly Rebalancing • GTT stop just inside each stock&apos;s circuit limit (F&amp;O: −10%)
                         </p>
                     </div>
                 </div>
@@ -97,6 +97,9 @@ export default function Momentum10PctStopStrategyPage() {
                                             <th className="px-4 py-2.5 text-right">6M Ret</th>
                                             <th className="px-4 py-2.5 text-right">1Y Ret</th>
                                             <th className="px-4 py-2.5 text-right">Score (z)</th>
+                                            <th className="px-4 py-2.5 text-right">Circuit</th>
+                                            <th className="px-4 py-2.5 text-right">GTT Stop</th>
+                                            <th className="px-4 py-2.5 text-right">Stop @ Last Close</th>
                                         </tr>
                                     </thead>
                                     <tbody className="divide-y divide-gray-50">
@@ -120,13 +123,24 @@ export default function Momentum10PctStopStrategyPage() {
                                                 <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-700">
                                                     {s.weighted_z != null ? (s.weighted_z > 0 ? '+' : '') + s.weighted_z.toFixed(3) : '—'}
                                                 </td>
+                                                <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-600">
+                                                    {s.band == null ? '—' : s.band === 'No Band' ? 'None (F&O)' : `${s.band}%`}
+                                                </td>
+                                                <td className="px-4 py-2.5 text-right text-xs font-mono font-semibold text-red-600">
+                                                    {s.stop_pct != null ? `−${s.stop_pct}%` : '—'}
+                                                </td>
+                                                <td className="px-4 py-2.5 text-right text-xs font-mono text-gray-600">
+                                                    {s.stop_price_at_close != null ? `₹${s.stop_price_at_close.toFixed(2)}` : '—'}
+                                                </td>
                                             </tr>
                                         ))}
                                     </tbody>
                                 </table>
                             </div>
                             <div className="px-5 py-2.5 bg-gray-50 border-t border-gray-100 text-[11px] text-gray-400">
-                                Z-scores computed within High Cap universe ({(picksData as any).universe_size} stocks). Matches backtest selection logic exactly. Buy at market open on the first trading day of the month.
+                                Z-scores computed within High Cap universe ({(picksData as any).universe_size} stocks). Matches backtest selection logic exactly. Buy at market open on the first trading day of the month,
+                                then place a GTT sell at <strong>your buy price × (1 − GTT Stop)</strong>. &ldquo;Stop @ Last Close&rdquo; is only a guide from the latest close.
+                                Circuit limits are from NSE&apos;s latest list as of {generatedAt?.slice(0, 10)}; NSE can change a stock&apos;s limit, so check it on your broker before placing the GTT.
                             </div>
                         </div>
                     )
@@ -177,9 +191,11 @@ export default function Momentum10PctStopStrategyPage() {
                         <div className="bg-red-50 p-4 rounded-lg border border-red-100">
                             <h3 className="font-semibold text-red-900 mb-2">4. Stop Loss</h3>
                             <p className="text-red-800">
-                                If daily <strong>close</strong> drops ≥10% from entry, sell at <strong>next morning's open</strong>.
-                                Actual exit return varies — may be better or worse than −10%.
-                                GTT at −15% remains active as catastrophic gap-down protection.
+                                On the 1st, a GTT sell is placed just inside each stock&apos;s circuit limit:
+                                20% limit → <strong>−19%</strong>, 10% → <strong>−9%</strong>, 5% → <strong>−4%</strong>; F&amp;O stocks (no limit) → <strong>−10%</strong>.
+                                Hit intraday → sold at the stop. Gap below it → sold at the open. If the stock opens locked at its lower circuit,
+                                nothing can be sold until it trades freely again; still locked at month end → held at the last close.
+                                Limits come from NSE&apos;s daily list (available from 2020; 2018–19 use the Jan 2020 list).
                             </p>
                         </div>
                     </div>

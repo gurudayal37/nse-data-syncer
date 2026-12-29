@@ -5,10 +5,11 @@ import { useSearchParams, usePathname, useRouter } from 'next/navigation'
 interface Props {
     capOn: boolean
     boardAll: boolean
+    fnoOn: boolean
     minMarketCapCr: number
 }
 
-export default function StocksFilters({ capOn, boardAll, minMarketCapCr }: Props) {
+export default function StocksFilters({ capOn, boardAll, fnoOn, minMarketCapCr }: Props) {
     const searchParams = useSearchParams()
     const pathname = usePathname()
     const { replace } = useRouter()
@@ -40,6 +41,12 @@ export default function StocksFilters({ capOn, boardAll, minMarketCapCr }: Props
                 className={pillCls(boardAll)}
             >
                 Include SME {boardAll ? 'On' : 'Off'}
+            </button>
+            <button
+                onClick={() => toggle('fno', fnoOn ? 'off' : 'on')}
+                className={pillCls(fnoOn)}
+            >
+                FNO Stocks {fnoOn ? 'On' : 'Off'}
             </button>
         </div>
     )

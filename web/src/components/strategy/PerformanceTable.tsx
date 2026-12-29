@@ -117,8 +117,13 @@ export default function PerformanceTable({
                                                                             <span className="text-red-400">Exit ₹{(holding.entry_price * (1 + holding.return / 100)).toFixed(2)}</span>
                                                                             <span className="text-red-500 font-medium">Exited {holding.exit_date}</span>
                                                                         </>
+                                                                    ) : holding.stop_type === 'stuck_lower_circuit' ? (
+                                                                        <span className="text-red-500 font-medium">Stop hit {holding.stop_date} · stuck at lower circuit</span>
                                                                     ) : (
-                                                                        <span className="text-red-400">SL ₹{(holding.entry_price * 0.9).toFixed(2)}</span>
+                                                                        <span className="text-red-400">
+                                                                            SL ₹{(holding.stop_price ?? holding.entry_price * 0.9).toFixed(2)}
+                                                                            {holding.stop_pct != null && ` (−${holding.stop_pct}%)`}
+                                                                        </span>
                                                                     )}
                                                                 </div>
                                                             )}

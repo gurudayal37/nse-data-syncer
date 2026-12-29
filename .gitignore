@@ -71,3 +71,6 @@ scripts/track_etf_live_strategy.py
 scripts/tick_collector_etf_live_strategy.py
 data/etf_ticks_*.csv
 data/etf_live_depth_log_*.csv
+
+# NSE circuit-limit files cached by app/price_bands.py
+data/nse_price_bands/

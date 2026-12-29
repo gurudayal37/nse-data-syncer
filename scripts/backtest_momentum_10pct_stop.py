@@ -17,9 +17,15 @@ load_dotenv(os.path.join(base_dir, 'web', '.env'))
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from app.database import DatabaseManager, MomentumHistory
+from app.price_bands import band_map_for, stop_pct_for_band
 
-CLOSE_STOP_PCT = -0.10  # Close below -10% from entry → sell next morning at open
-GTT_STOP_PCT   = -0.15  # Hard GTT: if open or intraday low hits -15%, exit that day
+# Stop rule: one GTT per stock, placed on the 1st at a fixed price just inside the stock's
+# circuit limit (app/price_bands.py): 20% band -> -19%, 10% -> -9%, 5% -> -4%; F&O (no band) -> -10%.
+#   - intraday low reaches the stop          -> sold at the stop price
+#   - opens below the stop and trades        -> sold at that open
+#   - opens below the stop locked at lower circuit (high == low) -> no buyers, cannot sell;
+#     sold at the open of the first day it trades freely again
+#   - still locked at month end              -> held, valued at the last close (stuck_lower_circuit)
 
 def get_month_ends():
     """Get list of month-end dates from 2018-01 through today."""
@@ -280,10 +286,10 @@ def run_backtest():
 
     # Load ALL daily prices into memory once
     print("Loading ALL price data into memory (this may take a moment)...")
-    all_prices_query = text("SELECT stock_id, date, close_price, open_price, low_price FROM daily_prices ORDER BY date ASC")
+    all_prices_query = text("SELECT stock_id, date, close_price, open_price, high_price, low_price FROM daily_prices ORDER BY date ASC")
     all_prices_result = session.execute(all_prices_query).fetchall()
 
-    master_df = pd.DataFrame(all_prices_result, columns=['stock_id', 'date', 'close_price', 'open_price', 'low_price'])
+    master_df = pd.DataFrame(all_prices_result, columns=['stock_id', 'date', 'close_price', 'open_price', 'high_price', 'low_price'])
     master_df['date'] = pd.to_datetime(master_df['date'])
     master_df.set_index('date', inplace=True)
     print(f"Loaded {len(master_df)} price records into memory.")
@@ -303,7 +309,7 @@ def run_backtest():
     valid_stock_ids = [r[0] for r in session.execute(valid_stocks_query).fetchall()]
     print(f"Applying Global Market Cap Filter (> {min_mcap_cr} Cr). Eligible Stocks: {len(valid_stock_ids)}")
 
-    def process_period(rebalance_date, next_rebalance_date, label_date=None, valid_stock_ids=None, use_close_to_close=False):
+    def process_period(rebalance_date, next_rebalance_date, label_date=None, valid_stock_ids=None, use_close_to_close=False, fallback_bands=None):
         print(f"Processing {rebalance_date.date()} -> {next_rebalance_date.date()}")
 
         start_window = rebalance_date - timedelta(days=400)
@@ -338,6 +344,14 @@ def run_backtest():
         except KeyError:
             df_next = pd.DataFrame()
 
+        # Circuit limits in force on the entry day (first trading day of the period)
+        bands, bands_file_date = (None, None)
+        if not df_next.empty:
+            bands, bands_file_date = band_map_for(df_next['date'].min())
+        if bands is None:
+            print("  Warning: NSE band file unavailable; using bands saved from the previous run")
+            bands = fallback_bands or {}
+
         if not df_next.empty:
             for stock_id in selected_stock_ids:
                 try:
@@ -365,52 +379,58 @@ def run_backtest():
 
                         start_price = stock_data_next.iloc[0]['open_price']
 
-                    # Combined stop logic (evaluated each day in order):
-                    # 1. GTT -15%: if open <= GTT level → gap-down, fill at open (actual loss).
-                    #              if intraday low <= GTT level → fill at exactly -15%.
-                    # 2. Close -10%: if GTT not hit but close <= -10% → sell next morning at open.
+                    symbol = stock_map.get(stock_id, 'Unknown')
+                    band = bands.get(symbol)
+                    stop_pct = stop_pct_for_band(band)
+                    stop_price = start_price * (1 - stop_pct / 100)
+
                     stop_triggered = False
-                    stop_ret = CLOSE_STOP_PCT
+                    stop_ret = None
                     stop_type_str = None
                     stop_date_val = None
                     exit_date_val = None
                     if not stock_data_next.empty:
-                        gtt_price   = start_price * (1 + GTT_STOP_PCT)
-                        close_price_trigger = start_price * (1 + CLOSE_STOP_PCT)
-                        rows = list(stock_data_next.iterrows())
-                        for idx, (_, daily_row) in enumerate(rows):
+                        try:
+                            prev_close = df_window.xs(stock_id, level='stock_id').iloc[-1]['close_price']
+                        except (KeyError, IndexError):
+                            prev_close = start_price
+                        pending = False  # stop hit on a locked lower-circuit day: waiting for buyers
+                        for _, daily_row in stock_data_next.iterrows():
                             open_p  = daily_row['open_price']
+                            high_p  = daily_row['high_price']
                             low_p   = daily_row['low_price']
                             close_p = daily_row['close_price']
-                            row_date = daily_row['date']
-                            # GTT check (intraday)
-                            if pd.notna(open_p) and open_p <= gtt_price:
+                            row_date = str(daily_row['date'])[:10]
+                            locked_lc = (pd.notna(high_p) and pd.notna(low_p) and high_p == low_p
+                                         and pd.notna(prev_close) and pd.notna(close_p) and close_p < prev_close)
+                            if pending:
+                                if not locked_lc and pd.notna(open_p):
+                                    stop_ret = (open_p - start_price) / start_price
+                                    stop_type_str = 'gtt_circuit_delayed'
+                                    exit_date_val = row_date
+                                    break
+                            elif pd.notna(open_p) and open_p <= stop_price:
                                 stop_triggered = True
-                                stop_ret = (open_p - start_price) / start_price
-                                stop_type_str = 'gtt_gap_down'
-                                stop_date_val = str(row_date)[:10]
-                                exit_date_val = str(row_date)[:10]
-                                break
-                            elif pd.notna(low_p) and low_p <= gtt_price:
-                                stop_triggered = True
-                                stop_ret = GTT_STOP_PCT
-                                stop_type_str = 'gtt_intraday'
-                                stop_date_val = str(row_date)[:10]
-                                exit_date_val = str(row_date)[:10]
-                                break
-                            # Close-price check (only if GTT not triggered)
-                            elif pd.notna(close_p) and close_p <= close_price_trigger:
-                                stop_triggered = True
-                                stop_type_str = 'close_stop'
-                                stop_date_val = str(row_date)[:10]
-                                if idx + 1 < len(rows):
-                                    next_row = rows[idx + 1][1]
-                                    next_open = next_row['open_price']
-                                    exit_date_val = str(next_row['date'])[:10]
-                                    stop_ret = (next_open - start_price) / start_price if pd.notna(next_open) else (close_p - start_price) / start_price
+                                stop_date_val = row_date
+                                if locked_lc:
+                                    pending = True
                                 else:
-                                    stop_ret = (close_p - start_price) / start_price
+                                    stop_ret = (open_p - start_price) / start_price
+                                    stop_type_str = 'gtt_gap_down'
+                                    exit_date_val = row_date
+                                    break
+                            elif pd.notna(low_p) and low_p <= stop_price:
+                                stop_triggered = True
+                                stop_ret = -stop_pct / 100
+                                stop_type_str = 'gtt'
+                                stop_date_val = row_date
+                                exit_date_val = row_date
                                 break
+                            prev_close = close_p
+                        if pending and stop_ret is None:
+                            # never traded freely again this month: still holding, marked at last close
+                            stop_ret = (stock_data_next.iloc[-1]['close_price'] - start_price) / start_price
+                            stop_type_str = 'stuck_lower_circuit'
 
                     if stop_triggered:
                         ret = stop_ret
@@ -426,6 +446,9 @@ def run_backtest():
                         'return': round(ret * 100, 2),
                         'score': round(score_map.get(stock_id, 0), 2),
                         'entry_price': round(float(start_price), 2) if start_price and not pd.isna(start_price) else None,
+                        'band': band,
+                        'stop_pct': stop_pct,
+                        'stop_price': round(float(stop_price), 2) if pd.notna(stop_price) else None,
                         'stop_triggered': stop_triggered,
                         'stop_type': stop_type_str,
                         'stop_date': stop_date_val,
@@ -524,9 +547,12 @@ def run_backtest():
     if today > last_rebalance_date:
         current_month_label = today.strftime('%Y-%m')
         print(f"Processing Current Month (Live): {last_rebalance_date.date()} -> {today.date()}")
+        saved_live = existing_results_map.get(current_month_label, {})
+        saved_bands = {h['symbol']: h.get('band') for h in saved_live.get('holdings', []) if 'band' in h}
         all_results = [r for r in all_results if r['month'] != current_month_label]
 
-        res = process_period(last_rebalance_date, today, label_date=current_month_label, valid_stock_ids=valid_stock_ids, use_close_to_close=True)
+        res = process_period(last_rebalance_date, today, label_date=current_month_label, valid_stock_ids=valid_stock_ids,
+                             use_close_to_close=True, fallback_bands=saved_bands)
         if res:
             all_results.append(res)
 

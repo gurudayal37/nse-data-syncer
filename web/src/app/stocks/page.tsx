@@ -13,7 +13,7 @@ import { FnoTag } from '@/components/Fno'
 export const dynamic = 'force-dynamic'
 
 interface DashboardProps {
-  searchParams: Promise<{ page?: string; sort?: string; order?: string; query?: string; cap?: string; board?: string }>
+  searchParams: Promise<{ page?: string; sort?: string; order?: string; query?: string; cap?: string; board?: string; fno?: string }>
 }
 
 type Board = 'mainboard' | 'sme'
@@ -131,6 +131,7 @@ export default async function Dashboard(props: DashboardProps) {
   const minMarketCap = minMarketCapCr * 10_000_000
   const capOn = (searchParams.cap ?? 'on') !== 'off'
   const boardAll = (searchParams.board ?? 'mainboard') === 'all'
+  const fnoOn = searchParams.fno === 'on'
 
   let rows: UnifiedStockRow[] = []
   let totalCount = 0
@@ -141,6 +142,7 @@ export default async function Dashboard(props: DashboardProps) {
   const stocksWhere: Prisma.stocksWhereInput = {
     is_active: true,
     ...(capOn ? { market_cap: { gte: minMarketCap } } : {}),
+    ...(fnoOn ? { is_fno: true } : {}),
     ...(query ? {
       OR: [
         { nse_symbol: { contains: query, mode: 'insensitive' } },
@@ -174,8 +176,9 @@ export default async function Dashboard(props: DashboardProps) {
       priceStats = await fetchPriceStats(rows.map((r) => r.id))
     } else {
       // ── All boards: merge mainboard + SME, sort/paginate in JS ──
-      // SME has no market_cap data - if the cap filter is on, no SME row could ever
-      // pass it, so skip fetching SME entirely rather than fetching and discarding.
+      // SME has no market_cap data and SME stocks are never in F&O - if either
+      // filter is on, no SME row could ever pass it, so skip fetching SME entirely
+      // rather than fetching and discarding.
       const smeWhere: Prisma.sme_stocksWhereInput = {
         is_active: true,
         ...(query ? {
@@ -199,7 +202,7 @@ export default async function Dashboard(props: DashboardProps) {
           where: stocksWhere,
           include: { stock_performance: true },
         }),
-        capOn
+        capOn || fnoOn
           ? Promise.resolve([])
           : prisma.sme_stocks.findMany({
               where: smeWhere,
@@ -292,7 +295,7 @@ export default async function Dashboard(props: DashboardProps) {
   }
 
   const totalPages = Math.max(1, Math.ceil(totalCount / PAGE_SIZE))
-  const filterQp = `&cap=${capOn ? 'on' : 'off'}&board=${boardAll ? 'all' : 'mainboard'}`
+  const filterQp = `&cap=${capOn ? 'on' : 'off'}&board=${boardAll ? 'all' : 'mainboard'}&fno=${fnoOn ? 'on' : 'off'}`
 
   // ── Sort header helpers ──────────────────────────────────────────────────
 
@@ -316,9 +319,12 @@ export default async function Dashboard(props: DashboardProps) {
   return (
     <div className="min-h-screen bg-slate-100">
       <div className="px-6 py-6">
-        <header className="mb-5 flex justify-between items-end">
+        <header className="mb-5 flex flex-wrap justify-between items-end gap-3">
           <div>
-            <h1 className="text-2xl font-bold text-slate-900">Stock Dashboard</h1>
+            <div className="flex items-center gap-x-4 gap-y-2 flex-wrap">
+              <h1 className="text-2xl font-bold text-slate-900">Stock Dashboard</h1>
+              <StocksFilters capOn={capOn} boardAll={boardAll} fnoOn={fnoOn} minMarketCapCr={minMarketCapCr} />
+            </div>
             <p className="text-slate-500 text-sm mt-1">
               {totalCount === 0 ? '0' : `${skip + 1}–${Math.min(skip + PAGE_SIZE, totalCount)}`} of {totalCount} {boardAll ? 'stocks (Mainboard + SME)' : 'NSE stocks'}
             </p>
@@ -327,7 +333,6 @@ export default async function Dashboard(props: DashboardProps) {
             <div className="w-72">
               <Search placeholder="Search stocks…" />
             </div>
-            <StocksFilters capOn={capOn} boardAll={boardAll} minMarketCapCr={minMarketCapCr} />
             <Pagination currentPage={page} totalPages={totalPages} sort={sort} order={order} basePath="/stocks" query={query} extraParams={filterQp} />
           </div>
         </header>
@@ -438,7 +443,7 @@ export default async function Dashboard(props: DashboardProps) {
 
         <div className="mt-4 flex justify-between items-center">
           <p className="text-sm text-slate-400">Page {page} of {totalPages}</p>
-          <Pagination currentPage={page} totalPages={totalPages} sort={sort} order={order} basePath="/stocks" query={query} />
+          <Pagination currentPage={page} totalPages={totalPages} sort={sort} order={order} basePath="/stocks" query={query} extraParams={filterQp} />
         </div>
       </div>
     </div>
