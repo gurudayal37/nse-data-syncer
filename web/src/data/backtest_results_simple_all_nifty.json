@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 141382.13,
-      "total_fees_paid": 3095.98,
+      "end_value": 141340.91,
+      "total_fees_paid": 3095.89,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 41.38,
-      "benchmark_return": -2.83,
+      "total_return": 41.34,
+      "benchmark_return": -3.27,
       "expectancy": 3.38,
-      "net_return_after_fees": 38.29
+      "net_return_after_fees": 38.25
     },
     "risk_metrics": {
       "max_drawdown": -10.93,
       "max_drawdown_duration": 3,
       "sharpe_ratio": 1.21,
-      "calmar_ratio": 3.79,
+      "calmar_ratio": 3.78,
       "omega_ratio": 2.2,
-      "sortino_ratio": 7.88
+      "sortino_ratio": 7.87
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -7964,58 +7964,58 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": 2.91,
-      "benchmark_return": -2.91,
+      "portfolio_return": 2.88,
+      "benchmark_return": -3.35,
       "holdings": [
         {
           "symbol": "CUPID",
-          "return": -11.03,
+          "return": -9.68,
           "score": 6.48
         },
         {
           "symbol": "SIGMAADV",
-          "return": -2.85,
-          "score": 4.84
+          "return": -5.42,
+          "score": 4.83
         },
         {
           "symbol": "SBC",
-          "return": 9.93,
+          "return": 11.83,
           "score": 4.3
         },
         {
           "symbol": "TBZ",
-          "return": -4.02,
-          "score": 4.25
+          "return": 0.77,
+          "score": 4.24
         },
         {
           "symbol": "SHREEJISPG",
-          "return": -8.46,
+          "return": -17.61,
           "score": 3.88
         },
         {
           "symbol": "LAURUSLABS",
-          "return": 10.35,
+          "return": 11.58,
           "score": 3.84
         },
         {
           "symbol": "KABRAEXTRU",
-          "return": 7.69,
+          "return": 8.43,
           "score": 3.76
         },
         {
           "symbol": "STLTECH",
-          "return": -8.23,
+          "return": -8.62,
           "score": 3.59
         },
         {
           "symbol": "SPECTRUM",
-          "return": -11.24,
-          "score": 3.33
+          "return": -7.05,
+          "score": 3.32
         },
         {
           "symbol": "DIVISLAB",
-          "return": 6.54,
-          "score": 3.28
+          "return": 9.0,
+          "score": 3.27
         },
         {
           "symbol": "ATHERENERG",
@@ -8024,23 +8024,23 @@
         },
         {
           "symbol": "TFCILTD",
-          "return": -7.72,
-          "score": 3.18
-        },
-        {
-          "symbol": "BLISSGVS",
-          "return": 10.9,
+          "return": -10.81,
           "score": 3.17
         },
         {
+          "symbol": "BLISSGVS",
+          "return": 11.33,
+          "score": 3.16
+        },
+        {
           "symbol": "SETL",
-          "return": 47.69,
-          "score": 3.12
+          "return": 47.77,
+          "score": 3.11
         },
         {
           "symbol": "SSWL",
-          "return": -3.76,
-          "score": 3.1
+          "return": -6.23,
+          "score": 3.09
         }
       ]
     },
