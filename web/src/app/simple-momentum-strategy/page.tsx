@@ -12,6 +12,7 @@ import PerformanceTable from '@/components/strategy/PerformanceTable'
 import CagrCards from '@/components/strategy/CagrCards'
 import YearlyReturnsTable from '@/components/strategy/YearlyReturnsTable'
 import KeyInsights from '@/components/strategy/KeyInsights'
+import CurrentSelection from '@/components/strategy/CurrentSelection'
 
 export default function SimpleMomentumStrategyPage() {
     const data = backtestData as any
@@ -42,10 +43,13 @@ export default function SimpleMomentumStrategyPage() {
                     <div>
                         <h1 className="text-3xl font-bold text-gray-900">Simple Momentum Strategy</h1>
                         <p className="text-gray-500 mt-1">
-                            Buying Top 15 Simple Momentum Stocks from Nifty total market(6M & 1Y only) • Monthly Rebalancing
+                            Buying Top 15 Simple Momentum Stocks from Nifty Total Market (6M &amp; 1Y only) • Monthly Rebalancing
                         </p>
                     </div>
                 </div>
+
+                {/* ── Current Month Selection ─────────────── */}
+                <CurrentSelection picksKey="simple_momentum_nifty" />
 
                 {/* Survivorship Bias Warning */}
                 <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-8">
@@ -57,7 +61,8 @@ export default function SimpleMomentumStrategyPage() {
                             <h3 className="text-sm font-medium text-yellow-800">Survivorship Bias Warning</h3>
                             <div className="mt-2 text-sm text-yellow-700">
                                 <p>
-                                    This backtest uses the <strong>current</strong> universe of listed stocks (&gt;2000 Cr Market Cap) for historical simulation.
+                                    This backtest uses today&apos;s market caps (&gt;2000 Cr) and, for every month up to Dec 2026, the Nifty Total Market list saved on 19 Nov 2025
+                                    (NSE publishes no dated history of the list). From Jan 2027 each month uses the list in force on its rebalance date.
                                     This introduces survivorship bias. Actual historical returns would likely be lower.
                                 </p>
                             </div>
@@ -72,7 +77,7 @@ export default function SimpleMomentumStrategyPage() {
                         <div className="bg-blue-50 p-4 rounded-lg border border-blue-100">
                             <h3 className="font-semibold text-blue-900 mb-2">1. Selection</h3>
                             <p className="text-blue-800">
-                                Select top 15 stocks from Nifty total market universe with highest Simple Momentum Score.
+                                Select top 15 stocks from the Nifty Total Market universe with highest Simple Momentum Score.
                                 Score is based on volatility-adjusted returns over <strong>6 Months and 1 Year</strong> only (excluding 3M).
                             </p>
                         </div>

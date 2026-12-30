@@ -2,9 +2,13 @@
 Generate next-month stock picks for active strategies.
 
 Reads current momentum ratios from stock_performance (already computed by
-app/momentum.py after each daily sync), re-normalises z-scores within the
-universe (market_cap >= MIN_MARKET_CAP_CR), and writes the top-15 selections to
+app/momentum.py after each daily sync), re-normalises z-scores within each
+strategy's universe (market_cap >= MIN_MARKET_CAP_CR, and for Simple Momentum
+(Nifty) also Nifty Total Market membership), and writes the top-15 selections to
 web/src/data/strategy_picks.json.
+
+It also refreshes the dated Nifty Total Market snapshot (app/nifty_universe.py),
+so the Simple Momentum (Nifty) backtests use the list in force each month.
 
 Run this AFTER the momentum calculation step every day.  On the evening of
 the last trading day of the month the file will contain the exact stocks that
@@ -30,6 +34,7 @@ load_dotenv(os.path.join(base_dir, 'web', '.env'))
 sys.path.append(base_dir)
 from app.database import DatabaseManager
 from app.price_bands import latest_band_map, stop_pct_for_band
+from app.nifty_universe import refresh_snapshot, symbols_for as nifty_symbols_for, source_for as nifty_source_for
 
 def get_min_market_cap_cr() -> float:
     val = os.getenv('MIN_MARKET_CAP_CR')
@@ -57,9 +62,14 @@ def pick_top_n(df: pd.DataFrame, z_cols: list[str], n: int = 15) -> pd.DataFrame
     )
 
 
+def _num(v, digits=4):
+    return round(float(v), digits) if pd.notna(v) else None
+
+
 def format_picks(df: pd.DataFrame, bands: dict, last_close: dict) -> list[dict]:
     rows = []
     for _, r in df.iterrows():
+        vol = r.get('volatility')
         band = bands.get(r['nse_symbol'])
         stop_pct = stop_pct_for_band(band)
         close = last_close.get(int(r['stock_id']))
@@ -69,9 +79,16 @@ def format_picks(df: pd.DataFrame, bands: dict, last_close: dict) -> list[dict]:
             'name':    r.get('name') or r['nse_symbol'],
             'market_cap_cr': int(round(r['market_cap'] / 1e7)) if r['market_cap'] else None,
             'weighted_z':    round(float(r['weighted_z']), 4),
-            'mr_3m':   round(float(r['mr_3m']), 4) if pd.notna(r.get('mr_3m')) else None,
-            'mr_6m':   round(float(r['mr_6m']), 4) if pd.notna(r.get('mr_6m')) else None,
-            'mr_1y':   round(float(r['mr_1y']), 4) if pd.notna(r.get('mr_1y')) else None,
+            # mr_* = return / annualised volatility (the momentum ratio the score uses);
+            # ret_* = the plain price return over the period (mr x volatility).
+            'mr_1m':   _num(r.get('mr_1m')),
+            'mr_3m':   _num(r.get('mr_3m')),
+            'mr_6m':   _num(r.get('mr_6m')),
+            'mr_1y':   _num(r.get('mr_1y')),
+            'ret_1m':  _num(r.get('mr_1m') * vol) if pd.notna(vol) and pd.notna(r.get('mr_1m')) else None,
+            'ret_3m':  _num(r.get('mr_3m') * vol) if pd.notna(vol) and pd.notna(r.get('mr_3m')) else None,
+            'ret_6m':  _num(r.get('mr_6m') * vol) if pd.notna(vol) and pd.notna(r.get('mr_6m')) else None,
+            'ret_1y':  _num(r.get('mr_1y') * vol) if pd.notna(vol) and pd.notna(r.get('mr_1y')) else None,
             # GTT stop just inside the circuit limit (app/price_bands.py). The real stop price is
             # buy price x (1 - stop_pct/100); stop_price_at_close uses the latest close as a guide.
             'band':     band,
@@ -97,6 +114,8 @@ def main():
             s.nse_symbol,
             s.name,
             s.market_cap,
+            sp.volatility,
+            sp.mr_1m,
             sp.mr_3m,
             sp.mr_6m,
             sp.mr_1y,
@@ -121,7 +140,7 @@ def main():
 
     df = pd.DataFrame(rows, columns=[
         'stock_id', 'nse_symbol', 'name', 'market_cap',
-        'mr_3m', 'mr_6m', 'mr_1y', 'updated_at'
+        'volatility', 'mr_1m', 'mr_3m', 'mr_6m', 'mr_1y', 'updated_at'
     ])
 
     print(f"  {len(df)} eligible stocks found.")
@@ -153,6 +172,15 @@ def main():
         except Exception:
             pass
 
+    # Nifty Total Market list: save today's NSE list if it changed, then use the list in force today
+    nifty_status = refresh_snapshot()
+    today = datetime.now().date()
+    nifty_symbols = nifty_symbols_for(today)
+    nifty_source = nifty_source_for(today)
+    print(f"  Nifty Total Market list: {nifty_status} ({nifty_source}, {len(nifty_symbols)} symbols)")
+    df_nifty = df[df['nse_symbol'].isin(nifty_symbols)]
+    df_quick = df[df['mr_1m'].notna()]
+
     # ── Strategy 1: Momentum (3M + 6M + 1Y) ─────────────────────────────────
     # Used by: Momentum Strategy, Momentum + 10% Stop
     mom_picks = pick_top_n(df.copy(), ['mr_3m', 'mr_6m', 'mr_1y'])
@@ -160,6 +188,14 @@ def main():
     # ── Strategy 2: Simple Momentum (6M + 1Y only) ───────────────────────────
     # Used by: Simple Momentum (High Cap), Simple Momentum (High Cap) + 10% Stop
     simple_picks = pick_top_n(df.copy(), ['mr_6m', 'mr_1y'])
+
+    # ── Strategy 3: Simple Momentum (Nifty): 6M + 1Y within Nifty Total Market ─
+    # Used by: Simple Momentum (Nifty), Simple Momentum (Nifty) + 10% Stop
+    simple_nifty_picks = pick_top_n(df_nifty.copy(), ['mr_6m', 'mr_1y'])
+
+    # ── Strategy 4: Quick Momentum (1M + 3M + 6M + 1Y) ───────────────────────
+    # Used by: Quick Momentum, Quick Momentum + 10% Stop
+    quick_picks = pick_top_n(df_quick.copy(), ['mr_1m', 'mr_3m', 'mr_6m', 'mr_1y'])
 
     output = {
         'generated_at': datetime.now().isoformat(timespec='seconds'),
@@ -171,6 +207,9 @@ def main():
         'picks': {
             'momentum': {
                 'description': 'Top 15 by 3M + 6M + 1Y momentum (equal weight)',
+                'lookbacks': ['3m', '6m', '1y'],
+                'universe': f'High Cap (market_cap >= {min_mcap_cr:g} Cr)',
+                'universe_size': int(len(df)),
                 'used_by': [
                     'Momentum Strategy',
                     'Momentum + Circuit Stop',
@@ -179,11 +218,37 @@ def main():
             },
             'simple_momentum_high_cap': {
                 'description': 'Top 15 by 6M + 1Y momentum (equal weight)',
+                'lookbacks': ['6m', '1y'],
+                'universe': f'High Cap (market_cap >= {min_mcap_cr:g} Cr)',
+                'universe_size': int(len(df)),
                 'used_by': [
                     'Simple Momentum (High Cap)',
                     'Simple Momentum (High Cap) + 10% Stop',
                 ],
                 'stocks': format_picks(simple_picks, bands, last_close),
+            },
+            'simple_momentum_nifty': {
+                'description': 'Top 15 Nifty Total Market stocks by 6M + 1Y momentum (equal weight)',
+                'lookbacks': ['6m', '1y'],
+                'universe': f'Nifty Total Market with market_cap >= {min_mcap_cr:g} Cr',
+                'universe_size': int(len(df_nifty)),
+                'nifty_list': nifty_source,
+                'used_by': [
+                    'Simple Momentum (Nifty)',
+                    'Simple Momentum (Nifty) + 10% Stop',
+                ],
+                'stocks': format_picks(simple_nifty_picks, bands, last_close),
+            },
+            'quick_momentum': {
+                'description': 'Top 15 by 1M + 3M + 6M + 1Y momentum (equal weight)',
+                'lookbacks': ['1m', '3m', '6m', '1y'],
+                'universe': f'High Cap (market_cap >= {min_mcap_cr:g} Cr)',
+                'universe_size': int(len(df_quick)),
+                'used_by': [
+                    'Quick Momentum',
+                    'Quick Momentum + 10% Stop',
+                ],
+                'stocks': format_picks(quick_picks, bands, last_close),
             },
         },
     }
@@ -198,9 +263,13 @@ def main():
     print(f"\nMomentum (3M+6M+1Y) — Top 15:")
     for s in output['picks']['momentum']['stocks']:
         print(f"  {s['rank']:>2}. {s['symbol']:<14}  z={s['weighted_z']:+.3f}  band={s['band']}  stop=-{s['stop_pct']:g}%")
-    print(f"\nSimple Momentum High Cap (6M+1Y) — Top 15:")
-    for s in output['picks']['simple_momentum_high_cap']['stocks']:
-        print(f"  {s['rank']:>2}. {s['symbol']:<14}  z={s['weighted_z']:+.3f}")
+    for key, label in [('simple_momentum_high_cap', 'Simple Momentum High Cap (6M+1Y)'),
+                       ('simple_momentum_nifty', 'Simple Momentum Nifty (6M+1Y)'),
+                       ('quick_momentum', 'Quick Momentum (1M+3M+6M+1Y)')]:
+        pk = output['picks'][key]
+        print(f"\n{label} — Top 15 of {pk['universe_size']}:")
+        for s in pk['stocks']:
+            print(f"  {s['rank']:>2}. {s['symbol']:<14}  z={s['weighted_z']:+.3f}")
 
 
 if __name__ == '__main__':

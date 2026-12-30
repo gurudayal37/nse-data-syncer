@@ -12,6 +12,7 @@ import PerformanceTable from '@/components/strategy/PerformanceTable'
 import CagrCards from '@/components/strategy/CagrCards'
 import YearlyReturnsTable from '@/components/strategy/YearlyReturnsTable'
 import KeyInsights from '@/components/strategy/KeyInsights'
+import CurrentSelection from '@/components/strategy/CurrentSelection'
 
 export default function QuickMomentum10PctStopStrategyPage() {
     const data = backtestData as any
@@ -65,6 +66,9 @@ export default function QuickMomentum10PctStopStrategyPage() {
                     </div>
                 </div>
 
+                {/* ── Current Month Selection ─────────────── */}
+                <CurrentSelection picksKey="quick_momentum" stopRule="close10" />
+
                 {/* Survivorship Bias Warning */}
                 <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-8">
                     <div className="flex">
@@ -109,7 +113,8 @@ export default function QuickMomentum10PctStopStrategyPage() {
                         <div className="bg-red-50 p-4 rounded-lg border border-red-100">
                             <h3 className="font-semibold text-red-900 mb-2">4. Stop Loss</h3>
                             <p className="text-red-800">
-                                Exit if daily close falls <strong>≥10%</strong> from entry. Loss capped at <strong>−10%</strong> per stock per month.
+                                If daily <strong>close</strong> drops ≥10% from entry, sell at <strong>next morning&apos;s open</strong>.
+                                Actual exit return varies. GTT at −15% remains active as catastrophic gap-down protection.
                             </p>
                         </div>
                     </div>
@@ -199,10 +204,6 @@ export default function QuickMomentum10PctStopStrategyPage() {
                                 <li>
                                     <strong>Look-ahead bias on universe:</strong> Market cap filter uses today's values.
                                     Small-caps from 2018 that grew large are included retroactively, biasing selection toward winners.
-                                </li>
-                                <li>
-                                    <strong>Stop-loss uses daily close, not intraday:</strong> If a stock gaps down −15% at open,
-                                    the model records only −10%. Real execution would record the actual gap loss.
                                 </li>
                                 <li>
                                     <strong>Short-term lookback amplifies noise:</strong> The 1M component is more prone to mean-reversal than the 6M/1Y components. Equal weighting all four periods mitigates but doesn't eliminate this.

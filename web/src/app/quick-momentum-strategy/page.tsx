@@ -12,6 +12,7 @@ import PerformanceTable from '@/components/strategy/PerformanceTable'
 import CagrCards from '@/components/strategy/CagrCards'
 import YearlyReturnsTable from '@/components/strategy/YearlyReturnsTable'
 import KeyInsights from '@/components/strategy/KeyInsights'
+import CurrentSelection from '@/components/strategy/CurrentSelection'
 
 export default function QuickMomentumStrategyPage() {
     const data = backtestData as any
@@ -64,6 +65,9 @@ export default function QuickMomentumStrategyPage() {
                         </p>
                     </div>
                 </div>
+
+                {/* ── Current Month Selection ─────────────── */}
+                <CurrentSelection picksKey="quick_momentum" />
 
                 {/* Survivorship Bias Warning */}
                 <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-8">

@@ -2,7 +2,7 @@
 
 import React, { useMemo } from 'react'
 import Link from 'next/link'
-import { ArrowLeft, TrendingDown, AlertTriangle, BellRing, CheckCircle2 } from 'lucide-react'
+import { ArrowLeft, TrendingDown, AlertTriangle } from 'lucide-react'
 import backtestData from '@/data/backtest_results_simple_all_nifty_10pct_stop.json'
 
 import MetricsGrid from '@/components/strategy/MetricsGrid'
@@ -12,7 +12,7 @@ import PerformanceTable from '@/components/strategy/PerformanceTable'
 import CagrCards from '@/components/strategy/CagrCards'
 import YearlyReturnsTable from '@/components/strategy/YearlyReturnsTable'
 import KeyInsights from '@/components/strategy/KeyInsights'
-import { FnoTag } from '@/components/Fno'
+import CurrentSelection from '@/components/strategy/CurrentSelection'
 
 export default function SimpleMomentumAllNifty10PctStopPage() {
     const data = backtestData as any
@@ -65,6 +65,9 @@ export default function SimpleMomentumAllNifty10PctStopPage() {
                         </p>
                     </div>
                 </div>
+
+                {/* ── Current Month Selection ─────────────── */}
+                <CurrentSelection picksKey="simple_momentum_high_cap" stopRule="close10" />
 
                 {/* Survivorship Bias Warning */}
                 <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-8">

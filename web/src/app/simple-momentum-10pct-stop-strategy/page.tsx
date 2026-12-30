@@ -12,6 +12,7 @@ import PerformanceTable from '@/components/strategy/PerformanceTable'
 import CagrCards from '@/components/strategy/CagrCards'
 import YearlyReturnsTable from '@/components/strategy/YearlyReturnsTable'
 import KeyInsights from '@/components/strategy/KeyInsights'
+import CurrentSelection from '@/components/strategy/CurrentSelection'
 
 export default function SimpleMomentum10PctStopStrategyPage() {
     const data = backtestData as any
@@ -65,6 +66,9 @@ export default function SimpleMomentum10PctStopStrategyPage() {
                     </div>
                 </div>
 
+                {/* ── Current Month Selection ─────────────── */}
+                <CurrentSelection picksKey="simple_momentum_nifty" stopRule="close10" />
+
                 {/* Survivorship Bias Warning */}
                 <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-8">
                     <div className="flex">
@@ -72,8 +76,9 @@ export default function SimpleMomentum10PctStopStrategyPage() {
                         <div className="ml-3">
                             <h3 className="text-sm font-medium text-yellow-800">Survivorship Bias Warning</h3>
                             <p className="mt-1 text-sm text-yellow-700">
-                                This backtest uses the <strong>current</strong> Nifty Total Market universe.
-                                Stocks that delisted or shrank below 2000 Cr market cap are excluded from history — actual returns would be lower.
+                                This backtest uses today&apos;s market caps (&gt;2000 Cr) and, for every month up to Dec 2026, the Nifty Total Market list saved on 19 Nov 2025
+                                (NSE publishes no dated history of the list). From Jan 2027 each month uses the list in force on its rebalance date.
+                                Stocks that delisted or shrank below 2000 Cr are excluded from history — actual returns would be lower.
                             </p>
                         </div>
                     </div>
@@ -103,7 +108,8 @@ export default function SimpleMomentum10PctStopStrategyPage() {
                         <div className="bg-red-50 p-4 rounded-lg border border-red-100">
                             <h3 className="font-semibold text-red-900 mb-2">4. Stop Loss</h3>
                             <p className="text-red-800">
-                                Exit if daily close falls <strong>≥10%</strong> from entry. Loss capped at <strong>−10%</strong> per stock per month.
+                                If daily <strong>close</strong> drops ≥10% from entry, sell at <strong>next morning&apos;s open</strong>.
+                                Actual exit return varies. GTT at −15% remains active as catastrophic gap-down protection.
                             </p>
                         </div>
                     </div>
@@ -195,10 +201,6 @@ export default function SimpleMomentum10PctStopStrategyPage() {
                                 <li>
                                     <strong>Look-ahead bias on universe:</strong> Market cap filter uses today's values.
                                     Small-caps from 2018 that grew large are included retroactively, biasing selection toward winners.
-                                </li>
-                                <li>
-                                    <strong>Stop-loss uses daily close, not intraday:</strong> If a stock gaps down −15% at open,
-                                    the model records only −10%. Real execution would record the actual gap loss.
                                 </li>
                                 <li>
                                     <strong>Illiquid extreme movers:</strong> Several holdings had &gt;50% single-month returns

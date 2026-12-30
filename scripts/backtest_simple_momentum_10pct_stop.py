@@ -16,7 +16,7 @@ load_dotenv(os.path.join(base_dir, 'web', '.env'))
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from app.database import DatabaseManager, MomentumHistory
-from app.utils import get_nse_symbols
+from app.nifty_universe import symbols_for as nifty_symbols_for, source_for as nifty_source_for
 from app.helpers import get_data_path
 from app.constants import CSV_FILENAME, FULL_EQUITY_LIST_FILENAME
 
@@ -293,23 +293,22 @@ def run_backtest():
     min_mcap_cr = float(os.getenv('MIN_MARKET_CAP_CR', 2000))
     min_mcap = min_mcap_cr * 10000000
 
-    csv_path = get_data_path(CSV_FILENAME)
-    nifty_total_market_symbols = get_nse_symbols(str(csv_path))
-    print(f"Loaded {len(nifty_total_market_symbols)} symbols from Nifty Total Market List.")
+    # Nifty Total Market membership is taken from the list in force on each rebalance date
+    # (app/nifty_universe.py keeps dated snapshots of NSE's list; months before the first
+    # snapshot use the list saved on 19 Nov 2025).
+    mcap_rows = session.execute(text(
+        f"SELECT id, nse_symbol FROM stocks WHERE is_active = true AND market_cap >= {min_mcap}"
+    )).fetchall()
+    _universe_cache = {}
 
-    valid_stocks_query = text(f"SELECT id, nse_symbol FROM stocks WHERE is_active = true AND market_cap >= {min_mcap}")
-    valid_stocks_raw = session.execute(valid_stocks_query).fetchall()
-
-    valid_stock_ids = []
-    skipped_count = 0
-    for row in valid_stocks_raw:
-        if row.nse_symbol in nifty_total_market_symbols:
-            valid_stock_ids.append(row.id)
-        else:
-            skipped_count += 1
-
-    print(f"Applying Filters: Market Cap (> {min_mcap_cr} Cr) AND Nifty Total Market Universe.")
-    print(f"Eligible Stocks: {len(valid_stock_ids)} (Skipped {skipped_count} non-Nifty stocks)")
+    def nifty_ids_for(rebalance_date):
+        source = nifty_source_for(rebalance_date)
+        if source not in _universe_cache:
+            symbols = nifty_symbols_for(rebalance_date)
+            _universe_cache[source] = {r.id for r in mcap_rows if r.nse_symbol in symbols}
+            print(f"Universe {source}: {len(symbols)} Nifty Total Market symbols, "
+                  f"{len(_universe_cache[source])} with market cap >= {min_mcap_cr:g} Cr")
+        return _universe_cache[source]
 
     def process_period(rebalance_date, next_rebalance_date, label_date=None, valid_stock_ids=None, use_close_to_close=False):
         print(f"Processing {rebalance_date.date()} -> {next_rebalance_date.date()}")
@@ -520,7 +519,7 @@ def run_backtest():
             continue
 
         print(f"Processing {rebalance_date.date()} -> {next_rebalance_date.date()} ({month_label})")
-        res = process_period(rebalance_date, next_rebalance_date, valid_stock_ids=valid_stock_ids)
+        res = process_period(rebalance_date, next_rebalance_date, valid_stock_ids=nifty_ids_for(rebalance_date))
         if res:
             all_results.append(res)
 
@@ -533,7 +532,7 @@ def run_backtest():
         print(f"Processing Current Month (Live): {last_rebalance_date.date()} -> {today.date()}")
         all_results = [r for r in all_results if r['month'] != current_month_label]
 
-        res = process_period(last_rebalance_date, today, label_date=current_month_label, valid_stock_ids=valid_stock_ids, use_close_to_close=True)
+        res = process_period(last_rebalance_date, today, label_date=current_month_label, valid_stock_ids=nifty_ids_for(last_rebalance_date), use_close_to_close=True)
         if res:
             all_results.append(res)
 
