@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 161695.96,
-      "total_fees_paid": 3573.25,
+      "end_value": 156878.05,
+      "total_fees_paid": 3609.22,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 61.7,
-      "benchmark_return": -3.27,
-      "expectancy": 4.58,
-      "net_return_after_fees": 58.12
+      "total_return": 56.88,
+      "benchmark_return": -4.02,
+      "expectancy": 4.34,
+      "net_return_after_fees": 53.27
     },
     "risk_metrics": {
-      "max_drawdown": -9.09,
+      "max_drawdown": -11.8,
       "max_drawdown_duration": 3,
-      "sharpe_ratio": 1.54,
-      "calmar_ratio": 6.78,
-      "omega_ratio": 3.17,
-      "sortino_ratio": 5.71
+      "sharpe_ratio": 1.43,
+      "calmar_ratio": 4.82,
+      "omega_ratio": 2.85,
+      "sortino_ratio": 5.25
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -80,11 +80,11 @@
       "best_trade": 25.9,
       "worst_trade": -9.02,
       "avg_winning_trade": 11.46,
-      "avg_losing_trade": -5.07,
+      "avg_losing_trade": -5.64,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 3.17,
-      "total_stock_transactions": 154
+      "profit_factor": 2.85,
+      "total_stock_transactions": 156
     }
   },
   "backtest_results": [
@@ -7964,83 +7964,83 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": -4.35,
-      "benchmark_return": -3.35,
+      "portfolio_return": -7.2,
+      "benchmark_return": -4.1,
       "holdings": [
         {
           "symbol": "CUPID",
-          "return": -9.68,
-          "score": 5.05
+          "return": -30.46,
+          "score": 5.07
         },
         {
           "symbol": "SBC",
-          "return": 11.83,
-          "score": 5.02
+          "return": -7.0,
+          "score": 5.04
         },
         {
           "symbol": "TBZ",
-          "return": 0.77,
-          "score": 4.07
+          "return": -0.71,
+          "score": 4.08
         },
         {
           "symbol": "SIGMAADV",
-          "return": -5.42,
-          "score": 3.86
+          "return": -4.44,
+          "score": 3.87
         },
         {
           "symbol": "RAYMOND",
-          "return": -15.27,
-          "score": 3.56
+          "return": -14.61,
+          "score": 3.57
         },
         {
           "symbol": "LAURUSLABS",
-          "return": 11.58,
-          "score": 3.56
+          "return": 2.24,
+          "score": 3.57
         },
         {
           "symbol": "SHREEJISPG",
-          "return": -17.61,
-          "score": 3.51
+          "return": -21.73,
+          "score": 3.52
         },
         {
           "symbol": "DIVISLAB",
-          "return": 9.0,
-          "score": 3.41
+          "return": 9.31,
+          "score": 3.42
         },
         {
           "symbol": "SPECTRUM",
-          "return": -7.05,
-          "score": 3.35
+          "return": -3.22,
+          "score": 3.36
         },
         {
           "symbol": "SSWL",
-          "return": -6.23,
-          "score": 3.33
+          "return": -7.58,
+          "score": 3.34
         },
         {
           "symbol": "ATHERENERG",
-          "return": 7.85,
-          "score": 2.86
+          "return": 4.85,
+          "score": 2.87
         },
         {
           "symbol": "KABRAEXTRU",
-          "return": 8.43,
-          "score": 2.81
-        },
-        {
-          "symbol": "RATNAVEER",
-          "return": -38.11,
-          "score": 2.62
+          "return": 6.77,
+          "score": 2.82
         },
         {
           "symbol": "TFCILTD",
-          "return": -10.81,
-          "score": 2.61
+          "return": -28.45,
+          "score": 2.62
         },
         {
           "symbol": "FILATEX",
-          "return": -4.51,
-          "score": 2.59
+          "return": -6.93,
+          "score": 2.6
+        },
+        {
+          "symbol": "WELSPUNLIV",
+          "return": -5.99,
+          "score": 2.56
         }
       ]
     },
