@@ -62,7 +62,7 @@ export default function Momentum10PctStopStrategyPage() {
                     <div>
                         <h1 className="text-3xl font-bold text-gray-900">Momentum + Circuit Stop</h1>
                         <p className="text-gray-500 mt-1">
-                            Top 15 Momentum Stocks from High Cap (&gt; 2000 Cr) (3M, 6M &amp; 1Y) • Monthly Rebalancing • GTT stop just inside each stock&apos;s circuit limit (F&amp;O: −10%)
+                            Top 15 Momentum Stocks from High Cap (&gt; 2000 Cr) (3M, 6M &amp; 1Y) • Monthly Rebalancing • GTT stop just inside each stock&apos;s circuit limit, max −10%
                         </p>
                     </div>
                 </div>
@@ -191,8 +191,8 @@ export default function Momentum10PctStopStrategyPage() {
                         <div className="bg-red-50 p-4 rounded-lg border border-red-100">
                             <h3 className="font-semibold text-red-900 mb-2">4. Stop Loss</h3>
                             <p className="text-red-800">
-                                On the 1st, a GTT sell is placed just inside each stock&apos;s circuit limit:
-                                20% limit → <strong>−19%</strong>, 10% → <strong>−9%</strong>, 5% → <strong>−4%</strong>; F&amp;O stocks (no limit) → <strong>−10%</strong>.
+                                On the 1st, a GTT sell is placed just inside each stock&apos;s circuit limit, never wider than −10%:
+                                5% limit → <strong>−4.5%</strong>, 10% → <strong>−9.5%</strong>, 20% → <strong>−10%</strong>; F&amp;O stocks (no limit) → <strong>−10%</strong>.
                                 Hit intraday → sold at the stop. Gap below it → sold at the open. If the stock opens locked at its lower circuit,
                                 nothing can be sold until it trades freely again; still locked at month end → held at the last close.
                                 Limits come from NSE&apos;s daily list (available from 2020; 2018–19 use the Jan 2020 list).

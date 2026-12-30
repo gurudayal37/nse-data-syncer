@@ -45,7 +45,7 @@ const strategies = [
     current: { period: g(momentumData, 'current_metrics.time_metrics.period') as string, totalReturn: g(momentumData, 'current_metrics.return_metrics.net_return_after_fees') as number, benchmark: g(momentumData, 'current_metrics.return_metrics.benchmark_return') as number, drawdown: g(momentumData, 'current_metrics.risk_metrics.max_drawdown') as number },
   },
   {
-    title: 'Momentum + Circuit Stop', subtitle: '3M + 6M + 1Y, GTT stop just inside circuit limit',
+    title: 'Momentum + Circuit Stop', subtitle: '3M + 6M + 1Y, GTT stop just inside circuit limit, max 10%',
     href: '/momentum-10pct-stop-strategy', dot: 'bg-red-400', rebalancing: 'Monthly',
     historical: g(momentum10PctStopData, 'backtest_metrics') ? { period: g(momentum10PctStopData, 'backtest_metrics.time_metrics.period') as string, totalReturn: g(momentum10PctStopData, 'backtest_metrics.return_metrics.net_return_after_fees') as number, benchmark: g(momentum10PctStopData, 'backtest_metrics.return_metrics.benchmark_return') as number, sharpe: g(momentum10PctStopData, 'backtest_metrics.risk_metrics.sharpe_ratio') as number, drawdown: g(momentum10PctStopData, 'backtest_metrics.risk_metrics.max_drawdown') as number, winRate: g(momentum10PctStopData, 'backtest_metrics.trade_statistics.win_rate') as number } : null,
     current: g(momentum10PctStopData, 'current_metrics') ? { period: g(momentum10PctStopData, 'current_metrics.time_metrics.period') as string, totalReturn: g(momentum10PctStopData, 'current_metrics.return_metrics.net_return_after_fees') as number, benchmark: g(momentum10PctStopData, 'current_metrics.return_metrics.benchmark_return') as number, drawdown: g(momentum10PctStopData, 'current_metrics.risk_metrics.max_drawdown') as number } : null,

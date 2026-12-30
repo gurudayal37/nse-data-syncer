@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:52:10",
+  "generated_at": "2026-12-30T10:50:33",
   "as_of_date": "2026-12-29",
   "universe": "High Cap (market_cap >= 2000 Cr)",
   "min_market_cap_cr": 2000.0,
@@ -23,9 +23,9 @@
           "mr_6m": 2.9092,
           "mr_1y": 5.8349,
           "band": "20",
-          "stop_pct": 19.0,
+          "stop_pct": 10.0,
           "last_close": 78.39,
-          "stop_price_at_close": 63.5
+          "stop_price_at_close": 70.55
         },
         {
           "rank": 2,
@@ -37,9 +37,9 @@
           "mr_6m": 1.8951,
           "mr_1y": 5.5912,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 1428.0,
-          "stop_price_at_close": 1370.88
+          "stop_price_at_close": 1363.74
         },
         {
           "rank": 3,
@@ -93,9 +93,9 @@
           "mr_6m": 2.6387,
           "mr_1y": 4.6798,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 557.25,
-          "stop_price_at_close": 534.96
+          "stop_price_at_close": 532.17
         },
         {
           "rank": 7,
@@ -107,9 +107,9 @@
           "mr_6m": 2.3302,
           "mr_1y": 3.9098,
           "band": "20",
-          "stop_pct": 19.0,
+          "stop_pct": 10.0,
           "last_close": 2240.0,
-          "stop_price_at_close": 1814.4
+          "stop_price_at_close": 2016.0
         },
         {
           "rank": 8,
@@ -121,9 +121,9 @@
           "mr_6m": 3.671,
           "mr_1y": 4.1408,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 776.65,
-          "stop_price_at_close": 745.58
+          "stop_price_at_close": 741.7
         },
         {
           "rank": 9,
@@ -134,10 +134,10 @@
           "mr_3m": 0.6424,
           "mr_6m": 1.8572,
           "mr_1y": 5.7039,
-          "band": "20",
-          "stop_pct": 19.0,
+          "band": "No Band",
+          "stop_pct": 10.0,
           "last_close": 379.3,
-          "stop_price_at_close": 307.23
+          "stop_price_at_close": 341.37
         },
         {
           "rank": 10,
@@ -149,9 +149,9 @@
           "mr_6m": 1.111,
           "mr_1y": 7.4911,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 741.1,
-          "stop_price_at_close": 711.46
+          "stop_price_at_close": 707.75
         },
         {
           "rank": 11,
@@ -163,9 +163,9 @@
           "mr_6m": 2.179,
           "mr_1y": 4.6696,
           "band": "20",
-          "stop_pct": 19.0,
+          "stop_pct": 10.0,
           "last_close": 372.8,
-          "stop_price_at_close": 301.97
+          "stop_price_at_close": 335.52
         },
         {
           "rank": 12,
@@ -177,9 +177,9 @@
           "mr_6m": 1.8258,
           "mr_1y": 2.7404,
           "band": "10",
-          "stop_pct": 9.0,
+          "stop_pct": 9.5,
           "last_close": 777.65,
-          "stop_price_at_close": 707.66
+          "stop_price_at_close": 703.77
         },
         {
           "rank": 13,
@@ -191,9 +191,9 @@
           "mr_6m": 2.3702,
           "mr_1y": 2.1677,
           "band": "20",
-          "stop_pct": 19.0,
+          "stop_pct": 10.0,
           "last_close": 32.21,
-          "stop_price_at_close": 26.09
+          "stop_price_at_close": 28.99
         },
         {
           "rank": 14,
@@ -205,9 +205,9 @@
           "mr_6m": 1.8699,
           "mr_1y": 3.3423,
           "band": "20",
-          "stop_pct": 19.0,
+          "stop_pct": 10.0,
           "last_close": 258.48,
-          "stop_price_at_close": 209.37
+          "stop_price_at_close": 232.63
         },
         {
           "rank": 15,
@@ -219,9 +219,9 @@
           "mr_6m": 0.9134,
           "mr_1y": 7.4018,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 922.05,
-          "stop_price_at_close": 885.17
+          "stop_price_at_close": 880.56
         }
       ]
     },
@@ -242,9 +242,9 @@
           "mr_6m": 2.9092,
           "mr_1y": 5.8349,
           "band": "20",
-          "stop_pct": 19.0,
+          "stop_pct": 10.0,
           "last_close": 78.39,
-          "stop_price_at_close": 63.5
+          "stop_price_at_close": 70.55
         },
         {
           "rank": 2,
@@ -256,9 +256,9 @@
           "mr_6m": 3.671,
           "mr_1y": 4.1408,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 776.65,
-          "stop_price_at_close": 745.58
+          "stop_price_at_close": 741.7
         },
         {
           "rank": 3,
@@ -298,9 +298,9 @@
           "mr_6m": 1.111,
           "mr_1y": 7.4911,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 741.1,
-          "stop_price_at_close": 711.46
+          "stop_price_at_close": 707.75
         },
         {
           "rank": 6,
@@ -312,9 +312,9 @@
           "mr_6m": 2.6387,
           "mr_1y": 4.6798,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 557.25,
-          "stop_price_at_close": 534.96
+          "stop_price_at_close": 532.17
         },
         {
           "rank": 7,
@@ -326,9 +326,9 @@
           "mr_6m": 0.9134,
           "mr_1y": 7.4018,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 922.05,
-          "stop_price_at_close": 885.17
+          "stop_price_at_close": 880.56
         },
         {
           "rank": 8,
@@ -339,10 +339,10 @@
           "mr_3m": 0.6424,
           "mr_6m": 1.8572,
           "mr_1y": 5.7039,
-          "band": "20",
-          "stop_pct": 19.0,
+          "band": "No Band",
+          "stop_pct": 10.0,
           "last_close": 379.3,
-          "stop_price_at_close": 307.23
+          "stop_price_at_close": 341.37
         },
         {
           "rank": 9,
@@ -354,9 +354,9 @@
           "mr_6m": 1.8951,
           "mr_1y": 5.5912,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 1428.0,
-          "stop_price_at_close": 1370.88
+          "stop_price_at_close": 1363.74
         },
         {
           "rank": 10,
@@ -382,9 +382,9 @@
           "mr_6m": 2.8859,
           "mr_1y": 3.661,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 561.25,
-          "stop_price_at_close": 538.8
+          "stop_price_at_close": 535.99
         },
         {
           "rank": 12,
@@ -396,9 +396,9 @@
           "mr_6m": 2.179,
           "mr_1y": 4.6696,
           "band": "20",
-          "stop_pct": 19.0,
+          "stop_pct": 10.0,
           "last_close": 372.8,
-          "stop_price_at_close": 301.97
+          "stop_price_at_close": 335.52
         },
         {
           "rank": 13,
@@ -410,9 +410,9 @@
           "mr_6m": 2.3302,
           "mr_1y": 3.9098,
           "band": "20",
-          "stop_pct": 19.0,
+          "stop_pct": 10.0,
           "last_close": 2240.0,
-          "stop_price_at_close": 1814.4
+          "stop_price_at_close": 2016.0
         },
         {
           "rank": 14,
@@ -424,9 +424,9 @@
           "mr_6m": 0.0091,
           "mr_1y": 7.5453,
           "band": "5",
-          "stop_pct": 4.0,
+          "stop_pct": 4.5,
           "last_close": 587.6,
-          "stop_price_at_close": 564.1
+          "stop_price_at_close": 561.16
         },
         {
           "rank": 15,
@@ -438,9 +438,9 @@
           "mr_6m": 1.5419,
           "mr_1y": 4.704,
           "band": "20",
-          "stop_pct": 19.0,
+          "stop_pct": 10.0,
           "last_close": 5266.3,
-          "stop_price_at_close": 4265.7
+          "stop_price_at_close": 4739.67
         }
       ]
     }

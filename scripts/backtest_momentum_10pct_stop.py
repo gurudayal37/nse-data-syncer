@@ -20,7 +20,8 @@ from app.database import DatabaseManager, MomentumHistory
 from app.price_bands import band_map_for, stop_pct_for_band
 
 # Stop rule: one GTT per stock, placed on the 1st at a fixed price just inside the stock's
-# circuit limit (app/price_bands.py): 20% band -> -19%, 10% -> -9%, 5% -> -4%; F&O (no band) -> -10%.
+# circuit limit, never wider than 10% (app/price_bands.py): 5% band -> -4.5%, 10% -> -9.5%,
+# 20%/40% -> -10%; F&O (no band) -> -10%.
 #   - intraday low reaches the stop          -> sold at the stop price
 #   - opens below the stop and trades        -> sold at that open
 #   - opens below the stop locked at lower circuit (high == low) -> no buyers, cannot sell;

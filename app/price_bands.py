@@ -6,7 +6,7 @@ Source: NSE's daily security list (sec_list_DDMMYYYY.csv), which gives each symb
 Dated files exist from 2020-01-01; earlier dates fall back to that first file.
 
 Stop rule (one place, used by the backtest and the daily picks):
-  banded stock   -> stop = band - 1 point   (20% -> 19%, 10% -> 9%, 5% -> 4%)
+  banded stock   -> stop = band - 0.5 point, capped at 10%   (5% -> 4.5%, 10% -> 9.5%, 20%/40% -> 10%)
   "No Band"/F&O  -> stop = 10%
   band not found -> stop = 10% (band reported as None)
 """
@@ -20,7 +20,8 @@ from datetime import date, datetime, timedelta
 DATED_URL = 'https://nsearchives.nseindia.com/content/equities/sec_list_{:%d%m%Y}.csv'
 LATEST_URL = 'https://nsearchives.nseindia.com/content/equities/sec_list.csv'
 EARLIEST_FILE_DATE = date(2020, 1, 1)
-STOP_BUFFER_PCT = 1.0
+STOP_BUFFER_PCT = 0.5
+MAX_STOP_PCT = 10.0
 NO_BAND_STOP_PCT = 10.0
 NO_BAND = 'No Band'
 _SERIES_RANK = {'EQ': 0, 'BE': 1, 'BZ': 2, 'SM': 3, 'ST': 4}
@@ -115,4 +116,4 @@ def stop_pct_for_band(band):
     pct = band_pct(band)
     if pct is None:
         return NO_BAND_STOP_PCT
-    return max(pct - STOP_BUFFER_PCT, 0.5)
+    return min(max(pct - STOP_BUFFER_PCT, 0.5), MAX_STOP_PCT)
