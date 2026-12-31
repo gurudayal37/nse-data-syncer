@@ -51,23 +51,23 @@
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 146210.02,
-      "total_fees_paid": 3261.88,
+      "end_value": 146785.59,
+      "total_fees_paid": 3263.13,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 46.21,
-      "benchmark_return": -4.04,
-      "expectancy": 3.52,
-      "net_return_after_fees": 42.95
+      "total_return": 46.79,
+      "benchmark_return": -3.13,
+      "expectancy": 3.55,
+      "net_return_after_fees": 43.52
     },
     "risk_metrics": {
       "max_drawdown": -9.23,
       "max_drawdown_duration": 3,
-      "sharpe_ratio": 1.53,
-      "calmar_ratio": 5.01,
-      "omega_ratio": 3.39,
-      "sortino_ratio": 4.8
+      "sharpe_ratio": 1.55,
+      "calmar_ratio": 5.07,
+      "omega_ratio": 3.42,
+      "sortino_ratio": 4.84
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
@@ -79,11 +79,11 @@
       "win_rate": 75.0,
       "best_trade": 18.22,
       "worst_trade": -9.23,
-      "avg_winning_trade": 6.65,
+      "avg_winning_trade": 6.69,
       "avg_losing_trade": -5.88,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 3.39,
+      "profit_factor": 3.42,
       "total_stock_transactions": 156
     }
   },
@@ -15164,12 +15164,12 @@
   "current_performance": [
     {
       "month": "2026-12",
-      "portfolio_return": 1.61,
-      "benchmark_return": -4.12,
+      "portfolio_return": 2.01,
+      "benchmark_return": -3.21,
       "holdings": [
         {
           "symbol": "LAURUSLABS",
-          "return": 2.24,
+          "return": 4.4,
           "score": 4.05,
           "entry_price": 2573.7,
           "stop_triggered": false,
@@ -15179,7 +15179,7 @@
         },
         {
           "symbol": "DIVISLAB",
-          "return": 9.31,
+          "return": 7.58,
           "score": 3.84,
           "entry_price": 12158.5,
           "stop_triggered": false,
@@ -15189,7 +15189,7 @@
         },
         {
           "symbol": "ATHERENERG",
-          "return": 4.85,
+          "return": 4.74,
           "score": 3.28,
           "entry_price": 2002.8,
           "stop_triggered": false,
@@ -15209,7 +15209,7 @@
         },
         {
           "symbol": "WELSPUNLIV",
-          "return": -5.99,
+          "return": -5.28,
           "score": 2.9,
           "entry_price": 286.78,
           "stop_triggered": false,
@@ -15219,7 +15219,7 @@
         },
         {
           "symbol": "ANANDRATHI",
-          "return": 1.02,
+          "return": 2.05,
           "score": 2.84,
           "entry_price": 2440.0,
           "stop_triggered": false,
@@ -15229,7 +15229,7 @@
         },
         {
           "symbol": "SANSERA",
-          "return": 13.15,
+          "return": 12.64,
           "score": 2.81,
           "entry_price": 4871.1,
           "stop_triggered": false,
@@ -15239,7 +15239,7 @@
         },
         {
           "symbol": "GREAVESCOT",
-          "return": 5.87,
+          "return": 8.25,
           "score": 2.66,
           "entry_price": 334.38,
           "stop_triggered": false,
@@ -15249,7 +15249,7 @@
         },
         {
           "symbol": "THELEELA",
-          "return": 7.21,
+          "return": 9.81,
           "score": 2.62,
           "entry_price": 709.85,
           "stop_triggered": false,
@@ -15259,7 +15259,7 @@
         },
         {
           "symbol": "PVRINOX",
-          "return": -1.75,
+          "return": -2.29,
           "score": 2.51,
           "entry_price": 1645.1,
           "stop_triggered": false,
@@ -15269,7 +15269,7 @@
         },
         {
           "symbol": "SAILIFE",
-          "return": 22.02,
+          "return": 19.63,
           "score": 2.49,
           "entry_price": 1827.6,
           "stop_triggered": false,
@@ -15279,7 +15279,7 @@
         },
         {
           "symbol": "ICIL",
-          "return": 3.87,
+          "return": 6.91,
           "score": 2.32,
           "entry_price": 641.6,
           "stop_triggered": false,
@@ -15299,7 +15299,7 @@
         },
         {
           "symbol": "GLAND",
-          "return": -2.82,
+          "return": -2.65,
           "score": 2.3,
           "entry_price": 3468.8,
           "stop_triggered": false,
@@ -15309,7 +15309,7 @@
         },
         {
           "symbol": "SHYAMMETL",
-          "return": -4.91,
+          "return": -5.72,
           "score": 2.26,
           "entry_price": 1319.0,
           "stop_triggered": false,
