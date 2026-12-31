@@ -112,8 +112,9 @@ jobs:
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Auto-update strategy picks [skip ci]"
-          # strategy_picks.json, plus a new dated Nifty Total Market snapshot when NSE's list changes
-          file_pattern: "web/src/data/strategy_picks.json data/nifty_total_market/*.csv"
+          # strategy_picks.json, plus a new dated Nifty Total Market snapshot (and the web app's
+          # copy of the list) when NSE's list changes
+          file_pattern: "web/src/data/strategy_picks.json web/src/data/nifty_total_market.json data/nifty_total_market/*.csv"
 
   update-adr:
     needs: generate-strategy-picks

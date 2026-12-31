@@ -9,11 +9,13 @@ import StocksFilters from '@/components/StocksFilters'
 import type { Stock } from '@/types/stock'
 import { daysAgo, fmtDaysAgo, pctFromHigh, fetchPriceStats, type PriceStats } from '@/lib/priceStats'
 import { FnoTag } from '@/components/Fno'
+// Current constituents, refreshed daily by scripts/generate_strategy_picks.py
+import niftyTotalMarket from '@/data/nifty_total_market.json'
 
 export const dynamic = 'force-dynamic'
 
 interface DashboardProps {
-  searchParams: Promise<{ page?: string; sort?: string; order?: string; query?: string; cap?: string; board?: string; fno?: string }>
+  searchParams: Promise<{ page?: string; sort?: string; order?: string; query?: string; cap?: string; board?: string; fno?: string; nifty?: string }>
 }
 
 type Board = 'mainboard' | 'sme'
@@ -132,6 +134,7 @@ export default async function Dashboard(props: DashboardProps) {
   const capOn = (searchParams.cap ?? 'on') !== 'off'
   const boardAll = (searchParams.board ?? 'mainboard') === 'all'
   const fnoOn = searchParams.fno === 'on'
+  const niftyOn = searchParams.nifty === 'on'
 
   let rows: UnifiedStockRow[] = []
   let totalCount = 0
@@ -143,6 +146,7 @@ export default async function Dashboard(props: DashboardProps) {
     is_active: true,
     ...(capOn ? { market_cap: { gte: minMarketCap } } : {}),
     ...(fnoOn ? { is_fno: true } : {}),
+    ...(niftyOn ? { nse_symbol: { in: niftyTotalMarket.symbols } } : {}),
     ...(query ? {
       OR: [
         { nse_symbol: { contains: query, mode: 'insensitive' } },
@@ -176,9 +180,9 @@ export default async function Dashboard(props: DashboardProps) {
       priceStats = await fetchPriceStats(rows.map((r) => r.id))
     } else {
       // ── All boards: merge mainboard + SME, sort/paginate in JS ──
-      // SME has no market_cap data and SME stocks are never in F&O - if either
-      // filter is on, no SME row could ever pass it, so skip fetching SME entirely
-      // rather than fetching and discarding.
+      // SME has no market_cap data, and SME stocks are never in F&O or Nifty Total
+      // Market - if any of those filters is on, no SME row could ever pass it, so
+      // skip fetching SME entirely rather than fetching and discarding.
       const smeWhere: Prisma.sme_stocksWhereInput = {
         is_active: true,
         ...(query ? {
@@ -202,7 +206,7 @@ export default async function Dashboard(props: DashboardProps) {
           where: stocksWhere,
           include: { stock_performance: true },
         }),
-        capOn || fnoOn
+        capOn || fnoOn || niftyOn
           ? Promise.resolve([])
           : prisma.sme_stocks.findMany({
               where: smeWhere,
@@ -295,7 +299,7 @@ export default async function Dashboard(props: DashboardProps) {
   }
 
   const totalPages = Math.max(1, Math.ceil(totalCount / PAGE_SIZE))
-  const filterQp = `&cap=${capOn ? 'on' : 'off'}&board=${boardAll ? 'all' : 'mainboard'}&fno=${fnoOn ? 'on' : 'off'}`
+  const filterQp = `&cap=${capOn ? 'on' : 'off'}&board=${boardAll ? 'all' : 'mainboard'}&fno=${fnoOn ? 'on' : 'off'}&nifty=${niftyOn ? 'on' : 'off'}`
 
   // ── Sort header helpers ──────────────────────────────────────────────────
 
@@ -323,7 +327,7 @@ export default async function Dashboard(props: DashboardProps) {
           <div>
             <div className="flex items-center gap-x-4 gap-y-2 flex-wrap">
               <h1 className="text-2xl font-bold text-slate-900">Stock Dashboard</h1>
-              <StocksFilters capOn={capOn} boardAll={boardAll} fnoOn={fnoOn} minMarketCapCr={minMarketCapCr} />
+              <StocksFilters capOn={capOn} boardAll={boardAll} fnoOn={fnoOn} niftyOn={niftyOn} minMarketCapCr={minMarketCapCr} />
             </div>
             <p className="text-slate-500 text-sm mt-1">
               {totalCount === 0 ? '0' : `${skip + 1}–${Math.min(skip + PAGE_SIZE, totalCount)}`} of {totalCount} {boardAll ? 'stocks (Mainboard + SME)' : 'NSE stocks'}

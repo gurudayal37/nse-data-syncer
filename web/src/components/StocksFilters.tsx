@@ -6,10 +6,11 @@ interface Props {
     capOn: boolean
     boardAll: boolean
     fnoOn: boolean
+    niftyOn: boolean
     minMarketCapCr: number
 }
 
-export default function StocksFilters({ capOn, boardAll, fnoOn, minMarketCapCr }: Props) {
+export default function StocksFilters({ capOn, boardAll, fnoOn, niftyOn, minMarketCapCr }: Props) {
     const searchParams = useSearchParams()
     const pathname = usePathname()
     const { replace } = useRouter()
@@ -47,6 +48,12 @@ export default function StocksFilters({ capOn, boardAll, fnoOn, minMarketCapCr }
                 className={pillCls(fnoOn)}
             >
                 FNO Stocks {fnoOn ? 'On' : 'Off'}
+            </button>
+            <button
+                onClick={() => toggle('nifty', niftyOn ? 'off' : 'on')}
+                className={pillCls(niftyOn)}
+            >
+                Nifty Total Market {niftyOn ? 'On' : 'Off'}
             </button>
         </div>
     )

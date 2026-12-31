@@ -9,6 +9,8 @@ web/src/data/strategy_picks.json.
 
 It also refreshes the dated Nifty Total Market snapshot (app/nifty_universe.py),
 so the Simple Momentum (Nifty) backtests use the list in force each month.
+The current list also goes to web/src/data/nifty_total_market.json for the
+Nifty Total Market filter on /stocks.
 
 Run this AFTER the momentum calculation step every day.  On the evening of
 the last trading day of the month the file will contain the exact stocks that
@@ -34,7 +36,7 @@ load_dotenv(os.path.join(base_dir, 'web', '.env'))
 sys.path.append(base_dir)
 from app.database import DatabaseManager
 from app.price_bands import latest_band_map, stop_pct_for_band
-from app.nifty_universe import refresh_snapshot, symbols_for as nifty_symbols_for, source_for as nifty_source_for
+from app.nifty_universe import refresh_snapshot, symbols_for as nifty_symbols_for, source_for as nifty_source_for, write_web_list
 
 def get_min_market_cap_cr() -> float:
     val = os.getenv('MIN_MARKET_CAP_CR')
@@ -178,6 +180,7 @@ def main():
     nifty_symbols = nifty_symbols_for(today)
     nifty_source = nifty_source_for(today)
     print(f"  Nifty Total Market list: {nifty_status} ({nifty_source}, {len(nifty_symbols)} symbols)")
+    write_web_list(today)
     df_nifty = df[df['nse_symbol'].isin(nifty_symbols)]
     df_quick = df[df['mr_1m'].notna()]
 

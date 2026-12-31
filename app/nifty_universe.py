@@ -11,6 +11,7 @@ Days before the first snapshot use data/ind_niftytotalmarket_list.csv (the list 
 """
 import csv
 import io
+import json
 import os
 import time
 import urllib.request
@@ -23,6 +24,8 @@ _base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SNAPSHOT_DIR = os.path.join(_base_dir, 'data', 'nifty_total_market')
 BASELINE_FILE = os.path.join(_base_dir, 'data', 'ind_niftytotalmarket_list.csv')
 _PREFIX = 'ind_niftytotalmarket_list_'
+# Current list for the web app (the Nifty Total Market filter on /stocks)
+WEB_FILE = os.path.join(_base_dir, 'web', 'src', 'data', 'nifty_total_market.json')
 
 
 def _symbols(text):
@@ -99,3 +102,12 @@ def source_for(day):
         if snap_date <= day:
             name = os.path.basename(snap_path)
     return name
+
+
+def write_web_list(day=None):
+    """Write the list in force on `day` (default today) to WEB_FILE for the web app.
+    Has no timestamp, so the file only changes when the constituents do."""
+    day = day or date.today()
+    with open(WEB_FILE, 'w', encoding='utf-8') as f:
+        json.dump({'source': source_for(day), 'symbols': sorted(symbols_for(day))}, f, indent=2)
+        f.write('\n')
