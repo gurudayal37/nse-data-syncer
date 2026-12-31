@@ -8,6 +8,8 @@ import simpleWeeklyData from '@/data/backtest_results_simple_weekly.json'
 import momentum10PctStopData from '@/data/backtest_results_10pct_stop.json'
 import simpleMomentum10PctStopData from '@/data/backtest_results_simple_10pct_stop.json'
 import simpleAllNifty10PctStopData from '@/data/backtest_results_simple_all_nifty_10pct_stop.json'
+import momentumNiftyData from '@/data/backtest_results_momentum_nifty.json'
+import momentumNifty10PctStopData from '@/data/backtest_results_momentum_nifty_10pct_stop.json'
 import longShortData from '@/data/backtest_results_long_short.json'
 import quickMomentumData from '@/data/backtest_results_quick_momentum.json'
 import quickMomentum10PctStopData from '@/data/backtest_results_quick_momentum_10pct_stop.json'
@@ -61,6 +63,18 @@ const strategies = [
     href: '/simple-momentum-10pct-stop-strategy', dot: 'bg-amber-400', rebalancing: 'Monthly',
     historical: g(simpleMomentum10PctStopData, 'backtest_metrics') ? { period: g(simpleMomentum10PctStopData, 'backtest_metrics.time_metrics.period') as string, totalReturn: g(simpleMomentum10PctStopData, 'backtest_metrics.return_metrics.net_return_after_fees') as number, benchmark: g(simpleMomentum10PctStopData, 'backtest_metrics.return_metrics.benchmark_return') as number, sharpe: g(simpleMomentum10PctStopData, 'backtest_metrics.risk_metrics.sharpe_ratio') as number, drawdown: g(simpleMomentum10PctStopData, 'backtest_metrics.risk_metrics.max_drawdown') as number, winRate: g(simpleMomentum10PctStopData, 'backtest_metrics.trade_statistics.win_rate') as number } : null,
     current: g(simpleMomentum10PctStopData, 'current_metrics') ? { period: g(simpleMomentum10PctStopData, 'current_metrics.time_metrics.period') as string, totalReturn: g(simpleMomentum10PctStopData, 'current_metrics.return_metrics.net_return_after_fees') as number, benchmark: g(simpleMomentum10PctStopData, 'current_metrics.return_metrics.benchmark_return') as number, drawdown: g(simpleMomentum10PctStopData, 'current_metrics.risk_metrics.max_drawdown') as number } : null,
+  },
+  {
+    title: 'Momentum (Nifty)', subtitle: '3M + 6M + 1Y, Nifty Total Market',
+    href: '/momentum-nifty-strategy', dot: 'bg-lime-500', rebalancing: 'Monthly',
+    historical: { period: g(momentumNiftyData, 'backtest_metrics.time_metrics.period') as string, totalReturn: g(momentumNiftyData, 'backtest_metrics.return_metrics.net_return_after_fees') as number, benchmark: g(momentumNiftyData, 'backtest_metrics.return_metrics.benchmark_return') as number, sharpe: g(momentumNiftyData, 'backtest_metrics.risk_metrics.sharpe_ratio') as number, drawdown: g(momentumNiftyData, 'backtest_metrics.risk_metrics.max_drawdown') as number, winRate: g(momentumNiftyData, 'backtest_metrics.trade_statistics.win_rate') as number },
+    current: { period: g(momentumNiftyData, 'current_metrics.time_metrics.period') as string, totalReturn: g(momentumNiftyData, 'current_metrics.return_metrics.net_return_after_fees') as number, benchmark: g(momentumNiftyData, 'current_metrics.return_metrics.benchmark_return') as number, drawdown: g(momentumNiftyData, 'current_metrics.risk_metrics.max_drawdown') as number },
+  },
+  {
+    title: 'Momentum (Nifty) + 10% Stop', subtitle: '3M + 6M + 1Y, Nifty Total Market, -10% Monthly Stop',
+    href: '/momentum-nifty-10pct-stop-strategy', dot: 'bg-yellow-500', rebalancing: 'Monthly',
+    historical: g(momentumNifty10PctStopData, 'backtest_metrics') ? { period: g(momentumNifty10PctStopData, 'backtest_metrics.time_metrics.period') as string, totalReturn: g(momentumNifty10PctStopData, 'backtest_metrics.return_metrics.net_return_after_fees') as number, benchmark: g(momentumNifty10PctStopData, 'backtest_metrics.return_metrics.benchmark_return') as number, sharpe: g(momentumNifty10PctStopData, 'backtest_metrics.risk_metrics.sharpe_ratio') as number, drawdown: g(momentumNifty10PctStopData, 'backtest_metrics.risk_metrics.max_drawdown') as number, winRate: g(momentumNifty10PctStopData, 'backtest_metrics.trade_statistics.win_rate') as number } : null,
+    current: g(momentumNifty10PctStopData, 'current_metrics') ? { period: g(momentumNifty10PctStopData, 'current_metrics.time_metrics.period') as string, totalReturn: g(momentumNifty10PctStopData, 'current_metrics.return_metrics.net_return_after_fees') as number, benchmark: g(momentumNifty10PctStopData, 'current_metrics.return_metrics.benchmark_return') as number, drawdown: g(momentumNifty10PctStopData, 'current_metrics.risk_metrics.max_drawdown') as number } : null,
   },
   {
     title: 'Simple Momentum (High Cap)', subtitle: '6M + 1Y, >2000 Cr Market Cap',

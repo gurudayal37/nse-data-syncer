@@ -193,6 +193,10 @@ def main():
     # Used by: Simple Momentum (Nifty), Simple Momentum (Nifty) + 10% Stop
     simple_nifty_picks = pick_top_n(df_nifty.copy(), ['mr_6m', 'mr_1y'])
 
+    # ── Strategy 3b: Momentum (Nifty): 3M + 6M + 1Y within Nifty Total Market ─
+    # Used by: Momentum (Nifty), Momentum (Nifty) + 10% Stop
+    mom_nifty_picks = pick_top_n(df_nifty.copy(), ['mr_3m', 'mr_6m', 'mr_1y'])
+
     # ── Strategy 4: Quick Momentum (1M + 3M + 6M + 1Y) ───────────────────────
     # Used by: Quick Momentum, Quick Momentum + 10% Stop
     quick_picks = pick_top_n(df_quick.copy(), ['mr_1m', 'mr_3m', 'mr_6m', 'mr_1y'])
@@ -239,6 +243,18 @@ def main():
                 ],
                 'stocks': format_picks(simple_nifty_picks, bands, last_close),
             },
+            'momentum_nifty': {
+                'description': 'Top 15 Nifty Total Market stocks by 3M + 6M + 1Y momentum (equal weight)',
+                'lookbacks': ['3m', '6m', '1y'],
+                'universe': f'Nifty Total Market with market_cap >= {min_mcap_cr:g} Cr',
+                'universe_size': int(len(df_nifty)),
+                'nifty_list': nifty_source,
+                'used_by': [
+                    'Momentum (Nifty)',
+                    'Momentum (Nifty) + 10% Stop',
+                ],
+                'stocks': format_picks(mom_nifty_picks, bands, last_close),
+            },
             'quick_momentum': {
                 'description': 'Top 15 by 1M + 3M + 6M + 1Y momentum (equal weight)',
                 'lookbacks': ['1m', '3m', '6m', '1y'],
@@ -265,6 +281,7 @@ def main():
         print(f"  {s['rank']:>2}. {s['symbol']:<14}  z={s['weighted_z']:+.3f}  band={s['band']}  stop=-{s['stop_pct']:g}%")
     for key, label in [('simple_momentum_high_cap', 'Simple Momentum High Cap (6M+1Y)'),
                        ('simple_momentum_nifty', 'Simple Momentum Nifty (6M+1Y)'),
+                       ('momentum_nifty', 'Momentum Nifty (3M+6M+1Y)'),
                        ('quick_momentum', 'Quick Momentum (1M+3M+6M+1Y)')]:
         pk = output['picks'][key]
         print(f"\n{label} — Top 15 of {pk['universe_size']}:")

@@ -1,0 +1,8950 @@
+{
+  "backtest_metrics": {
+    "time_metrics": {
+      "start": "2018-01",
+      "end": "2025-12",
+      "period": "96 months (8.0 years)"
+    },
+    "capital_metrics": {
+      "start_value": 100000,
+      "end_value": 744190.87,
+      "total_fees_paid": 77695.85,
+      "open_trade_pnl": 0
+    },
+    "return_metrics": {
+      "total_return": 644.19,
+      "benchmark_return": 147.93,
+      "expectancy": 2.5,
+      "net_return_after_fees": 566.5
+    },
+    "risk_metrics": {
+      "max_drawdown": -32.14,
+      "max_drawdown_duration": 28,
+      "sharpe_ratio": 0.97,
+      "calmar_ratio": 0.89,
+      "omega_ratio": 2.14,
+      "sortino_ratio": 1.56
+    },
+    "exposure_metrics": {
+      "max_gross_exposure": 100
+    },
+    "trade_statistics": {
+      "total_trades": 96,
+      "total_closed_trades": 95,
+      "total_open_trades": 1,
+      "win_rate": 58.33,
+      "best_trade": 36.47,
+      "worst_trade": -27.63,
+      "avg_winning_trade": 8.05,
+      "avg_losing_trade": -5.26,
+      "avg_winning_trade_duration": 1,
+      "avg_losing_trade_duration": 1,
+      "profit_factor": 2.14,
+      "total_stock_transactions": 1255
+    }
+  },
+  "current_metrics": {
+    "time_metrics": {
+      "start": "2026-01",
+      "end": "2026-12",
+      "period": "12 months (1.0 years)"
+    },
+    "capital_metrics": {
+      "start_value": 100000,
+      "end_value": 142321.13,
+      "total_fees_paid": 3174.22,
+      "open_trade_pnl": 0
+    },
+    "return_metrics": {
+      "total_return": 42.32,
+      "benchmark_return": -4.04,
+      "expectancy": 3.33,
+      "net_return_after_fees": 39.15
+    },
+    "risk_metrics": {
+      "max_drawdown": -12.38,
+      "max_drawdown_duration": 2,
+      "sharpe_ratio": 1.37,
+      "calmar_ratio": 3.42,
+      "omega_ratio": 2.88,
+      "sortino_ratio": 3.04
+    },
+    "exposure_metrics": {
+      "max_gross_exposure": 100
+    },
+    "trade_statistics": {
+      "total_trades": 12,
+      "total_closed_trades": 11,
+      "total_open_trades": 1,
+      "win_rate": 75.0,
+      "best_trade": 18.22,
+      "worst_trade": -12.38,
+      "avg_winning_trade": 6.79,
+      "avg_losing_trade": -7.07,
+      "avg_winning_trade_duration": 1,
+      "avg_losing_trade_duration": 1,
+      "profit_factor": 2.88,
+      "total_stock_transactions": 156
+    }
+  },
+  "backtest_results": [
+    {
+      "month": "2025-12",
+      "portfolio_return": 0.53,
+      "benchmark_return": -0.28,
+      "holdings": [
+        {
+          "symbol": "LTF",
+          "return": 0.7,
+          "score": 4.12
+        },
+        {
+          "symbol": "MUTHOOTFIN",
+          "return": 0.87,
+          "score": 3.37
+        },
+        {
+          "symbol": "IMFA",
+          "return": 10.86,
+          "score": 2.96
+        },
+        {
+          "symbol": "ABCAPITAL",
+          "return": -0.08,
+          "score": 2.79
+        },
+        {
+          "symbol": "M&MFIN",
+          "return": 7.35,
+          "score": 2.67
+        },
+        {
+          "symbol": "ABDL",
+          "return": -5.9,
+          "score": 2.56
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": 7.05,
+          "score": 2.53
+        },
+        {
+          "symbol": "LUMAXTECH",
+          "return": 0.1,
+          "score": 2.52
+        },
+        {
+          "symbol": "CARTRADE",
+          "return": -9.38,
+          "score": 2.41
+        },
+        {
+          "symbol": "CANBK",
+          "return": 1.91,
+          "score": 2.4
+        },
+        {
+          "symbol": "INDIANB",
+          "return": -4.31,
+          "score": 2.38
+        },
+        {
+          "symbol": "MTARTECH",
+          "return": -4.76,
+          "score": 2.37
+        },
+        {
+          "symbol": "CUB",
+          "return": 6.75,
+          "score": 2.32
+        },
+        {
+          "symbol": "HEROMOTOCO",
+          "return": -7.37,
+          "score": 2.24
+        },
+        {
+          "symbol": "AUBANK",
+          "return": 4.09,
+          "score": 2.17
+        }
+      ]
+    },
+    {
+      "month": "2025-11",
+      "portfolio_return": -1.07,
+      "benchmark_return": 1.87,
+      "holdings": [
+        {
+          "symbol": "ABDL",
+          "return": -1.83,
+          "score": 3.48
+        },
+        {
+          "symbol": "IMFA",
+          "return": 11.51,
+          "score": 3.25
+        },
+        {
+          "symbol": "LTF",
+          "return": 15.47,
+          "score": 3.23
+        },
+        {
+          "symbol": "GABRIEL",
+          "return": -19.24,
+          "score": 3.1
+        },
+        {
+          "symbol": "NETWEB",
+          "return": -14.69,
+          "score": 2.97
+        },
+        {
+          "symbol": "MTARTECH",
+          "return": 0.13,
+          "score": 2.87
+        },
+        {
+          "symbol": "MARUTI",
+          "return": -0.72,
+          "score": 2.71
+        },
+        {
+          "symbol": "CARTRADE",
+          "return": 1.91,
+          "score": 2.71
+        },
+        {
+          "symbol": "INDIANB",
+          "return": 0.54,
+          "score": 2.7
+        },
+        {
+          "symbol": "TDPOWERSYS",
+          "return": 1.75,
+          "score": 2.57
+        },
+        {
+          "symbol": "EICHERMOT",
+          "return": 0.33,
+          "score": 2.39
+        },
+        {
+          "symbol": "GMDCLTD",
+          "return": -9.45,
+          "score": 2.26
+        },
+        {
+          "symbol": "ABCAPITAL",
+          "return": 9.95,
+          "score": 2.25
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": -7.15,
+          "score": 2.2
+        },
+        {
+          "symbol": "RBLBANK",
+          "return": -4.61,
+          "score": 2.2
+        }
+      ]
+    },
+    {
+      "month": "2025-10",
+      "portfolio_return": 0.42,
+      "benchmark_return": 4.51,
+      "holdings": [
+        {
+          "symbol": "NETWEB",
+          "return": 10.59,
+          "score": 3.33
+        },
+        {
+          "symbol": "GABRIEL",
+          "return": 7.41,
+          "score": 2.98
+        },
+        {
+          "symbol": "TATAINVEST",
+          "return": -25.05,
+          "score": 2.95
+        },
+        {
+          "symbol": "GMDCLTD",
+          "return": -1.77,
+          "score": 2.86
+        },
+        {
+          "symbol": "MARUTI",
+          "return": 1.0,
+          "score": 2.81
+        },
+        {
+          "symbol": "LUMAXTECH",
+          "return": -9.94,
+          "score": 2.75
+        },
+        {
+          "symbol": "IMFA",
+          "return": 8.74,
+          "score": 2.71
+        },
+        {
+          "symbol": "IXIGO",
+          "return": 1.18,
+          "score": 2.7
+        },
+        {
+          "symbol": "GVT&D",
+          "return": 1.99,
+          "score": 2.7
+        },
+        {
+          "symbol": "BANCOINDIA",
+          "return": -14.52,
+          "score": 2.62
+        },
+        {
+          "symbol": "PARADEEP",
+          "return": -14.67,
+          "score": 2.56
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 9.38,
+          "score": 2.55
+        },
+        {
+          "symbol": "CARTRADE",
+          "return": 23.24,
+          "score": 2.51
+        },
+        {
+          "symbol": "EICHERMOT",
+          "return": 0.1,
+          "score": 2.5
+        },
+        {
+          "symbol": "CHOICEIN",
+          "return": 8.61,
+          "score": 2.49
+        }
+      ]
+    },
+    {
+      "month": "2025-09",
+      "portfolio_return": -4.07,
+      "benchmark_return": 0.75,
+      "holdings": [
+        {
+          "symbol": "GABRIEL",
+          "return": 2.11,
+          "score": 3.57
+        },
+        {
+          "symbol": "FORCEMOT",
+          "return": -14.25,
+          "score": 3.57
+        },
+        {
+          "symbol": "PARADEEP",
+          "return": -10.09,
+          "score": 3.23
+        },
+        {
+          "symbol": "NESCO",
+          "return": -7.88,
+          "score": 3.04
+        },
+        {
+          "symbol": "LUMAXTECH",
+          "return": 5.87,
+          "score": 3.02
+        },
+        {
+          "symbol": "CARTRADE",
+          "return": 1.16,
+          "score": 2.87
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": -1.74,
+          "score": 2.79
+        },
+        {
+          "symbol": "CHOICEIN",
+          "return": -4.06,
+          "score": 2.7
+        },
+        {
+          "symbol": "JKCEMENT",
+          "return": -9.85,
+          "score": 2.62
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 0.71,
+          "score": 2.58
+        },
+        {
+          "symbol": "AIIL",
+          "return": -4.63,
+          "score": 2.55
+        },
+        {
+          "symbol": "IXIGO",
+          "return": -2.45,
+          "score": 2.48
+        },
+        {
+          "symbol": "ANURAS",
+          "return": -4.35,
+          "score": 2.46
+        },
+        {
+          "symbol": "FORTIS",
+          "return": 5.55,
+          "score": 2.43
+        },
+        {
+          "symbol": "DATAMATICS",
+          "return": -17.12,
+          "score": 2.38
+        }
+      ]
+    },
+    {
+      "month": "2025-08",
+      "portfolio_return": 0.31,
+      "benchmark_return": -1.38,
+      "holdings": [
+        {
+          "symbol": "GALLANTT",
+          "return": -24.35,
+          "score": 3.84
+        },
+        {
+          "symbol": "LUMAXTECH",
+          "return": 7.24,
+          "score": 3.5
+        },
+        {
+          "symbol": "GABRIEL",
+          "return": 11.77,
+          "score": 3.49
+        },
+        {
+          "symbol": "FORCEMOT",
+          "return": 14.5,
+          "score": 2.94
+        },
+        {
+          "symbol": "SHARDACROP",
+          "return": -17.09,
+          "score": 2.83
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": -1.99,
+          "score": 2.57
+        },
+        {
+          "symbol": "CHOICEIN",
+          "return": 4.48,
+          "score": 2.5
+        },
+        {
+          "symbol": "ANURAS",
+          "return": -1.07,
+          "score": 2.5
+        },
+        {
+          "symbol": "PARADEEP",
+          "return": 0.42,
+          "score": 2.5
+        },
+        {
+          "symbol": "GVT&D",
+          "return": -2.75,
+          "score": 2.36
+        },
+        {
+          "symbol": "AIIL",
+          "return": 16.79,
+          "score": 2.32
+        },
+        {
+          "symbol": "GLENMARK",
+          "return": -9.8,
+          "score": 2.31
+        },
+        {
+          "symbol": "NESCO",
+          "return": 2.52,
+          "score": 2.23
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": -1.7,
+          "score": 2.22
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 5.63,
+          "score": 2.22
+        }
+      ]
+    },
+    {
+      "month": "2025-07",
+      "portfolio_return": -5.67,
+      "benchmark_return": -2.93,
+      "holdings": [
+        {
+          "symbol": "LUMAXTECH",
+          "return": -7.4,
+          "score": 3.69
+        },
+        {
+          "symbol": "FORCEMOT",
+          "return": 4.92,
+          "score": 3.11
+        },
+        {
+          "symbol": "MFSL",
+          "return": -8.33,
+          "score": 2.93
+        },
+        {
+          "symbol": "ANURAS",
+          "return": -0.23,
+          "score": 2.87
+        },
+        {
+          "symbol": "SOLARINDS",
+          "return": -19.38,
+          "score": 2.87
+        },
+        {
+          "symbol": "MCX",
+          "return": -14.3,
+          "score": 2.82
+        },
+        {
+          "symbol": "NH",
+          "return": -12.15,
+          "score": 2.72
+        },
+        {
+          "symbol": "BSE",
+          "return": -12.62,
+          "score": 2.64
+        },
+        {
+          "symbol": "CHOICEIN",
+          "return": 8.42,
+          "score": 2.48
+        },
+        {
+          "symbol": "AIIL",
+          "return": 6.08,
+          "score": 2.24
+        },
+        {
+          "symbol": "RPOWER",
+          "return": -24.88,
+          "score": 2.11
+        },
+        {
+          "symbol": "DEEPAKFERT",
+          "return": -7.05,
+          "score": 2.04
+        },
+        {
+          "symbol": "ABCAPITAL",
+          "return": -7.85,
+          "score": 1.92
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": 10.72,
+          "score": 1.81
+        },
+        {
+          "symbol": "JMFINANCIL",
+          "return": -0.95,
+          "score": 1.77
+        }
+      ]
+    },
+    {
+      "month": "2025-06",
+      "portfolio_return": 2.83,
+      "benchmark_return": 3.1,
+      "holdings": [
+        {
+          "symbol": "SOLARINDS",
+          "return": 8.96,
+          "score": 2.87
+        },
+        {
+          "symbol": "PARADEEP",
+          "return": -7.55,
+          "score": 2.84
+        },
+        {
+          "symbol": "BDL",
+          "return": -3.52,
+          "score": 2.78
+        },
+        {
+          "symbol": "GRSE",
+          "return": 0.51,
+          "score": 2.71
+        },
+        {
+          "symbol": "CHOICEIN",
+          "return": -0.28,
+          "score": 2.69
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": -1.07,
+          "score": 2.56
+        },
+        {
+          "symbol": "SHAILY",
+          "return": -18.24,
+          "score": 2.53
+        },
+        {
+          "symbol": "ANURAS",
+          "return": 13.72,
+          "score": 2.52
+        },
+        {
+          "symbol": "FORCEMOT",
+          "return": 26.17,
+          "score": 2.41
+        },
+        {
+          "symbol": "MFSL",
+          "return": 9.61,
+          "score": 2.23
+        },
+        {
+          "symbol": "BSE",
+          "return": 2.98,
+          "score": 2.2
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": 8.73,
+          "score": 2.12
+        },
+        {
+          "symbol": "AIIL",
+          "return": 9.69,
+          "score": 2.11
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": -1.92,
+          "score": 2.08
+        },
+        {
+          "symbol": "ASTRAMICRO",
+          "return": -5.4,
+          "score": 1.98
+        }
+      ]
+    },
+    {
+      "month": "2025-05",
+      "portfolio_return": 5.64,
+      "benchmark_return": 1.71,
+      "holdings": [
+        {
+          "symbol": "KSCL",
+          "return": 1.46,
+          "score": 2.81
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": 2.02,
+          "score": 2.78
+        },
+        {
+          "symbol": "PGEL",
+          "return": -9.56,
+          "score": 2.71
+        },
+        {
+          "symbol": "NH",
+          "return": -1.47,
+          "score": 2.62
+        },
+        {
+          "symbol": "CARTRADE",
+          "return": -9.71,
+          "score": 2.52
+        },
+        {
+          "symbol": "GODFRYPHLP",
+          "return": 6.13,
+          "score": 2.39
+        },
+        {
+          "symbol": "CHOICEIN",
+          "return": 13.52,
+          "score": 2.3
+        },
+        {
+          "symbol": "INDIASHLTR",
+          "return": -0.19,
+          "score": 2.21
+        },
+        {
+          "symbol": "CHAMBLFERT",
+          "return": -20.49,
+          "score": 2.19
+        },
+        {
+          "symbol": "SHAILY",
+          "return": 33.92,
+          "score": 2.14
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": 12.38,
+          "score": 2.07
+        },
+        {
+          "symbol": "MAZDOCK",
+          "return": 13.11,
+          "score": 2.03
+        },
+        {
+          "symbol": "PARADEEP",
+          "return": 19.65,
+          "score": 1.96
+        },
+        {
+          "symbol": "SOLARINDS",
+          "return": 22.46,
+          "score": 1.91
+        },
+        {
+          "symbol": "ICICIBANK",
+          "return": 1.32,
+          "score": 1.9
+        }
+      ]
+    },
+    {
+      "month": "2025-04",
+      "portfolio_return": -1.5,
+      "benchmark_return": 3.46,
+      "holdings": [
+        {
+          "symbol": "BLUEJET",
+          "return": -15.56,
+          "score": 3.65
+        },
+        {
+          "symbol": "SHAILY",
+          "return": -16.28,
+          "score": 3.51
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": -3.3,
+          "score": 3.04
+        },
+        {
+          "symbol": "PGEL",
+          "return": -7.82,
+          "score": 2.99
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": -12.06,
+          "score": 2.81
+        },
+        {
+          "symbol": "NH",
+          "return": 3.93,
+          "score": 2.57
+        },
+        {
+          "symbol": "TARIL",
+          "return": -5.35,
+          "score": 2.52
+        },
+        {
+          "symbol": "AVANTIFEED",
+          "return": -3.95,
+          "score": 2.5
+        },
+        {
+          "symbol": "CARTRADE",
+          "return": 5.2,
+          "score": 2.36
+        },
+        {
+          "symbol": "SBICARD",
+          "return": -0.85,
+          "score": 2.32
+        },
+        {
+          "symbol": "KSCL",
+          "return": 13.76,
+          "score": 2.25
+        },
+        {
+          "symbol": "BAJFINANCE",
+          "return": -1.69,
+          "score": 2.11
+        },
+        {
+          "symbol": "NAVINFLUOR",
+          "return": 7.55,
+          "score": 2.03
+        },
+        {
+          "symbol": "MANORAMA",
+          "return": 20.71,
+          "score": 2.03
+        },
+        {
+          "symbol": "AAVAS",
+          "return": -6.87,
+          "score": 2.03
+        }
+      ]
+    },
+    {
+      "month": "2025-03",
+      "portfolio_return": 10.51,
+      "benchmark_return": 6.3,
+      "holdings": [
+        {
+          "symbol": "V2RETAIL",
+          "return": 7.42,
+          "score": 4.23
+        },
+        {
+          "symbol": "BLUEJET",
+          "return": 11.77,
+          "score": 3.71
+        },
+        {
+          "symbol": "PGEL",
+          "return": 14.75,
+          "score": 3.52
+        },
+        {
+          "symbol": "SHAILY",
+          "return": 18.28,
+          "score": 3.27
+        },
+        {
+          "symbol": "CARTRADE",
+          "return": 7.65,
+          "score": 3.06
+        },
+        {
+          "symbol": "BAJFINANCE",
+          "return": 4.8,
+          "score": 2.81
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": 19.84,
+          "score": 2.69
+        },
+        {
+          "symbol": "SBICARD",
+          "return": 4.9,
+          "score": 2.45
+        },
+        {
+          "symbol": "BSE",
+          "return": 18.74,
+          "score": 2.35
+        },
+        {
+          "symbol": "MUTHOOTFIN",
+          "return": 11.75,
+          "score": 2.26
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": 4.3,
+          "score": 2.14
+        },
+        {
+          "symbol": "PGIL",
+          "return": -0.66,
+          "score": 2.14
+        },
+        {
+          "symbol": "REFEX",
+          "return": -2.72,
+          "score": 2.11
+        },
+        {
+          "symbol": "SARDAEN",
+          "return": 11.88,
+          "score": 2.1
+        },
+        {
+          "symbol": "LLOYDSME",
+          "return": 24.93,
+          "score": 2.07
+        }
+      ]
+    },
+    {
+      "month": "2025-02",
+      "portfolio_return": -13.74,
+      "benchmark_return": -5.89,
+      "holdings": [
+        {
+          "symbol": "V2RETAIL",
+          "return": -15.28,
+          "score": 5.64
+        },
+        {
+          "symbol": "SHAILY",
+          "return": -3.59,
+          "score": 4.28
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": -14.19,
+          "score": 3.16
+        },
+        {
+          "symbol": "CARTRADE",
+          "return": -7.47,
+          "score": 3.14
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": -30.59,
+          "score": 3.13
+        },
+        {
+          "symbol": "BLUEJET",
+          "return": 0.47,
+          "score": 3.06
+        },
+        {
+          "symbol": "PGEL",
+          "return": 0.57,
+          "score": 2.72
+        },
+        {
+          "symbol": "LLOYDSME",
+          "return": -17.12,
+          "score": 2.62
+        },
+        {
+          "symbol": "PGIL",
+          "return": -6.37,
+          "score": 2.44
+        },
+        {
+          "symbol": "WOCKPHARMA",
+          "return": -22.45,
+          "score": 2.41
+        },
+        {
+          "symbol": "BSE",
+          "return": -12.96,
+          "score": 2.39
+        },
+        {
+          "symbol": "INNOVACAP",
+          "return": -27.76,
+          "score": 2.35
+        },
+        {
+          "symbol": "KIMS",
+          "return": -14.47,
+          "score": 2.32
+        },
+        {
+          "symbol": "SUPRIYA",
+          "return": -17.59,
+          "score": 2.25
+        },
+        {
+          "symbol": "REFEX",
+          "return": -17.23,
+          "score": 2.14
+        }
+      ]
+    },
+    {
+      "month": "2025-01",
+      "portfolio_return": -13.33,
+      "benchmark_return": -0.58,
+      "holdings": [
+        {
+          "symbol": "DIACABS",
+          "return": -30.86,
+          "score": 5.14
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": -18.71,
+          "score": 3.85
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": 8.79,
+          "score": 3.65
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": -13.46,
+          "score": 3.27
+        },
+        {
+          "symbol": "TARIL",
+          "return": -25.7,
+          "score": 3.2
+        },
+        {
+          "symbol": "PGEL",
+          "return": -20.4,
+          "score": 2.95
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": -14.48,
+          "score": 2.75
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": -29.04,
+          "score": 2.54
+        },
+        {
+          "symbol": "KFINTECH",
+          "return": -29.43,
+          "score": 2.5
+        },
+        {
+          "symbol": "PGIL",
+          "return": -4.96,
+          "score": 2.45
+        },
+        {
+          "symbol": "SHAILY",
+          "return": 6.43,
+          "score": 2.36
+        },
+        {
+          "symbol": "WOCKPHARMA",
+          "return": 0.0,
+          "score": 2.34
+        },
+        {
+          "symbol": "REFEX",
+          "return": -0.92,
+          "score": 2.28
+        },
+        {
+          "symbol": "COFORGE",
+          "return": -14.72,
+          "score": 2.19
+        },
+        {
+          "symbol": "GVT&D",
+          "return": -12.46,
+          "score": 2.11
+        }
+      ]
+    },
+    {
+      "month": "2024-12",
+      "portfolio_return": -1.82,
+      "benchmark_return": -2.02,
+      "holdings": [
+        {
+          "symbol": "DIACABS",
+          "return": -1.23,
+          "score": 6.75
+        },
+        {
+          "symbol": "REFEX",
+          "return": -9.79,
+          "score": 3.65
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": -0.2,
+          "score": 3.19
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": 30.53,
+          "score": 2.76
+        },
+        {
+          "symbol": "AVALON",
+          "return": 0.01,
+          "score": 2.63
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": 28.74,
+          "score": 2.52
+        },
+        {
+          "symbol": "WOCKPHARMA",
+          "return": -0.25,
+          "score": 2.38
+        },
+        {
+          "symbol": "PGEL",
+          "return": 35.63,
+          "score": 2.36
+        },
+        {
+          "symbol": "GRWRHITECH",
+          "return": 2.62,
+          "score": 2.34
+        },
+        {
+          "symbol": "STAR",
+          "return": -59.42,
+          "score": 2.13
+        },
+        {
+          "symbol": "KITEX",
+          "return": -10.06,
+          "score": 2.12
+        },
+        {
+          "symbol": "NEULANDLAB",
+          "return": -18.01,
+          "score": 2.1
+        },
+        {
+          "symbol": "GANECOS",
+          "return": -16.63,
+          "score": 2.1
+        },
+        {
+          "symbol": "SUPRIYA",
+          "return": -4.91,
+          "score": 2.1
+        },
+        {
+          "symbol": "ANUP",
+          "return": -4.28,
+          "score": 2.06
+        }
+      ]
+    },
+    {
+      "month": "2024-11",
+      "portfolio_return": 2.63,
+      "benchmark_return": -0.31,
+      "holdings": [
+        {
+          "symbol": "DIACABS",
+          "return": -5.69,
+          "score": 8.67
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": -14.27,
+          "score": 3.48
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": 13.1,
+          "score": 2.83
+        },
+        {
+          "symbol": "REFEX",
+          "return": 5.06,
+          "score": 2.7
+        },
+        {
+          "symbol": "PGEL",
+          "return": 12.81,
+          "score": 2.37
+        },
+        {
+          "symbol": "ANUP",
+          "return": 5.18,
+          "score": 2.36
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": 15.24,
+          "score": 2.3
+        },
+        {
+          "symbol": "POLYMED",
+          "return": -4.62,
+          "score": 2.12
+        },
+        {
+          "symbol": "PPLPHARMA",
+          "return": -1.5,
+          "score": 2.09
+        },
+        {
+          "symbol": "CHOICEIN",
+          "return": 1.03,
+          "score": 2.0
+        },
+        {
+          "symbol": "STAR",
+          "return": 4.51,
+          "score": 1.99
+        },
+        {
+          "symbol": "ANANTRAJ",
+          "return": -9.97,
+          "score": 1.85
+        },
+        {
+          "symbol": "KITEX",
+          "return": 21.06,
+          "score": 1.84
+        },
+        {
+          "symbol": "SHARDACROP",
+          "return": 6.75,
+          "score": 1.82
+        },
+        {
+          "symbol": "VMART",
+          "return": -9.27,
+          "score": 1.79
+        }
+      ]
+    },
+    {
+      "month": "2024-10",
+      "portfolio_return": -4.39,
+      "benchmark_return": -6.22,
+      "holdings": [
+        {
+          "symbol": "DIACABS",
+          "return": 12.29,
+          "score": 9.67
+        },
+        {
+          "symbol": "REFEX",
+          "return": -11.43,
+          "score": 3.76
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": -16.01,
+          "score": 2.97
+        },
+        {
+          "symbol": "OPTIEMUS",
+          "return": -17.95,
+          "score": 2.87
+        },
+        {
+          "symbol": "PGEL",
+          "return": -0.94,
+          "score": 2.71
+        },
+        {
+          "symbol": "GMRP&UI",
+          "return": -25.92,
+          "score": 2.37
+        },
+        {
+          "symbol": "PCBL",
+          "return": -28.71,
+          "score": 2.31
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": 27.69,
+          "score": 1.84
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": 24.65,
+          "score": 1.72
+        },
+        {
+          "symbol": "ANANTRAJ",
+          "return": 5.12,
+          "score": 1.71
+        },
+        {
+          "symbol": "EDELWEISS",
+          "return": -23.35,
+          "score": 1.7
+        },
+        {
+          "symbol": "HSCL",
+          "return": -13.7,
+          "score": 1.69
+        },
+        {
+          "symbol": "KITEX",
+          "return": 7.78,
+          "score": 1.69
+        },
+        {
+          "symbol": "SARDAEN",
+          "return": 2.3,
+          "score": 1.65
+        },
+        {
+          "symbol": "EPIGRAL",
+          "return": -7.59,
+          "score": 1.49
+        }
+      ]
+    },
+    {
+      "month": "2024-09",
+      "portfolio_return": 5.71,
+      "benchmark_return": 2.28,
+      "holdings": [
+        {
+          "symbol": "V2RETAIL",
+          "return": 16.03,
+          "score": 5.55
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": 1.67,
+          "score": 3.46
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": -5.08,
+          "score": 3.26
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": 11.32,
+          "score": 2.98
+        },
+        {
+          "symbol": "GMRP&UI",
+          "return": 14.89,
+          "score": 2.78
+        },
+        {
+          "symbol": "PGEL",
+          "return": 19.76,
+          "score": 2.55
+        },
+        {
+          "symbol": "TRENT",
+          "return": 5.51,
+          "score": 2.39
+        },
+        {
+          "symbol": "OIL",
+          "return": -19.95,
+          "score": 2.22
+        },
+        {
+          "symbol": "REFEX",
+          "return": 79.83,
+          "score": 2.14
+        },
+        {
+          "symbol": "GVT&D",
+          "return": -1.93,
+          "score": 2.13
+        },
+        {
+          "symbol": "GRAVITA",
+          "return": 6.79,
+          "score": 2.03
+        },
+        {
+          "symbol": "AURIONPRO",
+          "return": -16.55,
+          "score": 1.98
+        },
+        {
+          "symbol": "GRANULES",
+          "return": -22.41,
+          "score": 1.98
+        },
+        {
+          "symbol": "WOCKPHARMA",
+          "return": -7.7,
+          "score": 1.97
+        },
+        {
+          "symbol": "STAR",
+          "return": 3.48,
+          "score": 1.91
+        }
+      ]
+    },
+    {
+      "month": "2024-08",
+      "portfolio_return": 1.63,
+      "benchmark_return": 1.14,
+      "holdings": [
+        {
+          "symbol": "V2RETAIL",
+          "return": 18.82,
+          "score": 4.59
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": 3.6,
+          "score": 4.18
+        },
+        {
+          "symbol": "COCHINSHIP",
+          "return": -28.78,
+          "score": 3.11
+        },
+        {
+          "symbol": "GVT&D",
+          "return": 3.08,
+          "score": 3.03
+        },
+        {
+          "symbol": "GRSE",
+          "return": -26.02,
+          "score": 2.49
+        },
+        {
+          "symbol": "BASF",
+          "return": 4.78,
+          "score": 2.29
+        },
+        {
+          "symbol": "PGEL",
+          "return": 18.4,
+          "score": 2.29
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": 33.93,
+          "score": 2.29
+        },
+        {
+          "symbol": "KIRLOSBROS",
+          "return": -25.91,
+          "score": 2.16
+        },
+        {
+          "symbol": "TRENT",
+          "return": 21.46,
+          "score": 2.08
+        },
+        {
+          "symbol": "RVNL",
+          "return": 0.36,
+          "score": 2.0
+        },
+        {
+          "symbol": "IFCI",
+          "return": -15.24,
+          "score": 1.93
+        },
+        {
+          "symbol": "TECHNOE",
+          "return": -3.53,
+          "score": 1.9
+        },
+        {
+          "symbol": "MOTHERSON",
+          "return": -1.07,
+          "score": 1.88
+        },
+        {
+          "symbol": "SHAILY",
+          "return": 20.55,
+          "score": 1.85
+        }
+      ]
+    },
+    {
+      "month": "2024-07",
+      "portfolio_return": 1.64,
+      "benchmark_return": 3.92,
+      "holdings": [
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": 11.15,
+          "score": 4.1
+        },
+        {
+          "symbol": "GVT&D",
+          "return": 6.26,
+          "score": 4.0
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": 18.53,
+          "score": 4.0
+        },
+        {
+          "symbol": "TARIL",
+          "return": 0.6,
+          "score": 3.65
+        },
+        {
+          "symbol": "COCHINSHIP",
+          "return": 15.22,
+          "score": 3.46
+        },
+        {
+          "symbol": "GALLANTT",
+          "return": -13.46,
+          "score": 2.82
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": 6.76,
+          "score": 2.68
+        },
+        {
+          "symbol": "TECHNOE",
+          "return": 6.74,
+          "score": 2.46
+        },
+        {
+          "symbol": "PURVA",
+          "return": -7.37,
+          "score": 2.38
+        },
+        {
+          "symbol": "GRSE",
+          "return": 13.06,
+          "score": 2.32
+        },
+        {
+          "symbol": "MOTHERSON",
+          "return": 1.57,
+          "score": 2.3
+        },
+        {
+          "symbol": "HINDZINC",
+          "return": -3.46,
+          "score": 2.22
+        },
+        {
+          "symbol": "POWERINDIA",
+          "return": -10.92,
+          "score": 2.11
+        },
+        {
+          "symbol": "EXIDEIND",
+          "return": -7.41,
+          "score": 2.02
+        },
+        {
+          "symbol": "KIRLOSENG",
+          "return": -12.71,
+          "score": 1.95
+        }
+      ]
+    },
+    {
+      "month": "2024-06",
+      "portfolio_return": 1.58,
+      "benchmark_return": 6.57,
+      "holdings": [
+        {
+          "symbol": "TARIL",
+          "return": -1.65,
+          "score": 3.75
+        },
+        {
+          "symbol": "COCHINSHIP",
+          "return": 5.48,
+          "score": 3.74
+        },
+        {
+          "symbol": "GVT&D",
+          "return": 4.44,
+          "score": 3.64
+        },
+        {
+          "symbol": "HAL",
+          "return": -3.3,
+          "score": 3.12
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": 37.43,
+          "score": 2.83
+        },
+        {
+          "symbol": "HINDZINC",
+          "return": -9.51,
+          "score": 2.77
+        },
+        {
+          "symbol": "SIEMENS",
+          "return": 6.27,
+          "score": 2.62
+        },
+        {
+          "symbol": "BDL",
+          "return": -3.99,
+          "score": 2.38
+        },
+        {
+          "symbol": "BEL",
+          "return": -5.29,
+          "score": 2.33
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": -0.7,
+          "score": 2.3
+        },
+        {
+          "symbol": "POWERINDIA",
+          "return": 12.77,
+          "score": 2.22
+        },
+        {
+          "symbol": "RTNPOWER",
+          "return": -11.34,
+          "score": 2.21
+        },
+        {
+          "symbol": "HUDCO",
+          "return": -6.11,
+          "score": 2.2
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": -1.9,
+          "score": 2.18
+        },
+        {
+          "symbol": "TECHNOE",
+          "return": 1.19,
+          "score": 2.17
+        }
+      ]
+    },
+    {
+      "month": "2024-05",
+      "portfolio_return": 3.01,
+      "benchmark_return": -0.33,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": -15.56,
+          "score": 4.48
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": -18.95,
+          "score": 4.08
+        },
+        {
+          "symbol": "TARIL",
+          "return": 16.67,
+          "score": 3.19
+        },
+        {
+          "symbol": "GVT&D",
+          "return": 15.09,
+          "score": 3.14
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": 8.4,
+          "score": 2.62
+        },
+        {
+          "symbol": "KPIGREEN",
+          "return": 1.25,
+          "score": 2.55
+        },
+        {
+          "symbol": "SCHNEIDER",
+          "return": -15.38,
+          "score": 2.48
+        },
+        {
+          "symbol": "GALLANTT",
+          "return": -14.52,
+          "score": 2.32
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 4.13,
+          "score": 2.3
+        },
+        {
+          "symbol": "CUMMINSIND",
+          "return": 8.47,
+          "score": 2.27
+        },
+        {
+          "symbol": "TRENT",
+          "return": 3.43,
+          "score": 2.22
+        },
+        {
+          "symbol": "INOXWIND",
+          "return": -5.68,
+          "score": 2.13
+        },
+        {
+          "symbol": "HAL",
+          "return": 26.18,
+          "score": 2.04
+        },
+        {
+          "symbol": "POWERINDIA",
+          "return": 12.45,
+          "score": 1.9
+        },
+        {
+          "symbol": "DIACABS",
+          "return": 19.13,
+          "score": 1.89
+        }
+      ]
+    },
+    {
+      "month": "2024-04",
+      "portfolio_return": 14.0,
+      "benchmark_return": 1.24,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": 10.09,
+          "score": 5.38
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": 38.14,
+          "score": 3.2
+        },
+        {
+          "symbol": "DIACABS",
+          "return": 45.57,
+          "score": 3.2
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 6.65,
+          "score": 3.03
+        },
+        {
+          "symbol": "GVT&D",
+          "return": 33.71,
+          "score": 2.66
+        },
+        {
+          "symbol": "OFSS",
+          "return": -13.64,
+          "score": 2.65
+        },
+        {
+          "symbol": "SCHNEIDER",
+          "return": 4.32,
+          "score": 2.55
+        },
+        {
+          "symbol": "ELECTCAST",
+          "return": 4.49,
+          "score": 2.5
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "return": -3.17,
+          "score": 2.49
+        },
+        {
+          "symbol": "ZYDUSLIFE",
+          "return": -6.97,
+          "score": 2.39
+        },
+        {
+          "symbol": "KPIGREEN",
+          "return": 16.59,
+          "score": 2.35
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": 17.18,
+          "score": 2.22
+        },
+        {
+          "symbol": "TARIL",
+          "return": 51.84,
+          "score": 2.12
+        },
+        {
+          "symbol": "EIHOTEL",
+          "return": 2.93,
+          "score": 2.04
+        },
+        {
+          "symbol": "OIL",
+          "return": 2.28,
+          "score": 2.03
+        }
+      ]
+    },
+    {
+      "month": "2024-03",
+      "portfolio_return": -2.49,
+      "benchmark_return": 1.57,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": -28.09,
+          "score": 8.83
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": -0.13,
+          "score": 2.99
+        },
+        {
+          "symbol": "GVT&D",
+          "return": -7.8,
+          "score": 2.94
+        },
+        {
+          "symbol": "INOXWIND",
+          "return": -14.5,
+          "score": 2.62
+        },
+        {
+          "symbol": "KPIGREEN",
+          "return": -13.71,
+          "score": 2.62
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": 18.61,
+          "score": 2.34
+        },
+        {
+          "symbol": "HUDCO",
+          "return": -2.14,
+          "score": 2.33
+        },
+        {
+          "symbol": "TATAINVEST",
+          "return": -17.63,
+          "score": 2.12
+        },
+        {
+          "symbol": "IRFC",
+          "return": -3.82,
+          "score": 2.11
+        },
+        {
+          "symbol": "NBCC",
+          "return": -13.72,
+          "score": 1.88
+        },
+        {
+          "symbol": "GALLANTT",
+          "return": -9.84,
+          "score": 1.82
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": 12.6,
+          "score": 1.78
+        },
+        {
+          "symbol": "SCHNEIDER",
+          "return": 14.89,
+          "score": 1.78
+        },
+        {
+          "symbol": "TARIL",
+          "return": 14.35,
+          "score": 1.75
+        },
+        {
+          "symbol": "OFSS",
+          "return": 13.58,
+          "score": 1.73
+        }
+      ]
+    },
+    {
+      "month": "2024-02",
+      "portfolio_return": -0.64,
+      "benchmark_return": 1.18,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": 15.16,
+          "score": 8.89
+        },
+        {
+          "symbol": "IRFC",
+          "return": -18.47,
+          "score": 3.57
+        },
+        {
+          "symbol": "IFCI",
+          "return": -26.91,
+          "score": 2.93
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 18.42,
+          "score": 2.79
+        },
+        {
+          "symbol": "RECLTD",
+          "return": -12.2,
+          "score": 2.75
+        },
+        {
+          "symbol": "ELECTCAST",
+          "return": -8.1,
+          "score": 2.73
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": 0.88,
+          "score": 2.43
+        },
+        {
+          "symbol": "PFC",
+          "return": -9.62,
+          "score": 2.13
+        },
+        {
+          "symbol": "GVT&D",
+          "return": 31.33,
+          "score": 2.12
+        },
+        {
+          "symbol": "NBCC",
+          "return": 3.24,
+          "score": 2.04
+        },
+        {
+          "symbol": "HUDCO",
+          "return": 10.14,
+          "score": 2.01
+        },
+        {
+          "symbol": "TARIL",
+          "return": -0.86,
+          "score": 1.94
+        },
+        {
+          "symbol": "MSTCLTD",
+          "return": -15.61,
+          "score": 1.93
+        },
+        {
+          "symbol": "IOC",
+          "return": 11.48,
+          "score": 1.84
+        },
+        {
+          "symbol": "BSOFT",
+          "return": -8.53,
+          "score": 1.82
+        }
+      ]
+    },
+    {
+      "month": "2024-01",
+      "portfolio_return": 9.78,
+      "benchmark_return": -0.03,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": 43.84,
+          "score": 8.79
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 17.0,
+          "score": 3.67
+        },
+        {
+          "symbol": "INOXWIND",
+          "return": -5.16,
+          "score": 3.29
+        },
+        {
+          "symbol": "BSE",
+          "return": 4.43,
+          "score": 3.19
+        },
+        {
+          "symbol": "RECLTD",
+          "return": 20.63,
+          "score": 2.89
+        },
+        {
+          "symbol": "AURIONPRO",
+          "return": 3.12,
+          "score": 2.87
+        },
+        {
+          "symbol": "NEWGEN",
+          "return": 5.57,
+          "score": 2.57
+        },
+        {
+          "symbol": "PFC",
+          "return": 15.46,
+          "score": 2.47
+        },
+        {
+          "symbol": "NLCINDIA",
+          "return": 1.73,
+          "score": 2.36
+        },
+        {
+          "symbol": "PRESTIGE",
+          "return": 8.81,
+          "score": 2.16
+        },
+        {
+          "symbol": "GALLANTT",
+          "return": 5.97,
+          "score": 2.06
+        },
+        {
+          "symbol": "BSOFT",
+          "return": 18.0,
+          "score": 1.84
+        },
+        {
+          "symbol": "ANGELONE",
+          "return": -5.7,
+          "score": 1.78
+        },
+        {
+          "symbol": "IOC",
+          "return": 11.24,
+          "score": 1.74
+        },
+        {
+          "symbol": "NTPC",
+          "return": 1.76,
+          "score": 1.72
+        }
+      ]
+    },
+    {
+      "month": "2023-12",
+      "portfolio_return": 5.34,
+      "benchmark_return": 7.94,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": 27.19,
+          "score": 8.4
+        },
+        {
+          "symbol": "BSE",
+          "return": -11.15,
+          "score": 5.52
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": -3.94,
+          "score": 4.53
+        },
+        {
+          "symbol": "RECLTD",
+          "return": 16.33,
+          "score": 2.85
+        },
+        {
+          "symbol": "SUZLON",
+          "return": -4.5,
+          "score": 2.67
+        },
+        {
+          "symbol": "PFC",
+          "return": 12.53,
+          "score": 2.58
+        },
+        {
+          "symbol": "NEWGEN",
+          "return": 6.86,
+          "score": 2.46
+        },
+        {
+          "symbol": "MCX",
+          "return": -0.32,
+          "score": 2.38
+        },
+        {
+          "symbol": "AURIONPRO",
+          "return": 23.94,
+          "score": 2.37
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": 6.59,
+          "score": 2.13
+        },
+        {
+          "symbol": "MAHSEAMLES",
+          "return": -5.09,
+          "score": 2.13
+        },
+        {
+          "symbol": "ELECTCAST",
+          "return": -6.54,
+          "score": 2.08
+        },
+        {
+          "symbol": "PRESTIGE",
+          "return": 15.74,
+          "score": 1.95
+        },
+        {
+          "symbol": "ITI",
+          "return": 12.71,
+          "score": 1.91
+        },
+        {
+          "symbol": "EMIL",
+          "return": -10.19,
+          "score": 1.9
+        }
+      ]
+    },
+    {
+      "month": "2023-11",
+      "portfolio_return": 13.9,
+      "benchmark_return": 5.52,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": 6.5,
+          "score": 10.93
+        },
+        {
+          "symbol": "BSE",
+          "return": 31.89,
+          "score": 4.68
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 35.95,
+          "score": 3.48
+        },
+        {
+          "symbol": "AURIONPRO",
+          "return": 9.71,
+          "score": 2.96
+        },
+        {
+          "symbol": "RECLTD",
+          "return": 21.99,
+          "score": 2.74
+        },
+        {
+          "symbol": "ITI",
+          "return": -1.16,
+          "score": 2.5
+        },
+        {
+          "symbol": "PGIL",
+          "return": -3.76,
+          "score": 2.32
+        },
+        {
+          "symbol": "JINDALSAW",
+          "return": 4.0,
+          "score": 2.31
+        },
+        {
+          "symbol": "SUZLON",
+          "return": 32.74,
+          "score": 2.29
+        },
+        {
+          "symbol": "IRFC",
+          "return": 3.44,
+          "score": 2.25
+        },
+        {
+          "symbol": "JWL",
+          "return": 10.46,
+          "score": 2.19
+        },
+        {
+          "symbol": "EMIL",
+          "return": 18.53,
+          "score": 1.95
+        },
+        {
+          "symbol": "GMDCLTD",
+          "return": 14.37,
+          "score": 1.93
+        },
+        {
+          "symbol": "GRWRHITECH",
+          "return": -3.17,
+          "score": 1.86
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": 26.98,
+          "score": 1.85
+        }
+      ]
+    },
+    {
+      "month": "2023-10",
+      "portfolio_return": 3.73,
+      "benchmark_return": -2.84,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": 30.01,
+          "score": 11.27
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 13.31,
+          "score": 3.5
+        },
+        {
+          "symbol": "BSE",
+          "return": 43.31,
+          "score": 3.07
+        },
+        {
+          "symbol": "RECLTD",
+          "return": -0.12,
+          "score": 3.06
+        },
+        {
+          "symbol": "JWL",
+          "return": -4.39,
+          "score": 2.84
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": -2.48,
+          "score": 2.81
+        },
+        {
+          "symbol": "IRFC",
+          "return": -5.53,
+          "score": 2.66
+        },
+        {
+          "symbol": "GVT&D",
+          "return": -10.71,
+          "score": 2.57
+        },
+        {
+          "symbol": "MAZDOCK",
+          "return": -10.38,
+          "score": 2.38
+        },
+        {
+          "symbol": "HSCL",
+          "return": -0.56,
+          "score": 1.99
+        },
+        {
+          "symbol": "AURIONPRO",
+          "return": 28.17,
+          "score": 1.96
+        },
+        {
+          "symbol": "PFC",
+          "return": -1.75,
+          "score": 1.94
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": -6.1,
+          "score": 1.89
+        },
+        {
+          "symbol": "FORCEMOT",
+          "return": -12.51,
+          "score": 1.86
+        },
+        {
+          "symbol": "IRCON",
+          "return": -4.31,
+          "score": 1.76
+        }
+      ]
+    },
+    {
+      "month": "2023-09",
+      "portfolio_return": 5.84,
+      "benchmark_return": 2.0,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": 53.71,
+          "score": 5.83
+        },
+        {
+          "symbol": "JWL",
+          "return": -9.1,
+          "score": 4.38
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": -4.68,
+          "score": 4.34
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": -9.2,
+          "score": 3.18
+        },
+        {
+          "symbol": "RKFORGE",
+          "return": -11.54,
+          "score": 3.1
+        },
+        {
+          "symbol": "TEXRAIL",
+          "return": -12.41,
+          "score": 3.04
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 19.6,
+          "score": 2.95
+        },
+        {
+          "symbol": "MAZDOCK",
+          "return": 17.6,
+          "score": 2.91
+        },
+        {
+          "symbol": "RECLTD",
+          "return": 20.78,
+          "score": 2.9
+        },
+        {
+          "symbol": "PATELENG",
+          "return": -10.16,
+          "score": 2.83
+        },
+        {
+          "symbol": "BSE",
+          "return": 21.72,
+          "score": 2.35
+        },
+        {
+          "symbol": "HSCL",
+          "return": 8.03,
+          "score": 2.31
+        },
+        {
+          "symbol": "FORCEMOT",
+          "return": 10.84,
+          "score": 2.2
+        },
+        {
+          "symbol": "JBMA",
+          "return": -9.06,
+          "score": 2.08
+        },
+        {
+          "symbol": "TARC",
+          "return": 1.44,
+          "score": 2.06
+        }
+      ]
+    },
+    {
+      "month": "2023-08",
+      "portfolio_return": 6.82,
+      "benchmark_return": -2.53,
+      "holdings": [
+        {
+          "symbol": "TITAGARH",
+          "return": 24.37,
+          "score": 3.73
+        },
+        {
+          "symbol": "REFEX",
+          "return": -24.15,
+          "score": 3.7
+        },
+        {
+          "symbol": "AURIONPRO",
+          "return": -9.59,
+          "score": 3.64
+        },
+        {
+          "symbol": "MAZDOCK",
+          "return": -3.2,
+          "score": 3.61
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": 35.29,
+          "score": 3.3
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": 65.86,
+          "score": 3.27
+        },
+        {
+          "symbol": "THANGAMAYL",
+          "return": -1.94,
+          "score": 3.23
+        },
+        {
+          "symbol": "SHRIPISTON",
+          "return": -23.75,
+          "score": 3.08
+        },
+        {
+          "symbol": "JINDALSAW",
+          "return": 5.67,
+          "score": 3.02
+        },
+        {
+          "symbol": "POWERMECH",
+          "return": -10.55,
+          "score": 2.64
+        },
+        {
+          "symbol": "VESUVIUS",
+          "return": -7.31,
+          "score": 2.59
+        },
+        {
+          "symbol": "PFC",
+          "return": -0.74,
+          "score": 2.28
+        },
+        {
+          "symbol": "RKFORGE",
+          "return": 25.58,
+          "score": 2.24
+        },
+        {
+          "symbol": "RECLTD",
+          "return": 19.16,
+          "score": 2.19
+        },
+        {
+          "symbol": "JBMA",
+          "return": 7.52,
+          "score": 2.14
+        }
+      ]
+    },
+    {
+      "month": "2023-07",
+      "portfolio_return": 19.33,
+      "benchmark_return": 2.94,
+      "holdings": [
+        {
+          "symbol": "AURIONPRO",
+          "return": 14.9,
+          "score": 4.23
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": 28.81,
+          "score": 4.14
+        },
+        {
+          "symbol": "JBMA",
+          "return": 4.21,
+          "score": 3.21
+        },
+        {
+          "symbol": "JINDALSAW",
+          "return": 26.16,
+          "score": 3.09
+        },
+        {
+          "symbol": "FORCEMOT",
+          "return": -5.92,
+          "score": 2.78
+        },
+        {
+          "symbol": "REFEX",
+          "return": 54.31,
+          "score": 2.6
+        },
+        {
+          "symbol": "BECTORFOOD",
+          "return": 13.0,
+          "score": 2.39
+        },
+        {
+          "symbol": "ANUP",
+          "return": 18.05,
+          "score": 2.39
+        },
+        {
+          "symbol": "MAZDOCK",
+          "return": 48.2,
+          "score": 2.25
+        },
+        {
+          "symbol": "RVNL",
+          "return": 0.98,
+          "score": 2.05
+        },
+        {
+          "symbol": "PFC",
+          "return": 20.49,
+          "score": 2.0
+        },
+        {
+          "symbol": "JWL",
+          "return": 16.9,
+          "score": 1.97
+        },
+        {
+          "symbol": "SHRIPISTON",
+          "return": 41.28,
+          "score": 1.95
+        },
+        {
+          "symbol": "CHOLAHLDNG",
+          "return": 8.31,
+          "score": 1.88
+        },
+        {
+          "symbol": "DATAMATICS",
+          "return": 0.31,
+          "score": 1.84
+        }
+      ]
+    },
+    {
+      "month": "2023-06",
+      "portfolio_return": 9.5,
+      "benchmark_return": 3.53,
+      "holdings": [
+        {
+          "symbol": "JINDALSAW",
+          "return": 6.66,
+          "score": 3.5
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": 42.28,
+          "score": 3.09
+        },
+        {
+          "symbol": "REFEX",
+          "return": 0.09,
+          "score": 3.02
+        },
+        {
+          "symbol": "BECTORFOOD",
+          "return": 5.76,
+          "score": 2.74
+        },
+        {
+          "symbol": "RVNL",
+          "return": -0.85,
+          "score": 2.68
+        },
+        {
+          "symbol": "AURIONPRO",
+          "return": 27.52,
+          "score": 2.67
+        },
+        {
+          "symbol": "CHOICEIN",
+          "return": -3.41,
+          "score": 2.39
+        },
+        {
+          "symbol": "ANURAS",
+          "return": -10.04,
+          "score": 2.34
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": 12.34,
+          "score": 2.3
+        },
+        {
+          "symbol": "RKFORGE",
+          "return": 14.08,
+          "score": 2.22
+        },
+        {
+          "symbol": "TEGA",
+          "return": 5.99,
+          "score": 2.1
+        },
+        {
+          "symbol": "SAFARI",
+          "return": 10.54,
+          "score": 2.07
+        },
+        {
+          "symbol": "NEWGEN",
+          "return": 6.88,
+          "score": 1.99
+        },
+        {
+          "symbol": "AGI",
+          "return": 0.29,
+          "score": 1.98
+        },
+        {
+          "symbol": "APARINDS",
+          "return": 24.42,
+          "score": 1.92
+        }
+      ]
+    },
+    {
+      "month": "2023-05",
+      "portfolio_return": 7.7,
+      "benchmark_return": 2.6,
+      "holdings": [
+        {
+          "symbol": "RVNL",
+          "return": 6.67,
+          "score": 3.78
+        },
+        {
+          "symbol": "APARINDS",
+          "return": -2.14,
+          "score": 3.44
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": 5.77,
+          "score": 3.11
+        },
+        {
+          "symbol": "FINCABLES",
+          "return": -11.45,
+          "score": 3.03
+        },
+        {
+          "symbol": "ANURAS",
+          "return": 2.37,
+          "score": 2.65
+        },
+        {
+          "symbol": "BECTORFOOD",
+          "return": 22.69,
+          "score": 2.41
+        },
+        {
+          "symbol": "JINDALSAW",
+          "return": 47.71,
+          "score": 2.38
+        },
+        {
+          "symbol": "CHOICEIN",
+          "return": 10.93,
+          "score": 2.32
+        },
+        {
+          "symbol": "NCC",
+          "return": -1.36,
+          "score": 2.25
+        },
+        {
+          "symbol": "UCOBANK",
+          "return": -14.33,
+          "score": 2.14
+        },
+        {
+          "symbol": "SONATSOFTW",
+          "return": 14.06,
+          "score": 2.13
+        },
+        {
+          "symbol": "SAFARI",
+          "return": 10.32,
+          "score": 2.08
+        },
+        {
+          "symbol": "CYIENT",
+          "return": 9.44,
+          "score": 2.08
+        },
+        {
+          "symbol": "PFC",
+          "return": 6.6,
+          "score": 2.07
+        },
+        {
+          "symbol": "IRCON",
+          "return": 8.2,
+          "score": 1.99
+        }
+      ]
+    },
+    {
+      "month": "2023-04",
+      "portfolio_return": 9.09,
+      "benchmark_return": 4.06,
+      "holdings": [
+        {
+          "symbol": "APARINDS",
+          "return": 10.3,
+          "score": 3.07
+        },
+        {
+          "symbol": "FINCABLES",
+          "return": 8.7,
+          "score": 3.03
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": -11.3,
+          "score": 2.72
+        },
+        {
+          "symbol": "SONATSOFTW",
+          "return": 1.15,
+          "score": 2.58
+        },
+        {
+          "symbol": "KIRLOSENG",
+          "return": -1.98,
+          "score": 2.47
+        },
+        {
+          "symbol": "IONEXCHANG",
+          "return": -4.85,
+          "score": 2.35
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": 25.47,
+          "score": 2.33
+        },
+        {
+          "symbol": "JINDALSAW",
+          "return": 11.33,
+          "score": 2.29
+        },
+        {
+          "symbol": "JSL",
+          "return": -4.44,
+          "score": 2.28
+        },
+        {
+          "symbol": "NCC",
+          "return": 12.01,
+          "score": 2.15
+        },
+        {
+          "symbol": "POWERMECH",
+          "return": 5.1,
+          "score": 2.03
+        },
+        {
+          "symbol": "RVNL",
+          "return": 57.35,
+          "score": 1.96
+        },
+        {
+          "symbol": "ACE",
+          "return": 0.69,
+          "score": 1.94
+        },
+        {
+          "symbol": "BECTORFOOD",
+          "return": 15.35,
+          "score": 1.9
+        },
+        {
+          "symbol": "PFC",
+          "return": 11.45,
+          "score": 1.85
+        }
+      ]
+    },
+    {
+      "month": "2023-03",
+      "portfolio_return": -2.64,
+      "benchmark_return": 0.32,
+      "holdings": [
+        {
+          "symbol": "APARINDS",
+          "return": 7.97,
+          "score": 3.33
+        },
+        {
+          "symbol": "JINDALSAW",
+          "return": -2.83,
+          "score": 3.08
+        },
+        {
+          "symbol": "UCOBANK",
+          "return": -6.54,
+          "score": 2.81
+        },
+        {
+          "symbol": "CIEINDIA",
+          "return": -17.79,
+          "score": 2.64
+        },
+        {
+          "symbol": "JSL",
+          "return": 7.75,
+          "score": 2.62
+        },
+        {
+          "symbol": "IONEXCHANG",
+          "return": 0.56,
+          "score": 2.47
+        },
+        {
+          "symbol": "PGEL",
+          "return": -4.83,
+          "score": 2.4
+        },
+        {
+          "symbol": "KTKBANK",
+          "return": -6.41,
+          "score": 2.13
+        },
+        {
+          "symbol": "SOUTHBANK",
+          "return": -12.8,
+          "score": 2.13
+        },
+        {
+          "symbol": "SAFARI",
+          "return": 1.32,
+          "score": 2.12
+        },
+        {
+          "symbol": "FINCABLES",
+          "return": 15.92,
+          "score": 2.1
+        },
+        {
+          "symbol": "PNBHOUSING",
+          "return": -15.0,
+          "score": 1.99
+        },
+        {
+          "symbol": "CUMMINSIND",
+          "return": 3.73,
+          "score": 1.91
+        },
+        {
+          "symbol": "MAZDOCK",
+          "return": -8.22,
+          "score": 1.88
+        },
+        {
+          "symbol": "CERA",
+          "return": -2.39,
+          "score": 1.86
+        }
+      ]
+    },
+    {
+      "month": "2023-02",
+      "portfolio_return": -11.64,
+      "benchmark_return": -2.03,
+      "holdings": [
+        {
+          "symbol": "UCOBANK",
+          "return": -14.24,
+          "score": 4.46
+        },
+        {
+          "symbol": "RVNL",
+          "return": -26.25,
+          "score": 4.0
+        },
+        {
+          "symbol": "MAZDOCK",
+          "return": -9.83,
+          "score": 3.17
+        },
+        {
+          "symbol": "KTKBANK",
+          "return": -2.01,
+          "score": 2.85
+        },
+        {
+          "symbol": "IRFC",
+          "return": -20.38,
+          "score": 2.57
+        },
+        {
+          "symbol": "SOUTHBANK",
+          "return": -7.2,
+          "score": 2.51
+        },
+        {
+          "symbol": "JWL",
+          "return": -25.65,
+          "score": 2.46
+        },
+        {
+          "symbol": "UNIONBANK",
+          "return": -15.09,
+          "score": 2.39
+        },
+        {
+          "symbol": "JSL",
+          "return": 3.89,
+          "score": 2.31
+        },
+        {
+          "symbol": "REFEX",
+          "return": -3.48,
+          "score": 2.31
+        },
+        {
+          "symbol": "SHRIPISTON",
+          "return": -8.02,
+          "score": 2.23
+        },
+        {
+          "symbol": "INDIANB",
+          "return": -15.98,
+          "score": 2.2
+        },
+        {
+          "symbol": "KARURVYSYA",
+          "return": -5.56,
+          "score": 2.05
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": -9.13,
+          "score": 2.03
+        },
+        {
+          "symbol": "BLS",
+          "return": -15.7,
+          "score": 2.01
+        }
+      ]
+    },
+    {
+      "month": "2023-01",
+      "portfolio_return": -2.5,
+      "benchmark_return": -2.45,
+      "holdings": [
+        {
+          "symbol": "UCOBANK",
+          "return": -6.76,
+          "score": 4.88
+        },
+        {
+          "symbol": "MAZDOCK",
+          "return": -0.6,
+          "score": 3.56
+        },
+        {
+          "symbol": "SOUTHBANK",
+          "return": -4.26,
+          "score": 3.43
+        },
+        {
+          "symbol": "RVNL",
+          "return": 11.5,
+          "score": 3.38
+        },
+        {
+          "symbol": "KTKBANK",
+          "return": -7.15,
+          "score": 3.34
+        },
+        {
+          "symbol": "KARURVYSYA",
+          "return": -5.8,
+          "score": 3.07
+        },
+        {
+          "symbol": "UNIONBANK",
+          "return": -2.97,
+          "score": 2.64
+        },
+        {
+          "symbol": "BANKINDIA",
+          "return": -7.03,
+          "score": 2.56
+        },
+        {
+          "symbol": "J&KBANK",
+          "return": -3.25,
+          "score": 2.41
+        },
+        {
+          "symbol": "BANKBARODA",
+          "return": -10.05,
+          "score": 2.36
+        },
+        {
+          "symbol": "REFEX",
+          "return": -5.84,
+          "score": 2.3
+        },
+        {
+          "symbol": "IRFC",
+          "return": 1.07,
+          "score": 2.26
+        },
+        {
+          "symbol": "GODFRYPHLP",
+          "return": -3.16,
+          "score": 2.25
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": 0.55,
+          "score": 2.19
+        },
+        {
+          "symbol": "INDIANB",
+          "return": 6.18,
+          "score": 2.19
+        }
+      ]
+    },
+    {
+      "month": "2022-12",
+      "portfolio_return": -0.05,
+      "benchmark_return": -3.48,
+      "holdings": [
+        {
+          "symbol": "MAZDOCK",
+          "return": -13.37,
+          "score": 4.94
+        },
+        {
+          "symbol": "RVNL",
+          "return": -7.27,
+          "score": 4.02
+        },
+        {
+          "symbol": "SOUTHBANK",
+          "return": 10.26,
+          "score": 3.5
+        },
+        {
+          "symbol": "IRFC",
+          "return": -1.96,
+          "score": 3.36
+        },
+        {
+          "symbol": "COCHINSHIP",
+          "return": -20.19,
+          "score": 3.36
+        },
+        {
+          "symbol": "KTKBANK",
+          "return": 4.64,
+          "score": 3.31
+        },
+        {
+          "symbol": "UNIONBANK",
+          "return": -2.07,
+          "score": 3.31
+        },
+        {
+          "symbol": "REFEX",
+          "return": -12.11,
+          "score": 3.09
+        },
+        {
+          "symbol": "POWERMECH",
+          "return": -12.15,
+          "score": 2.84
+        },
+        {
+          "symbol": "BLS",
+          "return": -12.03,
+          "score": 2.73
+        },
+        {
+          "symbol": "KARURVYSYA",
+          "return": 11.85,
+          "score": 2.41
+        },
+        {
+          "symbol": "UCOBANK",
+          "return": 59.09,
+          "score": 2.27
+        },
+        {
+          "symbol": "ADANIENT",
+          "return": -2.01,
+          "score": 2.1
+        },
+        {
+          "symbol": "KPIGREEN",
+          "return": -10.31,
+          "score": 2.08
+        },
+        {
+          "symbol": "BANKINDIA",
+          "return": 6.9,
+          "score": 1.94
+        }
+      ]
+    },
+    {
+      "month": "2022-11",
+      "portfolio_return": 9.38,
+      "benchmark_return": 4.14,
+      "holdings": [
+        {
+          "symbol": "MAZDOCK",
+          "return": 44.17,
+          "score": 3.86
+        },
+        {
+          "symbol": "KARURVYSYA",
+          "return": -4.12,
+          "score": 3.26
+        },
+        {
+          "symbol": "POWERMECH",
+          "return": 27.84,
+          "score": 3.11
+        },
+        {
+          "symbol": "SAFARI",
+          "return": -12.14,
+          "score": 3.07
+        },
+        {
+          "symbol": "COCHINSHIP",
+          "return": 23.55,
+          "score": 2.88
+        },
+        {
+          "symbol": "SOUTHBANK",
+          "return": 22.55,
+          "score": 2.6
+        },
+        {
+          "symbol": "TVSMOTOR",
+          "return": -8.86,
+          "score": 2.6
+        },
+        {
+          "symbol": "RITES",
+          "return": -3.5,
+          "score": 2.43
+        },
+        {
+          "symbol": "APARINDS",
+          "return": -2.79,
+          "score": 2.34
+        },
+        {
+          "symbol": "TATAINVEST",
+          "return": -0.84,
+          "score": 2.21
+        },
+        {
+          "symbol": "KPIGREEN",
+          "return": 32.31,
+          "score": 2.21
+        },
+        {
+          "symbol": "BLS",
+          "return": 13.96,
+          "score": 2.19
+        },
+        {
+          "symbol": "HAL",
+          "return": 9.33,
+          "score": 2.14
+        },
+        {
+          "symbol": "KALYANKJIL",
+          "return": 2.52,
+          "score": 2.1
+        },
+        {
+          "symbol": "KSB",
+          "return": -3.23,
+          "score": 2.08
+        }
+      ]
+    },
+    {
+      "month": "2022-10",
+      "portfolio_return": 2.99,
+      "benchmark_return": 5.37,
+      "holdings": [
+        {
+          "symbol": "POWERMECH",
+          "return": -1.63,
+          "score": 3.56
+        },
+        {
+          "symbol": "MAZDOCK",
+          "return": 30.86,
+          "score": 3.05
+        },
+        {
+          "symbol": "KPIGREEN",
+          "return": -17.07,
+          "score": 3.05
+        },
+        {
+          "symbol": "IMAGICAA",
+          "return": -16.52,
+          "score": 2.88
+        },
+        {
+          "symbol": "ADANIENT",
+          "return": -2.69,
+          "score": 2.6
+        },
+        {
+          "symbol": "KARURVYSYA",
+          "return": 27.92,
+          "score": 2.57
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "return": -10.69,
+          "score": 2.55
+        },
+        {
+          "symbol": "SAFARI",
+          "return": 12.78,
+          "score": 2.46
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "return": -13.31,
+          "score": 2.41
+        },
+        {
+          "symbol": "TATAINVEST",
+          "return": 1.47,
+          "score": 2.4
+        },
+        {
+          "symbol": "BLS",
+          "return": 14.2,
+          "score": 2.27
+        },
+        {
+          "symbol": "DBREALTY",
+          "return": -6.27,
+          "score": 2.1
+        },
+        {
+          "symbol": "KIRLOSENG",
+          "return": 7.73,
+          "score": 2.02
+        },
+        {
+          "symbol": "TVSMOTOR",
+          "return": 10.71,
+          "score": 2.0
+        },
+        {
+          "symbol": "HAL",
+          "return": 7.44,
+          "score": 2.0
+        }
+      ]
+    },
+    {
+      "month": "2022-09",
+      "portfolio_return": -3.35,
+      "benchmark_return": -3.74,
+      "holdings": [
+        {
+          "symbol": "IMAGICAA",
+          "return": -26.18,
+          "score": 5.79
+        },
+        {
+          "symbol": "KPIGREEN",
+          "return": -7.19,
+          "score": 4.51
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "return": -10.43,
+          "score": 3.84
+        },
+        {
+          "symbol": "ELECON",
+          "return": -8.8,
+          "score": 2.9
+        },
+        {
+          "symbol": "ATGL",
+          "return": -9.34,
+          "score": 2.81
+        },
+        {
+          "symbol": "APARINDS",
+          "return": -2.44,
+          "score": 2.61
+        },
+        {
+          "symbol": "ADANIENT",
+          "return": 7.99,
+          "score": 2.6
+        },
+        {
+          "symbol": "MAHSEAMLES",
+          "return": -6.09,
+          "score": 2.47
+        },
+        {
+          "symbol": "SAFARI",
+          "return": 6.76,
+          "score": 2.44
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "return": 5.39,
+          "score": 2.27
+        },
+        {
+          "symbol": "KSB",
+          "return": 4.88,
+          "score": 2.24
+        },
+        {
+          "symbol": "TITAGARH",
+          "return": -12.75,
+          "score": 2.21
+        },
+        {
+          "symbol": "GESHIP",
+          "return": -5.43,
+          "score": 2.17
+        },
+        {
+          "symbol": "BLS",
+          "return": 8.39,
+          "score": 2.12
+        },
+        {
+          "symbol": "TVSMOTOR",
+          "return": 4.91,
+          "score": 2.08
+        }
+      ]
+    },
+    {
+      "month": "2022-08",
+      "portfolio_return": 13.56,
+      "benchmark_return": 3.5,
+      "holdings": [
+        {
+          "symbol": "VOLTAMP",
+          "return": -20.52,
+          "score": 3.83
+        },
+        {
+          "symbol": "ELECON",
+          "return": 3.54,
+          "score": 3.29
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "return": 31.56,
+          "score": 3.29
+        },
+        {
+          "symbol": "KPIGREEN",
+          "return": 32.68,
+          "score": 3.04
+        },
+        {
+          "symbol": "BLS",
+          "return": 6.83,
+          "score": 2.93
+        },
+        {
+          "symbol": "JKIL",
+          "return": -11.52,
+          "score": 2.83
+        },
+        {
+          "symbol": "IMAGICAA",
+          "return": 78.4,
+          "score": 2.83
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "return": 9.02,
+          "score": 2.78
+        },
+        {
+          "symbol": "ATGL",
+          "return": 19.11,
+          "score": 2.73
+        },
+        {
+          "symbol": "TIMKEN",
+          "return": 1.26,
+          "score": 2.62
+        },
+        {
+          "symbol": "TVSMOTOR",
+          "return": 8.44,
+          "score": 2.56
+        },
+        {
+          "symbol": "HAL",
+          "return": 13.55,
+          "score": 2.32
+        },
+        {
+          "symbol": "TDPOWERSYS",
+          "return": 1.98,
+          "score": 2.32
+        },
+        {
+          "symbol": "M&M",
+          "return": 10.03,
+          "score": 2.15
+        },
+        {
+          "symbol": "APARINDS",
+          "return": 18.99,
+          "score": 2.14
+        }
+      ]
+    },
+    {
+      "month": "2022-07",
+      "portfolio_return": 13.11,
+      "benchmark_return": 8.73,
+      "holdings": [
+        {
+          "symbol": "CHENNPETRO",
+          "return": -9.58,
+          "score": 4.81
+        },
+        {
+          "symbol": "BLS",
+          "return": 25.38,
+          "score": 3.2
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "return": 19.44,
+          "score": 3.14
+        },
+        {
+          "symbol": "MRPL",
+          "return": -17.32,
+          "score": 3.1
+        },
+        {
+          "symbol": "JKIL",
+          "return": 18.2,
+          "score": 2.84
+        },
+        {
+          "symbol": "VOLTAMP",
+          "return": 22.63,
+          "score": 2.57
+        },
+        {
+          "symbol": "M&M",
+          "return": 7.69,
+          "score": 2.34
+        },
+        {
+          "symbol": "HAL",
+          "return": 14.86,
+          "score": 2.34
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "return": 21.47,
+          "score": 2.33
+        },
+        {
+          "symbol": "TVSMOTOR",
+          "return": 8.42,
+          "score": 2.33
+        },
+        {
+          "symbol": "IMAGICAA",
+          "return": 15.71,
+          "score": 2.31
+        },
+        {
+          "symbol": "BDL",
+          "return": 19.9,
+          "score": 2.28
+        },
+        {
+          "symbol": "ELECON",
+          "return": 38.51,
+          "score": 2.23
+        },
+        {
+          "symbol": "MAHLIFE",
+          "return": -0.44,
+          "score": 2.18
+        },
+        {
+          "symbol": "VBL",
+          "return": 11.73,
+          "score": 1.97
+        }
+      ]
+    },
+    {
+      "month": "2022-06",
+      "portfolio_return": -7.84,
+      "benchmark_return": -4.85,
+      "holdings": [
+        {
+          "symbol": "CHENNPETRO",
+          "return": 8.59,
+          "score": 4.95
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "return": -15.35,
+          "score": 4.64
+        },
+        {
+          "symbol": "TTML",
+          "return": -3.74,
+          "score": 3.29
+        },
+        {
+          "symbol": "BDL",
+          "return": -15.69,
+          "score": 3.22
+        },
+        {
+          "symbol": "SWANCORP",
+          "return": -36.05,
+          "score": 3.06
+        },
+        {
+          "symbol": "BLS",
+          "return": 2.55,
+          "score": 2.65
+        },
+        {
+          "symbol": "MRPL",
+          "return": 10.49,
+          "score": 2.6
+        },
+        {
+          "symbol": "GAEL",
+          "return": -15.8,
+          "score": 2.59
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "return": -0.78,
+          "score": 2.46
+        },
+        {
+          "symbol": "GHCL",
+          "return": -14.33,
+          "score": 2.34
+        },
+        {
+          "symbol": "HAL",
+          "return": -4.23,
+          "score": 2.3
+        },
+        {
+          "symbol": "SHARDACROP",
+          "return": -11.9,
+          "score": 2.27
+        },
+        {
+          "symbol": "CREDITACC",
+          "return": -6.1,
+          "score": 1.99
+        },
+        {
+          "symbol": "JKPAPER",
+          "return": -11.45,
+          "score": 1.86
+        },
+        {
+          "symbol": "JWL",
+          "return": -3.86,
+          "score": 1.84
+        }
+      ]
+    },
+    {
+      "month": "2022-05",
+      "portfolio_return": -7.95,
+      "benchmark_return": -3.03,
+      "holdings": [
+        {
+          "symbol": "CHENNPETRO",
+          "return": -3.02,
+          "score": 4.19
+        },
+        {
+          "symbol": "TTML",
+          "return": -6.59,
+          "score": 3.79
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "return": 15.45,
+          "score": 3.52
+        },
+        {
+          "symbol": "SWANCORP",
+          "return": -11.8,
+          "score": 3.12
+        },
+        {
+          "symbol": "ADANIGREEN",
+          "return": -33.95,
+          "score": 3.01
+        },
+        {
+          "symbol": "GMDCLTD",
+          "return": -13.59,
+          "score": 2.96
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": -15.08,
+          "score": 2.53
+        },
+        {
+          "symbol": "BSE",
+          "return": -15.08,
+          "score": 2.46
+        },
+        {
+          "symbol": "RENUKA",
+          "return": -11.09,
+          "score": 2.44
+        },
+        {
+          "symbol": "BDL",
+          "return": 5.61,
+          "score": 2.42
+        },
+        {
+          "symbol": "GAEL",
+          "return": 1.97,
+          "score": 2.42
+        },
+        {
+          "symbol": "USHAMART",
+          "return": -22.42,
+          "score": 2.39
+        },
+        {
+          "symbol": "SCHAEFFLER",
+          "return": -0.3,
+          "score": 2.36
+        },
+        {
+          "symbol": "POLYPLEX",
+          "return": -13.34,
+          "score": 2.36
+        },
+        {
+          "symbol": "BLS",
+          "return": 3.95,
+          "score": 2.35
+        }
+      ]
+    },
+    {
+      "month": "2022-04",
+      "portfolio_return": -3.35,
+      "benchmark_return": -2.07,
+      "holdings": [
+        {
+          "symbol": "TTML",
+          "return": -20.17,
+          "score": 5.54
+        },
+        {
+          "symbol": "DBREALTY",
+          "return": -19.18,
+          "score": 4.37
+        },
+        {
+          "symbol": "GMDCLTD",
+          "return": -2.07,
+          "score": 3.82
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": 10.11,
+          "score": 3.03
+        },
+        {
+          "symbol": "BSE",
+          "return": -4.3,
+          "score": 2.87
+        },
+        {
+          "symbol": "TATAELXSI",
+          "return": -12.81,
+          "score": 2.5
+        },
+        {
+          "symbol": "SHAREINDIA",
+          "return": 13.62,
+          "score": 2.48
+        },
+        {
+          "symbol": "RHIM",
+          "return": -1.97,
+          "score": 2.38
+        },
+        {
+          "symbol": "GOKEX",
+          "return": -0.57,
+          "score": 2.27
+        },
+        {
+          "symbol": "SHARDACROP",
+          "return": -2.94,
+          "score": 2.23
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": -15.1,
+          "score": 2.09
+        },
+        {
+          "symbol": "USHAMART",
+          "return": 13.06,
+          "score": 2.07
+        },
+        {
+          "symbol": "TRIDENT",
+          "return": -3.07,
+          "score": 1.95
+        },
+        {
+          "symbol": "FLUOROCHEM",
+          "return": 0.21,
+          "score": 1.95
+        },
+        {
+          "symbol": "MAHLIFE",
+          "return": -5.1,
+          "score": 1.92
+        }
+      ]
+    },
+    {
+      "month": "2022-03",
+      "portfolio_return": 10.4,
+      "benchmark_return": 3.99,
+      "holdings": [
+        {
+          "symbol": "DBREALTY",
+          "return": 5.52,
+          "score": 5.06
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": -4.72,
+          "score": 4.45
+        },
+        {
+          "symbol": "TTML",
+          "return": 46.49,
+          "score": 3.33
+        },
+        {
+          "symbol": "SHAREINDIA",
+          "return": 15.32,
+          "score": 3.11
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 14.4,
+          "score": 2.92
+        },
+        {
+          "symbol": "GMDCLTD",
+          "return": 43.21,
+          "score": 2.5
+        },
+        {
+          "symbol": "MANINFRA",
+          "return": 3.62,
+          "score": 2.45
+        },
+        {
+          "symbol": "FLUOROCHEM",
+          "return": 6.38,
+          "score": 2.44
+        },
+        {
+          "symbol": "TRIDENT",
+          "return": 7.13,
+          "score": 2.36
+        },
+        {
+          "symbol": "GRAVITA",
+          "return": -5.87,
+          "score": 2.31
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 13.58,
+          "score": 2.22
+        },
+        {
+          "symbol": "JSWENERGY",
+          "return": -11.25,
+          "score": 2.19
+        },
+        {
+          "symbol": "KPITTECH",
+          "return": 6.47,
+          "score": 2.14
+        },
+        {
+          "symbol": "GOKEX",
+          "return": 17.19,
+          "score": 2.08
+        },
+        {
+          "symbol": "KPRMILL",
+          "return": -1.5,
+          "score": 2.06
+        }
+      ]
+    },
+    {
+      "month": "2022-02",
+      "portfolio_return": -13.25,
+      "benchmark_return": -3.15,
+      "holdings": [
+        {
+          "symbol": "TTML",
+          "return": -17.04,
+          "score": 5.96
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": -12.37,
+          "score": 4.93
+        },
+        {
+          "symbol": "JBMA",
+          "return": -29.23,
+          "score": 4.05
+        },
+        {
+          "symbol": "OLECTRA",
+          "return": -26.2,
+          "score": 3.65
+        },
+        {
+          "symbol": "KPITTECH",
+          "return": -13.03,
+          "score": 3.5
+        },
+        {
+          "symbol": "SHAREINDIA",
+          "return": -11.28,
+          "score": 3.41
+        },
+        {
+          "symbol": "TRIDENT",
+          "return": -18.54,
+          "score": 3.36
+        },
+        {
+          "symbol": "DBREALTY",
+          "return": 10.47,
+          "score": 3.34
+        },
+        {
+          "symbol": "MANINFRA",
+          "return": -14.41,
+          "score": 2.88
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": -16.43,
+          "score": 2.81
+        },
+        {
+          "symbol": "POONAWALLA",
+          "return": -17.14,
+          "score": 2.59
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": -2.7,
+          "score": 2.38
+        },
+        {
+          "symbol": "GOKEX",
+          "return": -13.2,
+          "score": 2.3
+        },
+        {
+          "symbol": "FLUOROCHEM",
+          "return": -8.83,
+          "score": 2.15
+        },
+        {
+          "symbol": "SHARDACROP",
+          "return": -8.84,
+          "score": 2.08
+        }
+      ]
+    },
+    {
+      "month": "2022-01",
+      "portfolio_return": 1.75,
+      "benchmark_return": -0.08,
+      "holdings": [
+        {
+          "symbol": "TTML",
+          "return": -31.13,
+          "score": 11.66
+        },
+        {
+          "symbol": "OLECTRA",
+          "return": 1.59,
+          "score": 4.03
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": 40.71,
+          "score": 3.31
+        },
+        {
+          "symbol": "TRIDENT",
+          "return": 12.36,
+          "score": 3.25
+        },
+        {
+          "symbol": "KPITTECH",
+          "return": 4.91,
+          "score": 2.77
+        },
+        {
+          "symbol": "JBMA",
+          "return": 34.18,
+          "score": 2.72
+        },
+        {
+          "symbol": "SHAREINDIA",
+          "return": 14.41,
+          "score": 2.65
+        },
+        {
+          "symbol": "TANLA",
+          "return": -7.99,
+          "score": 2.65
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": -10.94,
+          "score": 2.63
+        },
+        {
+          "symbol": "TI",
+          "return": -16.44,
+          "score": 2.5
+        },
+        {
+          "symbol": "SAREGAMA",
+          "return": -10.91,
+          "score": 2.4
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": -17.34,
+          "score": 2.31
+        },
+        {
+          "symbol": "MANINFRA",
+          "return": 13.61,
+          "score": 2.28
+        },
+        {
+          "symbol": "KPRMILL",
+          "return": -0.78,
+          "score": 2.09
+        },
+        {
+          "symbol": "BORORENEW",
+          "return": 0.03,
+          "score": 2.07
+        }
+      ]
+    },
+    {
+      "month": "2021-12",
+      "portfolio_return": 13.85,
+      "benchmark_return": 2.18,
+      "holdings": [
+        {
+          "symbol": "TTML",
+          "return": 74.65,
+          "score": 8.58
+        },
+        {
+          "symbol": "OLECTRA",
+          "return": -2.09,
+          "score": 6.38
+        },
+        {
+          "symbol": "TRIDENT",
+          "return": 5.54,
+          "score": 4.19
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": 24.17,
+          "score": 3.39
+        },
+        {
+          "symbol": "MANINFRA",
+          "return": 12.68,
+          "score": 2.85
+        },
+        {
+          "symbol": "JBMA",
+          "return": 18.67,
+          "score": 2.37
+        },
+        {
+          "symbol": "SHAREINDIA",
+          "return": 33.41,
+          "score": 2.31
+        },
+        {
+          "symbol": "IEX",
+          "return": 0.18,
+          "score": 2.24
+        },
+        {
+          "symbol": "BORORENEW",
+          "return": 2.67,
+          "score": 2.18
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": 5.37,
+          "score": 2.18
+        },
+        {
+          "symbol": "OPTIEMUS",
+          "return": -8.74,
+          "score": 2.12
+        },
+        {
+          "symbol": "SOLARINDS",
+          "return": -13.11,
+          "score": 2.08
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 32.3,
+          "score": 2.06
+        },
+        {
+          "symbol": "TATAPOWER",
+          "return": 0.43,
+          "score": 2.05
+        },
+        {
+          "symbol": "KPITTECH",
+          "return": 21.63,
+          "score": 1.87
+        }
+      ]
+    },
+    {
+      "month": "2021-11",
+      "portfolio_return": 11.28,
+      "benchmark_return": -3.9,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": -1.96,
+          "score": 4.98
+        },
+        {
+          "symbol": "OLECTRA",
+          "return": 42.08,
+          "score": 3.33
+        },
+        {
+          "symbol": "TTML",
+          "return": 104.08,
+          "score": 3.06
+        },
+        {
+          "symbol": "MANINFRA",
+          "return": 8.23,
+          "score": 2.92
+        },
+        {
+          "symbol": "TRIDENT",
+          "return": 33.33,
+          "score": 2.63
+        },
+        {
+          "symbol": "JSWENERGY",
+          "return": -14.28,
+          "score": 2.57
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 0.78,
+          "score": 2.49
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": -0.49,
+          "score": 2.35
+        },
+        {
+          "symbol": "TATAPOWER",
+          "return": -1.43,
+          "score": 2.14
+        },
+        {
+          "symbol": "SHAREINDIA",
+          "return": 4.06,
+          "score": 2.13
+        },
+        {
+          "symbol": "TEJASNET",
+          "return": 3.87,
+          "score": 1.94
+        },
+        {
+          "symbol": "SAREGAMA",
+          "return": 7.09,
+          "score": 1.93
+        },
+        {
+          "symbol": "HGINFRA",
+          "return": -18.24,
+          "score": 1.93
+        },
+        {
+          "symbol": "IRCTC",
+          "return": -9.04,
+          "score": 1.88
+        },
+        {
+          "symbol": "SOLARINDS",
+          "return": 11.1,
+          "score": 1.88
+        }
+      ]
+    },
+    {
+      "month": "2021-10",
+      "portfolio_return": -4.83,
+      "benchmark_return": 0.3,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": -5.15,
+          "score": 4.7
+        },
+        {
+          "symbol": "JSWENERGY",
+          "return": -11.06,
+          "score": 4.38
+        },
+        {
+          "symbol": "RTNINDIA",
+          "return": -11.71,
+          "score": 4.2
+        },
+        {
+          "symbol": "TEJASNET",
+          "return": -14.79,
+          "score": 3.56
+        },
+        {
+          "symbol": "FLUOROCHEM",
+          "return": -4.96,
+          "score": 2.45
+        },
+        {
+          "symbol": "OIL",
+          "return": -13.77,
+          "score": 2.17
+        },
+        {
+          "symbol": "MANINFRA",
+          "return": 13.13,
+          "score": 2.16
+        },
+        {
+          "symbol": "DYNAMATECH",
+          "return": -11.95,
+          "score": 2.09
+        },
+        {
+          "symbol": "SRF",
+          "return": -6.52,
+          "score": 2.08
+        },
+        {
+          "symbol": "BALAMINES",
+          "return": -23.11,
+          "score": 2.02
+        },
+        {
+          "symbol": "IRCTC",
+          "return": 11.95,
+          "score": 1.96
+        },
+        {
+          "symbol": "HIKAL",
+          "return": -4.69,
+          "score": 1.94
+        },
+        {
+          "symbol": "SHAREINDIA",
+          "return": 15.57,
+          "score": 1.87
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": 2.42,
+          "score": 1.79
+        },
+        {
+          "symbol": "OPTIEMUS",
+          "return": -7.85,
+          "score": 1.78
+        }
+      ]
+    },
+    {
+      "month": "2021-09",
+      "portfolio_return": 2.9,
+      "benchmark_return": 2.84,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": 3.43,
+          "score": 3.17
+        },
+        {
+          "symbol": "HIKAL",
+          "return": -4.52,
+          "score": 2.65
+        },
+        {
+          "symbol": "ECLERX",
+          "return": -3.74,
+          "score": 2.13
+        },
+        {
+          "symbol": "DATAMATICS",
+          "return": -4.45,
+          "score": 2.09
+        },
+        {
+          "symbol": "DYNAMATECH",
+          "return": 28.17,
+          "score": 1.8
+        },
+        {
+          "symbol": "GRAVITA",
+          "return": -1.62,
+          "score": 1.77
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": 10.57,
+          "score": 1.62
+        },
+        {
+          "symbol": "LUXIND",
+          "return": -11.84,
+          "score": 1.58
+        },
+        {
+          "symbol": "TECHM",
+          "return": -4.79,
+          "score": 1.39
+        },
+        {
+          "symbol": "COFORGE",
+          "return": 0.77,
+          "score": 1.26
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 2.61,
+          "score": 1.23
+        },
+        {
+          "symbol": "RPOWER",
+          "return": 20.8,
+          "score": 1.14
+        },
+        {
+          "symbol": "GOKEX",
+          "return": 2.74,
+          "score": 1.08
+        },
+        {
+          "symbol": "HGINFRA",
+          "return": 14.59,
+          "score": 1.02
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": -9.25,
+          "score": 1.01
+        }
+      ]
+    },
+    {
+      "month": "2021-08",
+      "portfolio_return": -3.98,
+      "benchmark_return": 8.69,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": -10.56,
+          "score": 3.02
+        },
+        {
+          "symbol": "LUXIND",
+          "return": -4.02,
+          "score": 2.54
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": -14.12,
+          "score": 2.22
+        },
+        {
+          "symbol": "RPOWER",
+          "return": -8.43,
+          "score": 1.86
+        },
+        {
+          "symbol": "HIKAL",
+          "return": 18.09,
+          "score": 1.79
+        },
+        {
+          "symbol": "IMFA",
+          "return": -27.63,
+          "score": 1.79
+        },
+        {
+          "symbol": "CDSL",
+          "return": -13.21,
+          "score": 1.61
+        },
+        {
+          "symbol": "DATAMATICS",
+          "return": 7.67,
+          "score": 1.44
+        },
+        {
+          "symbol": "HGINFRA",
+          "return": 2.01,
+          "score": 1.38
+        },
+        {
+          "symbol": "ECLERX",
+          "return": 0.62,
+          "score": 1.36
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": 2.63,
+          "score": 1.33
+        },
+        {
+          "symbol": "GOKEX",
+          "return": -0.76,
+          "score": 1.29
+        },
+        {
+          "symbol": "PGIL",
+          "return": -10.32,
+          "score": 1.23
+        },
+        {
+          "symbol": "GRAVITA",
+          "return": 5.8,
+          "score": 1.22
+        },
+        {
+          "symbol": "JKPAPER",
+          "return": -7.55,
+          "score": 1.19
+        }
+      ]
+    },
+    {
+      "month": "2021-07",
+      "portfolio_return": -1.81,
+      "benchmark_return": 0.26,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": -48.02,
+          "score": 5.51
+        },
+        {
+          "symbol": "HIKAL",
+          "return": 9.01,
+          "score": 2.91
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": -11.79,
+          "score": 2.86
+        },
+        {
+          "symbol": "RPOWER",
+          "return": -15.44,
+          "score": 2.58
+        },
+        {
+          "symbol": "RTNPOWER",
+          "return": -23.08,
+          "score": 1.85
+        },
+        {
+          "symbol": "LUXIND",
+          "return": 15.97,
+          "score": 1.75
+        },
+        {
+          "symbol": "RELINFRA",
+          "return": -11.91,
+          "score": 1.5
+        },
+        {
+          "symbol": "PRINCEPIPE",
+          "return": -5.26,
+          "score": 1.38
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": 19.19,
+          "score": 1.24
+        },
+        {
+          "symbol": "DCMSHRIRAM",
+          "return": 1.9,
+          "score": 1.2
+        },
+        {
+          "symbol": "ECLERX",
+          "return": 13.05,
+          "score": 1.18
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": -0.66,
+          "score": 1.0
+        },
+        {
+          "symbol": "PGEL",
+          "return": -11.68,
+          "score": 0.83
+        },
+        {
+          "symbol": "CDSL",
+          "return": 35.4,
+          "score": 0.77
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": 6.2,
+          "score": 0.74
+        }
+      ]
+    },
+    {
+      "month": "2021-06",
+      "portfolio_return": 12.1,
+      "benchmark_return": 0.89,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": -35.95,
+          "score": 8.89
+        },
+        {
+          "symbol": "HIKAL",
+          "return": 24.64,
+          "score": 1.83
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 54.62,
+          "score": 1.3
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": 7.44,
+          "score": 1.3
+        },
+        {
+          "symbol": "RPOWER",
+          "return": 67.6,
+          "score": 1.29
+        },
+        {
+          "symbol": "PRINCEPIPE",
+          "return": -1.17,
+          "score": 1.23
+        },
+        {
+          "symbol": "LUXIND",
+          "return": 14.18,
+          "score": 1.2
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": -8.55,
+          "score": 1.02
+        },
+        {
+          "symbol": "CDSL",
+          "return": -1.15,
+          "score": 0.96
+        },
+        {
+          "symbol": "RELINFRA",
+          "return": 38.58,
+          "score": 0.95
+        },
+        {
+          "symbol": "PGEL",
+          "return": 5.13,
+          "score": 0.94
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": 2.07,
+          "score": 0.86
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": 16.6,
+          "score": 0.77
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": 3.29,
+          "score": 0.76
+        },
+        {
+          "symbol": "NFL",
+          "return": -5.86,
+          "score": 0.66
+        }
+      ]
+    },
+    {
+      "month": "2021-05",
+      "portfolio_return": 6.76,
+      "benchmark_return": 6.5,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": 0.16,
+          "score": 10.86
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": -14.85,
+          "score": 1.48
+        },
+        {
+          "symbol": "PGEL",
+          "return": 23.81,
+          "score": 1.25
+        },
+        {
+          "symbol": "AURIONPRO",
+          "return": -9.8,
+          "score": 0.88
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 25.88,
+          "score": 0.87
+        },
+        {
+          "symbol": "CDSL",
+          "return": 22.64,
+          "score": 0.76
+        },
+        {
+          "symbol": "PRINCEPIPE",
+          "return": 35.68,
+          "score": 0.76
+        },
+        {
+          "symbol": "NEULANDLAB",
+          "return": -16.17,
+          "score": 0.66
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 0.24,
+          "score": 0.62
+        },
+        {
+          "symbol": "GREAVESCOT",
+          "return": -12.67,
+          "score": 0.56
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": 9.19,
+          "score": 0.56
+        },
+        {
+          "symbol": "BAJAJELEC",
+          "return": -8.16,
+          "score": 0.52
+        },
+        {
+          "symbol": "SARDAEN",
+          "return": 0.85,
+          "score": 0.49
+        },
+        {
+          "symbol": "HIKAL",
+          "return": 48.3,
+          "score": 0.45
+        },
+        {
+          "symbol": "ELECTCAST",
+          "return": -3.73,
+          "score": 0.44
+        }
+      ]
+    },
+    {
+      "month": "2021-04",
+      "portfolio_return": -0.31,
+      "benchmark_return": -0.41,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": -40.72,
+          "score": 13.2
+        },
+        {
+          "symbol": "PGEL",
+          "return": -21.44,
+          "score": 0.97
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": 43.27,
+          "score": 0.39
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 2.13,
+          "score": 0.36
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 5.17,
+          "score": 0.35
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": 4.29,
+          "score": 0.29
+        },
+        {
+          "symbol": "NEULANDLAB",
+          "return": 20.92,
+          "score": 0.29
+        },
+        {
+          "symbol": "IMFA",
+          "return": -2.98,
+          "score": 0.27
+        },
+        {
+          "symbol": "GANECOS",
+          "return": 0.44,
+          "score": 0.26
+        },
+        {
+          "symbol": "CUMMINSIND",
+          "return": -9.89,
+          "score": 0.26
+        },
+        {
+          "symbol": "DBREALTY",
+          "return": -16.53,
+          "score": 0.25
+        },
+        {
+          "symbol": "LMW",
+          "return": -8.26,
+          "score": 0.23
+        },
+        {
+          "symbol": "BAJAJELEC",
+          "return": 16.84,
+          "score": 0.2
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": 3.54,
+          "score": 0.2
+        },
+        {
+          "symbol": "PRSMJOHNSN",
+          "return": -1.4,
+          "score": 0.19
+        }
+      ]
+    },
+    {
+      "month": "2021-03",
+      "portfolio_return": 6.19,
+      "benchmark_return": 1.11,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": 165.24,
+          "score": 13.17
+        },
+        {
+          "symbol": "PGEL",
+          "return": 28.29,
+          "score": 0.64
+        },
+        {
+          "symbol": "OPTIEMUS",
+          "return": -32.82,
+          "score": 0.62
+        },
+        {
+          "symbol": "BORORENEW",
+          "return": -15.74,
+          "score": 0.51
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": -3.99,
+          "score": 0.5
+        },
+        {
+          "symbol": "DBREALTY",
+          "return": -18.1,
+          "score": 0.5
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 15.34,
+          "score": 0.44
+        },
+        {
+          "symbol": "NEULANDLAB",
+          "return": 0.06,
+          "score": 0.38
+        },
+        {
+          "symbol": "AGI",
+          "return": -12.6,
+          "score": 0.33
+        },
+        {
+          "symbol": "DBL",
+          "return": -15.33,
+          "score": 0.3
+        },
+        {
+          "symbol": "GRAVITA",
+          "return": -6.56,
+          "score": 0.3
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 8.53,
+          "score": 0.27
+        },
+        {
+          "symbol": "ARVIND",
+          "return": -19.05,
+          "score": 0.26
+        },
+        {
+          "symbol": "GANECOS",
+          "return": -1.08,
+          "score": 0.25
+        },
+        {
+          "symbol": "BAJAJELEC",
+          "return": 0.61,
+          "score": 0.24
+        }
+      ]
+    },
+    {
+      "month": "2021-02",
+      "portfolio_return": 36.47,
+      "benchmark_return": 6.56,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": 165.1,
+          "score": 13.22
+        },
+        {
+          "symbol": "BORORENEW",
+          "return": 2.65,
+          "score": 0.85
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 41.66,
+          "score": 0.78
+        },
+        {
+          "symbol": "OPTIEMUS",
+          "return": 99.13,
+          "score": 0.51
+        },
+        {
+          "symbol": "PGEL",
+          "return": 74.52,
+          "score": 0.5
+        },
+        {
+          "symbol": "IFBIND",
+          "return": -11.57,
+          "score": 0.42
+        },
+        {
+          "symbol": "AGI",
+          "return": 27.26,
+          "score": 0.36
+        },
+        {
+          "symbol": "DBREALTY",
+          "return": 45.48,
+          "score": 0.35
+        },
+        {
+          "symbol": "AARTIDRUGS",
+          "return": -6.39,
+          "score": 0.31
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 19.23,
+          "score": 0.31
+        },
+        {
+          "symbol": "SURYAROSNI",
+          "return": -2.35,
+          "score": 0.3
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 32.32,
+          "score": 0.27
+        },
+        {
+          "symbol": "IMFA",
+          "return": 24.06,
+          "score": 0.22
+        },
+        {
+          "symbol": "SHARDAMOTR",
+          "return": 17.0,
+          "score": 0.21
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": 18.95,
+          "score": 0.19
+        }
+      ]
+    },
+    {
+      "month": "2021-01",
+      "portfolio_return": 9.82,
+      "benchmark_return": -2.48,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": 152.01,
+          "score": 11.21
+        },
+        {
+          "symbol": "BORORENEW",
+          "return": -3.85,
+          "score": 2.44
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": -12.44,
+          "score": 2.08
+        },
+        {
+          "symbol": "OPTIEMUS",
+          "return": -9.95,
+          "score": 1.55
+        },
+        {
+          "symbol": "SURYAROSNI",
+          "return": -4.04,
+          "score": 1.06
+        },
+        {
+          "symbol": "AARTIDRUGS",
+          "return": -5.15,
+          "score": 1.05
+        },
+        {
+          "symbol": "ICIL",
+          "return": -5.56,
+          "score": 1.01
+        },
+        {
+          "symbol": "PGEL",
+          "return": 24.66,
+          "score": 0.85
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "return": -8.31,
+          "score": 0.78
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 6.0,
+          "score": 0.77
+        },
+        {
+          "symbol": "AGI",
+          "return": 13.06,
+          "score": 0.76
+        },
+        {
+          "symbol": "SHARDAMOTR",
+          "return": -13.88,
+          "score": 0.69
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 7.29,
+          "score": 0.69
+        },
+        {
+          "symbol": "IFBIND",
+          "return": 16.58,
+          "score": 0.67
+        },
+        {
+          "symbol": "MARKSANS",
+          "return": -9.18,
+          "score": 0.59
+        }
+      ]
+    },
+    {
+      "month": "2020-12",
+      "portfolio_return": 25.76,
+      "benchmark_return": 7.81,
+      "holdings": [
+        {
+          "symbol": "ORCHPHARMA",
+          "return": 176.35,
+          "score": 6.0
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 3.7,
+          "score": 3.86
+        },
+        {
+          "symbol": "PGEL",
+          "return": -4.0,
+          "score": 3.37
+        },
+        {
+          "symbol": "ICIL",
+          "return": -5.54,
+          "score": 2.96
+        },
+        {
+          "symbol": "AARTIDRUGS",
+          "return": -1.38,
+          "score": 2.38
+        },
+        {
+          "symbol": "OPTIEMUS",
+          "return": 5.3,
+          "score": 2.14
+        },
+        {
+          "symbol": "MARKSANS",
+          "return": 2.1,
+          "score": 1.37
+        },
+        {
+          "symbol": "ADVENZYMES",
+          "return": -7.4,
+          "score": 1.32
+        },
+        {
+          "symbol": "SURYAROSNI",
+          "return": 37.5,
+          "score": 1.22
+        },
+        {
+          "symbol": "BORORENEW",
+          "return": 136.57,
+          "score": 1.21
+        },
+        {
+          "symbol": "AGI",
+          "return": 15.24,
+          "score": 1.21
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 13.87,
+          "score": 1.1
+        },
+        {
+          "symbol": "THYROCARE",
+          "return": -16.91,
+          "score": 1.06
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 22.91,
+          "score": 1.04
+        },
+        {
+          "symbol": "CDSL",
+          "return": 8.02,
+          "score": 0.95
+        }
+      ]
+    },
+    {
+      "month": "2020-11",
+      "portfolio_return": 9.16,
+      "benchmark_return": 11.39,
+      "holdings": [
+        {
+          "symbol": "OPTIEMUS",
+          "return": -11.83,
+          "score": 5.17
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 26.96,
+          "score": 3.84
+        },
+        {
+          "symbol": "AARTIDRUGS",
+          "return": 5.4,
+          "score": 3.59
+        },
+        {
+          "symbol": "ICIL",
+          "return": 8.74,
+          "score": 3.35
+        },
+        {
+          "symbol": "PGEL",
+          "return": 30.28,
+          "score": 2.08
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": -1.15,
+          "score": 2.05
+        },
+        {
+          "symbol": "CDSL",
+          "return": 0.76,
+          "score": 1.77
+        },
+        {
+          "symbol": "THYROCARE",
+          "return": -5.4,
+          "score": 1.76
+        },
+        {
+          "symbol": "MARKSANS",
+          "return": 15.14,
+          "score": 1.66
+        },
+        {
+          "symbol": "SURYAROSNI",
+          "return": 16.77,
+          "score": 1.48
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 9.2,
+          "score": 1.46
+        },
+        {
+          "symbol": "NEULANDLAB",
+          "return": -12.87,
+          "score": 1.44
+        },
+        {
+          "symbol": "ADVENZYMES",
+          "return": 12.14,
+          "score": 1.02
+        },
+        {
+          "symbol": "IMFA",
+          "return": 7.85,
+          "score": 0.99
+        },
+        {
+          "symbol": "BORORENEW",
+          "return": 35.45,
+          "score": 0.91
+        }
+      ]
+    },
+    {
+      "month": "2020-10",
+      "portfolio_return": 8.23,
+      "benchmark_return": 3.51,
+      "holdings": [
+        {
+          "symbol": "AARTIDRUGS",
+          "return": -15.92,
+          "score": 6.04
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 27.64,
+          "score": 2.87
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": -18.6,
+          "score": 2.72
+        },
+        {
+          "symbol": "NEULANDLAB",
+          "return": 1.46,
+          "score": 2.72
+        },
+        {
+          "symbol": "ICIL",
+          "return": 40.76,
+          "score": 2.46
+        },
+        {
+          "symbol": "OPTIEMUS",
+          "return": 72.47,
+          "score": 2.06
+        },
+        {
+          "symbol": "MARKSANS",
+          "return": -0.2,
+          "score": 2.01
+        },
+        {
+          "symbol": "CDSL",
+          "return": -0.79,
+          "score": 1.92
+        },
+        {
+          "symbol": "ADVENZYMES",
+          "return": -5.15,
+          "score": 1.6
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 3.96,
+          "score": 1.46
+        },
+        {
+          "symbol": "PGEL",
+          "return": 27.26,
+          "score": 1.35
+        },
+        {
+          "symbol": "STAR",
+          "return": -4.76,
+          "score": 1.32
+        },
+        {
+          "symbol": "SURYAROSNI",
+          "return": 10.76,
+          "score": 1.27
+        },
+        {
+          "symbol": "GARFIBRES",
+          "return": -11.53,
+          "score": 1.22
+        },
+        {
+          "symbol": "FDC",
+          "return": -3.89,
+          "score": 1.04
+        }
+      ]
+    },
+    {
+      "month": "2020-09",
+      "portfolio_return": 9.05,
+      "benchmark_return": -1.23,
+      "holdings": [
+        {
+          "symbol": "AARTIDRUGS",
+          "return": 16.4,
+          "score": 5.85
+        },
+        {
+          "symbol": "CGPOWER",
+          "return": 1.91,
+          "score": 3.99
+        },
+        {
+          "symbol": "OPTIEMUS",
+          "return": -2.59,
+          "score": 2.37
+        },
+        {
+          "symbol": "NEULANDLAB",
+          "return": 27.65,
+          "score": 2.17
+        },
+        {
+          "symbol": "MARKSANS",
+          "return": 10.09,
+          "score": 1.97
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": -28.09,
+          "score": 1.96
+        },
+        {
+          "symbol": "EPL",
+          "return": -11.75,
+          "score": 1.8
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 62.23,
+          "score": 1.76
+        },
+        {
+          "symbol": "CDSL",
+          "return": 20.64,
+          "score": 1.57
+        },
+        {
+          "symbol": "RTNPOWER",
+          "return": -15.0,
+          "score": 1.51
+        },
+        {
+          "symbol": "DHANUKA",
+          "return": -4.05,
+          "score": 1.3
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 11.56,
+          "score": 1.21
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": 1.42,
+          "score": 1.09
+        },
+        {
+          "symbol": "ICIL",
+          "return": 51.19,
+          "score": 1.04
+        },
+        {
+          "symbol": "BORORENEW",
+          "return": -5.87,
+          "score": 1.04
+        }
+      ]
+    },
+    {
+      "month": "2020-08",
+      "portfolio_return": 12.16,
+      "benchmark_return": 2.84,
+      "holdings": [
+        {
+          "symbol": "AARTIDRUGS",
+          "return": 53.14,
+          "score": 5.66
+        },
+        {
+          "symbol": "DHANUKA",
+          "return": -1.68,
+          "score": 2.35
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": -2.57,
+          "score": 2.09
+        },
+        {
+          "symbol": "MARKSANS",
+          "return": 12.87,
+          "score": 2.08
+        },
+        {
+          "symbol": "BORORENEW",
+          "return": -0.26,
+          "score": 2.06
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": 37.21,
+          "score": 1.95
+        },
+        {
+          "symbol": "CDSL",
+          "return": 16.22,
+          "score": 1.93
+        },
+        {
+          "symbol": "NEULANDLAB",
+          "return": 15.27,
+          "score": 1.79
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 30.6,
+          "score": 1.69
+        },
+        {
+          "symbol": "ICIL",
+          "return": 8.15,
+          "score": 1.69
+        },
+        {
+          "symbol": "SHILPAMED",
+          "return": -6.05,
+          "score": 1.63
+        },
+        {
+          "symbol": "BALKRISIND",
+          "return": -0.61,
+          "score": 1.46
+        },
+        {
+          "symbol": "RELIANCE",
+          "return": 1.43,
+          "score": 1.43
+        },
+        {
+          "symbol": "MCX",
+          "return": -5.84,
+          "score": 1.42
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 24.59,
+          "score": 1.31
+        }
+      ]
+    },
+    {
+      "month": "2020-07",
+      "portfolio_return": -0.56,
+      "benchmark_return": 7.49,
+      "holdings": [
+        {
+          "symbol": "BORORENEW",
+          "return": -38.39,
+          "score": 5.04
+        },
+        {
+          "symbol": "AARTIDRUGS",
+          "return": 36.82,
+          "score": 3.93
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": -1.54,
+          "score": 2.87
+        },
+        {
+          "symbol": "DHANUKA",
+          "return": 11.71,
+          "score": 2.31
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": 3.19,
+          "score": 2.03
+        },
+        {
+          "symbol": "MARKSANS",
+          "return": 20.52,
+          "score": 1.87
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 4.97,
+          "score": 1.81
+        },
+        {
+          "symbol": "RALLIS",
+          "return": 6.48,
+          "score": 1.8
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": -3.04,
+          "score": 1.61
+        },
+        {
+          "symbol": "RELINFRA",
+          "return": -31.4,
+          "score": 1.61
+        },
+        {
+          "symbol": "RPOWER",
+          "return": -25.84,
+          "score": 1.59
+        },
+        {
+          "symbol": "TARIL",
+          "return": -17.07,
+          "score": 1.32
+        },
+        {
+          "symbol": "FDC",
+          "return": 6.46,
+          "score": 1.24
+        },
+        {
+          "symbol": "BALKRISIND",
+          "return": 4.76,
+          "score": 1.16
+        },
+        {
+          "symbol": "SHILPAMED",
+          "return": 14.03,
+          "score": 1.06
+        }
+      ]
+    },
+    {
+      "month": "2020-06",
+      "portfolio_return": 10.07,
+      "benchmark_return": 7.53,
+      "holdings": [
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": 4.9,
+          "score": 4.11
+        },
+        {
+          "symbol": "AARTIDRUGS",
+          "return": 30.18,
+          "score": 3.43
+        },
+        {
+          "symbol": "DHANUKA",
+          "return": 21.76,
+          "score": 2.67
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": 14.52,
+          "score": 2.39
+        },
+        {
+          "symbol": "FDC",
+          "return": 11.73,
+          "score": 1.79
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 12.99,
+          "score": 1.73
+        },
+        {
+          "symbol": "NEOGEN",
+          "return": 6.25,
+          "score": 1.71
+        },
+        {
+          "symbol": "GARFIBRES",
+          "return": -6.91,
+          "score": 1.65
+        },
+        {
+          "symbol": "RELAXO",
+          "return": -7.0,
+          "score": 1.64
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 22.66,
+          "score": 1.57
+        },
+        {
+          "symbol": "ZFCVINDIA",
+          "return": -1.27,
+          "score": 1.55
+        },
+        {
+          "symbol": "MARKSANS",
+          "return": 38.49,
+          "score": 1.53
+        },
+        {
+          "symbol": "MCX",
+          "return": -4.53,
+          "score": 1.53
+        },
+        {
+          "symbol": "MIDHANI",
+          "return": 7.31,
+          "score": 1.41
+        },
+        {
+          "symbol": "ORCHPHARMA",
+          "return": 0.0,
+          "score": 1.31
+        }
+      ]
+    },
+    {
+      "month": "2020-05",
+      "portfolio_return": 4.82,
+      "benchmark_return": -2.84,
+      "holdings": [
+        {
+          "symbol": "IMAGICAA",
+          "return": -6.41,
+          "score": 9.56
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": 12.17,
+          "score": 3.02
+        },
+        {
+          "symbol": "MIDHANI",
+          "return": -2.87,
+          "score": 1.46
+        },
+        {
+          "symbol": "FDC",
+          "return": 1.95,
+          "score": 1.41
+        },
+        {
+          "symbol": "EPL",
+          "return": -4.44,
+          "score": 1.21
+        },
+        {
+          "symbol": "REFEX",
+          "return": -14.73,
+          "score": 1.2
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": 11.09,
+          "score": 1.18
+        },
+        {
+          "symbol": "RELAXO",
+          "return": 9.65,
+          "score": 1.17
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": -2.07,
+          "score": 1.06
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 15.6,
+          "score": 1.06
+        },
+        {
+          "symbol": "AARTIDRUGS",
+          "return": 38.1,
+          "score": 1.05
+        },
+        {
+          "symbol": "TI",
+          "return": -12.2,
+          "score": 1.03
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 17.43,
+          "score": 1.03
+        },
+        {
+          "symbol": "SHILPAMED",
+          "return": 7.35,
+          "score": 1.0
+        },
+        {
+          "symbol": "RALLIS",
+          "return": 1.62,
+          "score": 0.99
+        }
+      ]
+    },
+    {
+      "month": "2020-04",
+      "portfolio_return": 13.96,
+      "benchmark_return": 14.68,
+      "holdings": [
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": 38.34,
+          "score": 3.95
+        },
+        {
+          "symbol": "RELAXO",
+          "return": 4.92,
+          "score": 2.73
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": 8.06,
+          "score": 2.57
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 4.92,
+          "score": 2.54
+        },
+        {
+          "symbol": "MIDHANI",
+          "return": 20.11,
+          "score": 2.41
+        },
+        {
+          "symbol": "MCX",
+          "return": -3.51,
+          "score": 2.09
+        },
+        {
+          "symbol": "EPL",
+          "return": 14.62,
+          "score": 2.09
+        },
+        {
+          "symbol": "TI",
+          "return": 17.61,
+          "score": 2.09
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": 12.44,
+          "score": 1.83
+        },
+        {
+          "symbol": "RALLIS",
+          "return": 22.75,
+          "score": 1.74
+        },
+        {
+          "symbol": "FDC",
+          "return": 29.17,
+          "score": 1.64
+        },
+        {
+          "symbol": "TRENT",
+          "return": 6.2,
+          "score": 1.6
+        },
+        {
+          "symbol": "AHLUCONT",
+          "return": 0.0,
+          "score": 1.5
+        },
+        {
+          "symbol": "SFL",
+          "return": 11.15,
+          "score": 1.49
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 22.61,
+          "score": 1.45
+        }
+      ]
+    },
+    {
+      "month": "2020-03",
+      "portfolio_return": -27.63,
+      "benchmark_return": -23.25,
+      "holdings": [
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": -13.35,
+          "score": 2.96
+        },
+        {
+          "symbol": "TRENT",
+          "return": -35.46,
+          "score": 2.43
+        },
+        {
+          "symbol": "MIDHANI",
+          "return": -33.01,
+          "score": 2.42
+        },
+        {
+          "symbol": "RELAXO",
+          "return": -15.08,
+          "score": 2.37
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": -10.61,
+          "score": 2.34
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": -29.98,
+          "score": 1.82
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": -22.17,
+          "score": 1.79
+        },
+        {
+          "symbol": "DHANUKA",
+          "return": -30.66,
+          "score": 1.67
+        },
+        {
+          "symbol": "SFL",
+          "return": -19.93,
+          "score": 1.64
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": -37.06,
+          "score": 1.63
+        },
+        {
+          "symbol": "NESCO",
+          "return": -31.59,
+          "score": 1.63
+        },
+        {
+          "symbol": "GARFIBRES",
+          "return": -34.2,
+          "score": 1.45
+        },
+        {
+          "symbol": "CANFINHOME",
+          "return": -42.58,
+          "score": 1.43
+        },
+        {
+          "symbol": "SHILPAMED",
+          "return": -47.84,
+          "score": 1.43
+        },
+        {
+          "symbol": "EPL",
+          "return": -10.89,
+          "score": 1.41
+        }
+      ]
+    },
+    {
+      "month": "2020-02",
+      "portfolio_return": -1.52,
+      "benchmark_return": -6.36,
+      "holdings": [
+        {
+          "symbol": "RELAXO",
+          "return": -4.85,
+          "score": 3.47
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": 11.55,
+          "score": 3.31
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": 0.65,
+          "score": 2.38
+        },
+        {
+          "symbol": "NESCO",
+          "return": -0.58,
+          "score": 2.08
+        },
+        {
+          "symbol": "COFORGE",
+          "return": -10.11,
+          "score": 1.99
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 14.2,
+          "score": 1.91
+        },
+        {
+          "symbol": "RALLIS",
+          "return": -1.78,
+          "score": 1.85
+        },
+        {
+          "symbol": "DHANUKA",
+          "return": -6.43,
+          "score": 1.72
+        },
+        {
+          "symbol": "CREDITACC",
+          "return": 12.47,
+          "score": 1.63
+        },
+        {
+          "symbol": "VSTIND",
+          "return": -3.73,
+          "score": 1.59
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": -7.54,
+          "score": 1.56
+        },
+        {
+          "symbol": "HDFCAMC",
+          "return": 4.71,
+          "score": 1.55
+        },
+        {
+          "symbol": "PRICOLLTD",
+          "return": -38.97,
+          "score": 1.54
+        },
+        {
+          "symbol": "FDC",
+          "return": 2.89,
+          "score": 1.41
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 4.69,
+          "score": 1.38
+        }
+      ]
+    },
+    {
+      "month": "2020-01",
+      "portfolio_return": 9.93,
+      "benchmark_return": -1.7,
+      "holdings": [
+        {
+          "symbol": "RELAXO",
+          "return": 19.23,
+          "score": 2.86
+        },
+        {
+          "symbol": "HDFCAMC",
+          "return": -0.75,
+          "score": 2.44
+        },
+        {
+          "symbol": "CREDITACC",
+          "return": 3.2,
+          "score": 2.03
+        },
+        {
+          "symbol": "CRISIL",
+          "return": -10.39,
+          "score": 1.99
+        },
+        {
+          "symbol": "COROMANDEL",
+          "return": 18.55,
+          "score": 1.9
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": 32.54,
+          "score": 1.89
+        },
+        {
+          "symbol": "MCX",
+          "return": 6.58,
+          "score": 1.88
+        },
+        {
+          "symbol": "EPL",
+          "return": 1.17,
+          "score": 1.85
+        },
+        {
+          "symbol": "VSTIND",
+          "return": 5.86,
+          "score": 1.57
+        },
+        {
+          "symbol": "COFORGE",
+          "return": 22.18,
+          "score": 1.51
+        },
+        {
+          "symbol": "NESCO",
+          "return": 13.56,
+          "score": 1.5
+        },
+        {
+          "symbol": "GODFRYPHLP",
+          "return": -4.85,
+          "score": 1.48
+        },
+        {
+          "symbol": "BRIGADE",
+          "return": 8.91,
+          "score": 1.47
+        },
+        {
+          "symbol": "BALKRISIND",
+          "return": 7.86,
+          "score": 1.45
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 25.25,
+          "score": 1.43
+        }
+      ]
+    },
+    {
+      "month": "2019-12",
+      "portfolio_return": -0.48,
+      "benchmark_return": 0.93,
+      "holdings": [
+        {
+          "symbol": "HDFCAMC",
+          "return": -9.49,
+          "score": 4.21
+        },
+        {
+          "symbol": "CREDITACC",
+          "return": -4.01,
+          "score": 2.66
+        },
+        {
+          "symbol": "RELAXO",
+          "return": 4.45,
+          "score": 2.46
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": -5.28,
+          "score": 2.16
+        },
+        {
+          "symbol": "VSTIND",
+          "return": -2.56,
+          "score": 2.02
+        },
+        {
+          "symbol": "MCX",
+          "return": -0.93,
+          "score": 1.82
+        },
+        {
+          "symbol": "EPL",
+          "return": 14.54,
+          "score": 1.79
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": -6.19,
+          "score": 1.62
+        },
+        {
+          "symbol": "RELIGARE",
+          "return": -12.59,
+          "score": 1.62
+        },
+        {
+          "symbol": "TRENT",
+          "return": 1.18,
+          "score": 1.43
+        },
+        {
+          "symbol": "NESCO",
+          "return": 7.98,
+          "score": 1.37
+        },
+        {
+          "symbol": "RELIANCE",
+          "return": -5.37,
+          "score": 1.37
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "return": 1.69,
+          "score": 1.31
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": 13.43,
+          "score": 1.28
+        },
+        {
+          "symbol": "MIDHANI",
+          "return": -4.05,
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "month": "2019-11",
+      "portfolio_return": 3.91,
+      "benchmark_return": 1.5,
+      "holdings": [
+        {
+          "symbol": "HDFCAMC",
+          "return": 17.7,
+          "score": 3.97
+        },
+        {
+          "symbol": "TRENT",
+          "return": -3.97,
+          "score": 2.53
+        },
+        {
+          "symbol": "RELAXO",
+          "return": 6.5,
+          "score": 2.37
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": 1.15,
+          "score": 2.11
+        },
+        {
+          "symbol": "CREDITACC",
+          "return": 24.74,
+          "score": 2.0
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": 3.41,
+          "score": 1.91
+        },
+        {
+          "symbol": "MCX",
+          "return": 2.89,
+          "score": 1.79
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": -15.82,
+          "score": 1.65
+        },
+        {
+          "symbol": "VSTIND",
+          "return": 12.85,
+          "score": 1.63
+        },
+        {
+          "symbol": "STYRENIX",
+          "return": 3.17,
+          "score": 1.58
+        },
+        {
+          "symbol": "COFORGE",
+          "return": -4.0,
+          "score": 1.5
+        },
+        {
+          "symbol": "BRIGADE",
+          "return": -0.61,
+          "score": 1.41
+        },
+        {
+          "symbol": "CGCL",
+          "return": -5.45,
+          "score": 1.38
+        },
+        {
+          "symbol": "SUDARSCHEM",
+          "return": -4.08,
+          "score": 1.38
+        },
+        {
+          "symbol": "GODFRYPHLP",
+          "return": 20.15,
+          "score": 1.33
+        }
+      ]
+    },
+    {
+      "month": "2019-10",
+      "portfolio_return": -1.37,
+      "benchmark_return": 3.51,
+      "holdings": [
+        {
+          "symbol": "HDFCAMC",
+          "return": 6.22,
+          "score": 3.76
+        },
+        {
+          "symbol": "REFEX",
+          "return": -25.19,
+          "score": 2.48
+        },
+        {
+          "symbol": "BRIGADE",
+          "return": -5.82,
+          "score": 2.16
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": 9.96,
+          "score": 2.11
+        },
+        {
+          "symbol": "CGCL",
+          "return": -7.89,
+          "score": 2.08
+        },
+        {
+          "symbol": "RELAXO",
+          "return": 7.56,
+          "score": 2.05
+        },
+        {
+          "symbol": "CREDITACC",
+          "return": -2.88,
+          "score": 2.04
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "return": -3.92,
+          "score": 1.79
+        },
+        {
+          "symbol": "TRENT",
+          "return": 12.7,
+          "score": 1.77
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": -0.95,
+          "score": 1.75
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": -6.02,
+          "score": 1.56
+        },
+        {
+          "symbol": "NESCO",
+          "return": -5.54,
+          "score": 1.54
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": -4.19,
+          "score": 1.49
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": 1.48,
+          "score": 1.47
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": 3.96,
+          "score": 1.38
+        }
+      ]
+    },
+    {
+      "month": "2019-09",
+      "portfolio_return": 7.62,
+      "benchmark_return": 4.09,
+      "holdings": [
+        {
+          "symbol": "HDFCAMC",
+          "return": 8.8,
+          "score": 3.86
+        },
+        {
+          "symbol": "REFEX",
+          "return": 24.56,
+          "score": 3.05
+        },
+        {
+          "symbol": "BRIGADE",
+          "return": 8.13,
+          "score": 2.48
+        },
+        {
+          "symbol": "TRENT",
+          "return": 3.24,
+          "score": 2.44
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": 1.85,
+          "score": 2.05
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 2.47,
+          "score": 2.01
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": 12.25,
+          "score": 1.88
+        },
+        {
+          "symbol": "MCX",
+          "return": -0.63,
+          "score": 1.84
+        },
+        {
+          "symbol": "CANFINHOME",
+          "return": -4.09,
+          "score": 1.82
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": 1.86,
+          "score": 1.72
+        },
+        {
+          "symbol": "RELAXO",
+          "return": 9.62,
+          "score": 1.71
+        },
+        {
+          "symbol": "COFORGE",
+          "return": -5.69,
+          "score": 1.48
+        },
+        {
+          "symbol": "CGCL",
+          "return": 40.57,
+          "score": 1.37
+        },
+        {
+          "symbol": "ORCHPHARMA",
+          "return": 0.0,
+          "score": 1.36
+        },
+        {
+          "symbol": "NESCO",
+          "return": 11.37,
+          "score": 1.31
+        }
+      ]
+    },
+    {
+      "month": "2019-08",
+      "portfolio_return": -2.43,
+      "benchmark_return": -0.85,
+      "holdings": [
+        {
+          "symbol": "REFEX",
+          "return": -37.45,
+          "score": 7.37
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": -5.57,
+          "score": 2.06
+        },
+        {
+          "symbol": "BRIGADE",
+          "return": 16.31,
+          "score": 1.65
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": -6.08,
+          "score": 1.53
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": 1.67,
+          "score": 1.52
+        },
+        {
+          "symbol": "NESCO",
+          "return": -3.85,
+          "score": 1.49
+        },
+        {
+          "symbol": "CANFINHOME",
+          "return": 7.26,
+          "score": 1.41
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": -3.07,
+          "score": 1.4
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": -30.07,
+          "score": 1.39
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": 9.51,
+          "score": 1.34
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "return": -4.95,
+          "score": 1.32
+        },
+        {
+          "symbol": "CGCL",
+          "return": -0.49,
+          "score": 1.25
+        },
+        {
+          "symbol": "TRENT",
+          "return": 15.86,
+          "score": 1.25
+        },
+        {
+          "symbol": "BEL",
+          "return": 1.53,
+          "score": 1.13
+        },
+        {
+          "symbol": "CAPLIPOINT",
+          "return": 2.95,
+          "score": 1.11
+        }
+      ]
+    },
+    {
+      "month": "2019-07",
+      "portfolio_return": -8.59,
+      "benchmark_return": -5.69,
+      "holdings": [
+        {
+          "symbol": "REFEX",
+          "return": 15.3,
+          "score": 5.83
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": -12.88,
+          "score": 2.43
+        },
+        {
+          "symbol": "DCMSHRIRAM",
+          "return": -29.86,
+          "score": 2.01
+        },
+        {
+          "symbol": "DCBBANK",
+          "return": -18.29,
+          "score": 1.89
+        },
+        {
+          "symbol": "ABB",
+          "return": -14.81,
+          "score": 1.83
+        },
+        {
+          "symbol": "TRENT",
+          "return": -11.07,
+          "score": 1.82
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": -10.89,
+          "score": 1.79
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": 5.3,
+          "score": 1.69
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": -8.94,
+          "score": 1.62
+        },
+        {
+          "symbol": "RELAXO",
+          "return": -3.31,
+          "score": 1.62
+        },
+        {
+          "symbol": "CGCL",
+          "return": -11.99,
+          "score": 1.59
+        },
+        {
+          "symbol": "NESCO",
+          "return": -2.59,
+          "score": 1.53
+        },
+        {
+          "symbol": "CUB",
+          "return": -11.35,
+          "score": 1.38
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": -1.63,
+          "score": 1.29
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": -11.92,
+          "score": 1.29
+        }
+      ]
+    },
+    {
+      "month": "2019-06",
+      "portfolio_return": -2.54,
+      "benchmark_return": -1.12,
+      "holdings": [
+        {
+          "symbol": "REFEX",
+          "return": 27.03,
+          "score": 4.29
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": -10.39,
+          "score": 4.15
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": 6.04,
+          "score": 2.32
+        },
+        {
+          "symbol": "CGCL",
+          "return": -11.08,
+          "score": 1.99
+        },
+        {
+          "symbol": "DCBBANK",
+          "return": 2.2,
+          "score": 1.89
+        },
+        {
+          "symbol": "DCMSHRIRAM",
+          "return": 0.95,
+          "score": 1.88
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": -6.18,
+          "score": 1.84
+        },
+        {
+          "symbol": "SUNTECK",
+          "return": -12.95,
+          "score": 1.73
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": -9.94,
+          "score": 1.57
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "return": -2.39,
+          "score": 1.5
+        },
+        {
+          "symbol": "CERA",
+          "return": -2.02,
+          "score": 1.4
+        },
+        {
+          "symbol": "ORIENTCEM",
+          "return": -13.1,
+          "score": 1.37
+        },
+        {
+          "symbol": "CUB",
+          "return": 2.88,
+          "score": 1.35
+        },
+        {
+          "symbol": "ABB",
+          "return": 2.0,
+          "score": 1.34
+        },
+        {
+          "symbol": "GOKEX",
+          "return": -11.17,
+          "score": 1.23
+        }
+      ]
+    },
+    {
+      "month": "2019-05",
+      "portfolio_return": 6.12,
+      "benchmark_return": 1.49,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": -4.06,
+          "score": 3.06
+        },
+        {
+          "symbol": "REFEX",
+          "return": 54.68,
+          "score": 3.01
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": 2.26,
+          "score": 2.34
+        },
+        {
+          "symbol": "SUNTECK",
+          "return": 7.59,
+          "score": 2.15
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": 15.04,
+          "score": 2.12
+        },
+        {
+          "symbol": "CGCL",
+          "return": 19.81,
+          "score": 2.01
+        },
+        {
+          "symbol": "RELIANCE",
+          "return": -4.44,
+          "score": 1.95
+        },
+        {
+          "symbol": "RELAXO",
+          "return": -5.84,
+          "score": 1.89
+        },
+        {
+          "symbol": "GODFRYPHLP",
+          "return": -14.41,
+          "score": 1.59
+        },
+        {
+          "symbol": "TECHM",
+          "return": -8.93,
+          "score": 1.56
+        },
+        {
+          "symbol": "DCBBANK",
+          "return": 9.46,
+          "score": 1.42
+        },
+        {
+          "symbol": "EPL",
+          "return": -5.07,
+          "score": 1.36
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": 21.43,
+          "score": 1.36
+        },
+        {
+          "symbol": "GREAVESCOT",
+          "return": -1.38,
+          "score": 1.32
+        },
+        {
+          "symbol": "ABB",
+          "return": 5.68,
+          "score": 1.32
+        }
+      ]
+    },
+    {
+      "month": "2019-04",
+      "portfolio_return": -0.71,
+      "benchmark_return": 1.54,
+      "holdings": [
+        {
+          "symbol": "REFEX",
+          "return": 1.48,
+          "score": 3.3
+        },
+        {
+          "symbol": "CGCL",
+          "return": -5.12,
+          "score": 2.61
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": 2.52,
+          "score": 2.6
+        },
+        {
+          "symbol": "RELIANCE",
+          "return": 1.66,
+          "score": 2.09
+        },
+        {
+          "symbol": "GODFRYPHLP",
+          "return": -4.73,
+          "score": 2.04
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": 8.74,
+          "score": 2.02
+        },
+        {
+          "symbol": "DCBBANK",
+          "return": 4.04,
+          "score": 1.85
+        },
+        {
+          "symbol": "PGIL",
+          "return": -8.37,
+          "score": 1.75
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": 2.27,
+          "score": 1.72
+        },
+        {
+          "symbol": "KTKBANK",
+          "return": -5.65,
+          "score": 1.43
+        },
+        {
+          "symbol": "COFORGE",
+          "return": -2.38,
+          "score": 1.31
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": -0.75,
+          "score": 1.3
+        },
+        {
+          "symbol": "HGINFRA",
+          "return": -6.6,
+          "score": 1.28
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "return": 3.78,
+          "score": 1.28
+        },
+        {
+          "symbol": "CUB",
+          "return": -1.55,
+          "score": 1.27
+        }
+      ]
+    },
+    {
+      "month": "2019-03",
+      "portfolio_return": 11.22,
+      "benchmark_return": 7.2,
+      "holdings": [
+        {
+          "symbol": "REFEX",
+          "return": 13.57,
+          "score": 3.24
+        },
+        {
+          "symbol": "TECHM",
+          "return": -7.14,
+          "score": 2.48
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": 0.71,
+          "score": 2.36
+        },
+        {
+          "symbol": "COFORGE",
+          "return": 0.88,
+          "score": 2.09
+        },
+        {
+          "symbol": "NEULANDLAB",
+          "return": -19.06,
+          "score": 1.96
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": 68.75,
+          "score": 1.74
+        },
+        {
+          "symbol": "CGCL",
+          "return": 36.17,
+          "score": 1.55
+        },
+        {
+          "symbol": "DCBBANK",
+          "return": 12.21,
+          "score": 1.54
+        },
+        {
+          "symbol": "PRIVISCL",
+          "return": 10.31,
+          "score": 1.49
+        },
+        {
+          "symbol": "RELIANCE",
+          "return": 9.94,
+          "score": 1.49
+        },
+        {
+          "symbol": "SYMPHONY",
+          "return": 7.53,
+          "score": 1.47
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": 6.21,
+          "score": 1.44
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": 12.65,
+          "score": 1.4
+        },
+        {
+          "symbol": "HIKAL",
+          "return": 5.39,
+          "score": 1.29
+        },
+        {
+          "symbol": "CUB",
+          "return": 10.21,
+          "score": 1.19
+        }
+      ]
+    },
+    {
+      "month": "2019-02",
+      "portfolio_return": 0.53,
+      "benchmark_return": -0.36,
+      "holdings": [
+        {
+          "symbol": "LALPATHLAB",
+          "return": -6.36,
+          "score": 2.05
+        },
+        {
+          "symbol": "CGCL",
+          "return": -3.04,
+          "score": 2.03
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": -5.05,
+          "score": 1.97
+        },
+        {
+          "symbol": "RELIANCE",
+          "return": -0.24,
+          "score": 1.96
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": -6.98,
+          "score": 1.94
+        },
+        {
+          "symbol": "CUB",
+          "return": -4.75,
+          "score": 1.88
+        },
+        {
+          "symbol": "CHAMBLFERT",
+          "return": -11.89,
+          "score": 1.73
+        },
+        {
+          "symbol": "COFORGE",
+          "return": 0.81,
+          "score": 1.71
+        },
+        {
+          "symbol": "GULFOILLUB",
+          "return": -1.34,
+          "score": 1.69
+        },
+        {
+          "symbol": "REFEX",
+          "return": 74.15,
+          "score": 1.63
+        },
+        {
+          "symbol": "KSCL",
+          "return": -32.51,
+          "score": 1.45
+        },
+        {
+          "symbol": "GODFRYPHLP",
+          "return": -4.7,
+          "score": 1.43
+        },
+        {
+          "symbol": "TECHM",
+          "return": 13.26,
+          "score": 1.43
+        },
+        {
+          "symbol": "VMART",
+          "return": 0.03,
+          "score": 1.4
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "return": -3.5,
+          "score": 1.38
+        }
+      ]
+    },
+    {
+      "month": "2019-01",
+      "portfolio_return": -2.86,
+      "benchmark_return": -0.29,
+      "holdings": [
+        {
+          "symbol": "CGCL",
+          "return": 3.49,
+          "score": 1.92
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": -2.02,
+          "score": 1.88
+        },
+        {
+          "symbol": "VOLTAMP",
+          "return": -8.57,
+          "score": 1.78
+        },
+        {
+          "symbol": "CUMMINSIND",
+          "return": -6.94,
+          "score": 1.76
+        },
+        {
+          "symbol": "GARFIBRES",
+          "return": -5.44,
+          "score": 1.74
+        },
+        {
+          "symbol": "CUB",
+          "return": -2.05,
+          "score": 1.7
+        },
+        {
+          "symbol": "VIPIND",
+          "return": -7.36,
+          "score": 1.69
+        },
+        {
+          "symbol": "PTC",
+          "return": -15.42,
+          "score": 1.61
+        },
+        {
+          "symbol": "COFORGE",
+          "return": 14.48,
+          "score": 1.54
+        },
+        {
+          "symbol": "GALLANTT",
+          "return": -13.95,
+          "score": 1.51
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": -0.59,
+          "score": 1.48
+        },
+        {
+          "symbol": "TECHM",
+          "return": 2.36,
+          "score": 1.45
+        },
+        {
+          "symbol": "REFEX",
+          "return": -0.25,
+          "score": 1.42
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": 1.6,
+          "score": 1.35
+        },
+        {
+          "symbol": "TRENT",
+          "return": -2.28,
+          "score": 1.34
+        }
+      ]
+    },
+    {
+      "month": "2018-12",
+      "portfolio_return": -2.44,
+      "benchmark_return": -0.13,
+      "holdings": [
+        {
+          "symbol": "JAIBALAJI",
+          "return": 4.71,
+          "score": 3.4
+        },
+        {
+          "symbol": "VOLTAMP",
+          "return": -3.67,
+          "score": 1.87
+        },
+        {
+          "symbol": "VMART",
+          "return": -4.35,
+          "score": 1.85
+        },
+        {
+          "symbol": "CGCL",
+          "return": -1.51,
+          "score": 1.83
+        },
+        {
+          "symbol": "GARFIBRES",
+          "return": 1.23,
+          "score": 1.8
+        },
+        {
+          "symbol": "RELIANCE",
+          "return": -4.57,
+          "score": 1.67
+        },
+        {
+          "symbol": "TECHM",
+          "return": 2.31,
+          "score": 1.66
+        },
+        {
+          "symbol": "LUMAXTECH",
+          "return": -8.86,
+          "score": 1.66
+        },
+        {
+          "symbol": "REFEX",
+          "return": 0.25,
+          "score": 1.59
+        },
+        {
+          "symbol": "JKPAPER",
+          "return": -9.57,
+          "score": 1.59
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": 0.25,
+          "score": 1.57
+        },
+        {
+          "symbol": "ABB",
+          "return": -5.2,
+          "score": 1.55
+        },
+        {
+          "symbol": "VIPIND",
+          "return": -4.35,
+          "score": 1.51
+        },
+        {
+          "symbol": "POLYPLEX",
+          "return": -4.46,
+          "score": 1.48
+        },
+        {
+          "symbol": "GALLANTT",
+          "return": 1.26,
+          "score": 1.48
+        }
+      ]
+    },
+    {
+      "month": "2018-11",
+      "portfolio_return": 1.86,
+      "benchmark_return": 4.72,
+      "holdings": [
+        {
+          "symbol": "TECHM",
+          "return": -5.5,
+          "score": 2.45
+        },
+        {
+          "symbol": "JKPAPER",
+          "return": -1.68,
+          "score": 2.31
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": 10.75,
+          "score": 2.31
+        },
+        {
+          "symbol": "CGCL",
+          "return": 7.04,
+          "score": 2.09
+        },
+        {
+          "symbol": "BALRAMCHIN",
+          "return": -6.08,
+          "score": 2.05
+        },
+        {
+          "symbol": "GARFIBRES",
+          "return": -3.98,
+          "score": 1.92
+        },
+        {
+          "symbol": "RELAXO",
+          "return": -5.81,
+          "score": 1.89
+        },
+        {
+          "symbol": "COFORGE",
+          "return": -11.4,
+          "score": 1.87
+        },
+        {
+          "symbol": "GALLANTT",
+          "return": 7.32,
+          "score": 1.76
+        },
+        {
+          "symbol": "VMART",
+          "return": 9.63,
+          "score": 1.65
+        },
+        {
+          "symbol": "STLTECH",
+          "return": -9.43,
+          "score": 1.62
+        },
+        {
+          "symbol": "POLYPLEX",
+          "return": 5.1,
+          "score": 1.48
+        },
+        {
+          "symbol": "VAIBHAVGBL",
+          "return": -3.39,
+          "score": 1.48
+        },
+        {
+          "symbol": "LUMAXTECH",
+          "return": 15.4,
+          "score": 1.38
+        },
+        {
+          "symbol": "VIPIND",
+          "return": 19.98,
+          "score": 1.36
+        }
+      ]
+    },
+    {
+      "month": "2018-10",
+      "portfolio_return": 0.27,
+      "benchmark_return": -4.98,
+      "holdings": [
+        {
+          "symbol": "RELIANCE",
+          "return": -15.62,
+          "score": 3.51
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": 3.86,
+          "score": 2.25
+        },
+        {
+          "symbol": "TECHM",
+          "return": -0.68,
+          "score": 2.09
+        },
+        {
+          "symbol": "COFORGE",
+          "return": 13.97,
+          "score": 1.94
+        },
+        {
+          "symbol": "POLYPLEX",
+          "return": -2.6,
+          "score": 1.68
+        },
+        {
+          "symbol": "RELAXO",
+          "return": 10.7,
+          "score": 1.68
+        },
+        {
+          "symbol": "GARFIBRES",
+          "return": 6.69,
+          "score": 1.67
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": -13.67,
+          "score": 1.56
+        },
+        {
+          "symbol": "SFL",
+          "return": -11.74,
+          "score": 1.55
+        },
+        {
+          "symbol": "VIPIND",
+          "return": 7.95,
+          "score": 1.55
+        },
+        {
+          "symbol": "VMART",
+          "return": 0.58,
+          "score": 1.51
+        },
+        {
+          "symbol": "CARBORUNIV",
+          "return": -6.64,
+          "score": 1.5
+        },
+        {
+          "symbol": "CUB",
+          "return": -3.38,
+          "score": 1.49
+        },
+        {
+          "symbol": "JKPAPER",
+          "return": 20.61,
+          "score": 1.39
+        },
+        {
+          "symbol": "DCMSHRIRAM",
+          "return": -5.95,
+          "score": 1.35
+        }
+      ]
+    },
+    {
+      "month": "2018-09",
+      "portfolio_return": -17.21,
+      "benchmark_return": -6.42,
+      "holdings": [
+        {
+          "symbol": "VIPIND",
+          "return": -34.31,
+          "score": 3.3
+        },
+        {
+          "symbol": "COFORGE",
+          "return": -22.47,
+          "score": 2.86
+        },
+        {
+          "symbol": "VMART",
+          "return": -21.67,
+          "score": 2.73
+        },
+        {
+          "symbol": "RELIANCE",
+          "return": 1.04,
+          "score": 2.73
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": -17.55,
+          "score": 2.36
+        },
+        {
+          "symbol": "GARFIBRES",
+          "return": -15.1,
+          "score": 2.32
+        },
+        {
+          "symbol": "RELAXO",
+          "return": -13.64,
+          "score": 2.13
+        },
+        {
+          "symbol": "SUNTECK",
+          "return": -20.46,
+          "score": 2.03
+        },
+        {
+          "symbol": "TECHM",
+          "return": -2.93,
+          "score": 1.77
+        },
+        {
+          "symbol": "CUB",
+          "return": -12.61,
+          "score": 1.75
+        },
+        {
+          "symbol": "BALKRISIND",
+          "return": -24.83,
+          "score": 1.61
+        },
+        {
+          "symbol": "LUMAXTECH",
+          "return": -20.51,
+          "score": 1.47
+        },
+        {
+          "symbol": "BBTC",
+          "return": -30.05,
+          "score": 1.45
+        },
+        {
+          "symbol": "PGIL",
+          "return": -14.27,
+          "score": 1.41
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": -8.84,
+          "score": 1.38
+        }
+      ]
+    },
+    {
+      "month": "2018-08",
+      "portfolio_return": 7.58,
+      "benchmark_return": 2.85,
+      "holdings": [
+        {
+          "symbol": "RELIANCE",
+          "return": 4.31,
+          "score": 2.81
+        },
+        {
+          "symbol": "VIPIND",
+          "return": 28.67,
+          "score": 2.76
+        },
+        {
+          "symbol": "COFORGE",
+          "return": 14.82,
+          "score": 2.58
+        },
+        {
+          "symbol": "RELAXO",
+          "return": 2.9,
+          "score": 2.55
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": 15.58,
+          "score": 2.25
+        },
+        {
+          "symbol": "VMART",
+          "return": 30.23,
+          "score": 2.24
+        },
+        {
+          "symbol": "TECHM",
+          "return": 11.89,
+          "score": 1.99
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "return": -1.35,
+          "score": 1.85
+        },
+        {
+          "symbol": "GARFIBRES",
+          "return": 9.53,
+          "score": 1.78
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": 5.58,
+          "score": 1.57
+        },
+        {
+          "symbol": "LUXIND",
+          "return": -7.96,
+          "score": 1.33
+        },
+        {
+          "symbol": "KSCL",
+          "return": 4.85,
+          "score": 1.32
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": 11.29,
+          "score": 1.29
+        },
+        {
+          "symbol": "BAJAJELEC",
+          "return": -7.85,
+          "score": 1.27
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": -8.8,
+          "score": 1.26
+        }
+      ]
+    },
+    {
+      "month": "2018-07",
+      "portfolio_return": 3.54,
+      "benchmark_return": 5.99,
+      "holdings": [
+        {
+          "symbol": "KOTAKBANK",
+          "return": -3.11,
+          "score": 3.05
+        },
+        {
+          "symbol": "COFORGE",
+          "return": 10.54,
+          "score": 2.75
+        },
+        {
+          "symbol": "VMART",
+          "return": -2.55,
+          "score": 2.68
+        },
+        {
+          "symbol": "VIPIND",
+          "return": 12.99,
+          "score": 2.34
+        },
+        {
+          "symbol": "LUXIND",
+          "return": -1.19,
+          "score": 2.11
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": 8.64,
+          "score": 2.1
+        },
+        {
+          "symbol": "TECHM",
+          "return": 5.81,
+          "score": 2.0
+        },
+        {
+          "symbol": "LMW",
+          "return": -2.31,
+          "score": 1.95
+        },
+        {
+          "symbol": "CYIENT",
+          "return": -8.29,
+          "score": 1.8
+        },
+        {
+          "symbol": "MAHSCOOTER",
+          "return": 4.32,
+          "score": 1.45
+        },
+        {
+          "symbol": "RELIANCE",
+          "return": 21.97,
+          "score": 1.41
+        },
+        {
+          "symbol": "POWERMECH",
+          "return": 3.11,
+          "score": 1.35
+        },
+        {
+          "symbol": "CHOLAFIN",
+          "return": -5.57,
+          "score": 1.31
+        },
+        {
+          "symbol": "GARFIBRES",
+          "return": 10.85,
+          "score": 1.29
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "return": -2.08,
+          "score": 1.24
+        }
+      ]
+    },
+    {
+      "month": "2018-06",
+      "portfolio_return": -3.67,
+      "benchmark_return": -0.2,
+      "holdings": [
+        {
+          "symbol": "VMART",
+          "return": 4.08,
+          "score": 3.14
+        },
+        {
+          "symbol": "COFORGE",
+          "return": -2.11,
+          "score": 2.81
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "return": 1.97,
+          "score": 2.54
+        },
+        {
+          "symbol": "LMW",
+          "return": -4.88,
+          "score": 2.49
+        },
+        {
+          "symbol": "TECHM",
+          "return": -7.94,
+          "score": 2.1
+        },
+        {
+          "symbol": "LUXIND",
+          "return": 5.88,
+          "score": 1.79
+        },
+        {
+          "symbol": "VIPIND",
+          "return": 0.57,
+          "score": 1.66
+        },
+        {
+          "symbol": "JAMNAAUTO",
+          "return": -8.55,
+          "score": 1.65
+        },
+        {
+          "symbol": "CYIENT",
+          "return": 3.37,
+          "score": 1.48
+        },
+        {
+          "symbol": "EDELWEISS",
+          "return": -7.97,
+          "score": 1.39
+        },
+        {
+          "symbol": "WELENT",
+          "return": -12.07,
+          "score": 1.38
+        },
+        {
+          "symbol": "THOMASCOOK",
+          "return": -4.5,
+          "score": 1.35
+        },
+        {
+          "symbol": "RELAXO",
+          "return": -3.81,
+          "score": 1.35
+        },
+        {
+          "symbol": "CUB",
+          "return": -5.77,
+          "score": 1.26
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": -13.25,
+          "score": 1.22
+        }
+      ]
+    },
+    {
+      "month": "2018-05",
+      "portfolio_return": -10.39,
+      "benchmark_return": -0.03,
+      "holdings": [
+        {
+          "symbol": "COFORGE",
+          "return": -3.69,
+          "score": 2.68
+        },
+        {
+          "symbol": "LUXIND",
+          "return": -9.35,
+          "score": 2.58
+        },
+        {
+          "symbol": "CHOLAFIN",
+          "return": -12.08,
+          "score": 2.28
+        },
+        {
+          "symbol": "LMW",
+          "return": -3.71,
+          "score": 2.26
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": -11.93,
+          "score": 2.02
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": -20.15,
+          "score": 1.84
+        },
+        {
+          "symbol": "POWERMECH",
+          "return": -6.33,
+          "score": 1.84
+        },
+        {
+          "symbol": "JAMNAAUTO",
+          "return": -5.96,
+          "score": 1.62
+        },
+        {
+          "symbol": "GRAVITA",
+          "return": -18.12,
+          "score": 1.62
+        },
+        {
+          "symbol": "BAJAJELEC",
+          "return": -18.55,
+          "score": 1.61
+        },
+        {
+          "symbol": "VMART",
+          "return": 15.52,
+          "score": 1.59
+        },
+        {
+          "symbol": "DBL",
+          "return": -28.84,
+          "score": 1.58
+        },
+        {
+          "symbol": "BALKRISIND",
+          "return": -11.46,
+          "score": 1.54
+        },
+        {
+          "symbol": "BBL",
+          "return": -22.69,
+          "score": 1.52
+        },
+        {
+          "symbol": "VIPIND",
+          "return": 1.55,
+          "score": 1.34
+        }
+      ]
+    },
+    {
+      "month": "2018-04",
+      "portfolio_return": 13.19,
+      "benchmark_return": 6.19,
+      "holdings": [
+        {
+          "symbol": "COFORGE",
+          "return": 41.72,
+          "score": 2.46
+        },
+        {
+          "symbol": "LUXIND",
+          "return": 15.8,
+          "score": 2.27
+        },
+        {
+          "symbol": "RAIN",
+          "return": -15.42,
+          "score": 2.25
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": -0.9,
+          "score": 1.98
+        },
+        {
+          "symbol": "TECHM",
+          "return": 4.99,
+          "score": 1.87
+        },
+        {
+          "symbol": "DBL",
+          "return": 14.59,
+          "score": 1.85
+        },
+        {
+          "symbol": "VMART",
+          "return": 8.91,
+          "score": 1.79
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": 12.99,
+          "score": 1.78
+        },
+        {
+          "symbol": "CYIENT",
+          "return": 9.51,
+          "score": 1.65
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": 28.6,
+          "score": 1.62
+        },
+        {
+          "symbol": "LMW",
+          "return": 21.0,
+          "score": 1.52
+        },
+        {
+          "symbol": "POWERMECH",
+          "return": 20.31,
+          "score": 1.5
+        },
+        {
+          "symbol": "SUNTECK",
+          "return": 0.83,
+          "score": 1.46
+        },
+        {
+          "symbol": "BAJAJELEC",
+          "return": 16.11,
+          "score": 1.46
+        },
+        {
+          "symbol": "CHOLAFIN",
+          "return": 18.79,
+          "score": 1.37
+        }
+      ]
+    },
+    {
+      "month": "2018-03",
+      "portfolio_return": -6.92,
+      "benchmark_return": -3.61,
+      "holdings": [
+        {
+          "symbol": "RAIN",
+          "return": -1.92,
+          "score": 2.35
+        },
+        {
+          "symbol": "ZYDUSWELL",
+          "return": -7.21,
+          "score": 2.18
+        },
+        {
+          "symbol": "LUXIND",
+          "return": -7.28,
+          "score": 2.14
+        },
+        {
+          "symbol": "FDC",
+          "return": -12.76,
+          "score": 1.93
+        },
+        {
+          "symbol": "IFBIND",
+          "return": -20.13,
+          "score": 1.85
+        },
+        {
+          "symbol": "COFORGE",
+          "return": 3.48,
+          "score": 1.76
+        },
+        {
+          "symbol": "LUMAXTECH",
+          "return": -4.87,
+          "score": 1.72
+        },
+        {
+          "symbol": "POWERMECH",
+          "return": -10.86,
+          "score": 1.64
+        },
+        {
+          "symbol": "STLTECH",
+          "return": -12.97,
+          "score": 1.52
+        },
+        {
+          "symbol": "BBL",
+          "return": -8.67,
+          "score": 1.46
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": 0.09,
+          "score": 1.46
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "return": -4.01,
+          "score": 1.43
+        },
+        {
+          "symbol": "SUNTECK",
+          "return": 6.13,
+          "score": 1.42
+        },
+        {
+          "symbol": "SUNFLAG",
+          "return": -22.69,
+          "score": 1.35
+        },
+        {
+          "symbol": "AHLUCONT",
+          "return": -0.21,
+          "score": 1.29
+        }
+      ]
+    },
+    {
+      "month": "2018-02",
+      "portfolio_return": -1.67,
+      "benchmark_return": -4.85,
+      "holdings": [
+        {
+          "symbol": "RAIN",
+          "return": -0.21,
+          "score": 3.11
+        },
+        {
+          "symbol": "LUXIND",
+          "return": 4.08,
+          "score": 2.13
+        },
+        {
+          "symbol": "IFBIND",
+          "return": 13.1,
+          "score": 2.03
+        },
+        {
+          "symbol": "PURVA",
+          "return": -3.3,
+          "score": 1.97
+        },
+        {
+          "symbol": "SUNTECK",
+          "return": -5.82,
+          "score": 1.92
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": -6.41,
+          "score": 1.72
+        },
+        {
+          "symbol": "THANGAMAYL",
+          "return": -11.32,
+          "score": 1.61
+        },
+        {
+          "symbol": "GRAVITA",
+          "return": -7.01,
+          "score": 1.6
+        },
+        {
+          "symbol": "COFORGE",
+          "return": -1.38,
+          "score": 1.59
+        },
+        {
+          "symbol": "DBL",
+          "return": 2.96,
+          "score": 1.57
+        },
+        {
+          "symbol": "VIPIND",
+          "return": -1.4,
+          "score": 1.56
+        },
+        {
+          "symbol": "BALKRISIND",
+          "return": -4.84,
+          "score": 1.51
+        },
+        {
+          "symbol": "TECHM",
+          "return": 0.02,
+          "score": 1.33
+        },
+        {
+          "symbol": "STLTECH",
+          "return": -0.95,
+          "score": 1.25
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": -2.53,
+          "score": 1.24
+        }
+      ]
+    },
+    {
+      "month": "2018-01",
+      "portfolio_return": -7.32,
+      "benchmark_return": 4.72,
+      "holdings": [
+        {
+          "symbol": "RAIN",
+          "return": 2.78,
+          "score": 3.67
+        },
+        {
+          "symbol": "ZENTEC",
+          "return": -19.81,
+          "score": 2.95
+        },
+        {
+          "symbol": "PURVA",
+          "return": -9.33,
+          "score": 2.61
+        },
+        {
+          "symbol": "IFBIND",
+          "return": -6.01,
+          "score": 2.55
+        },
+        {
+          "symbol": "DBL",
+          "return": -8.48,
+          "score": 2.43
+        },
+        {
+          "symbol": "THANGAMAYL",
+          "return": -7.41,
+          "score": 2.02
+        },
+        {
+          "symbol": "BBTC",
+          "return": -18.27,
+          "score": 1.82
+        },
+        {
+          "symbol": "SUNTECK",
+          "return": 0.67,
+          "score": 1.49
+        },
+        {
+          "symbol": "VIPIND",
+          "return": -3.23,
+          "score": 1.36
+        },
+        {
+          "symbol": "JINDWORLD",
+          "return": 13.05,
+          "score": 1.3
+        },
+        {
+          "symbol": "GRAVITA",
+          "return": 3.52,
+          "score": 1.25
+        },
+        {
+          "symbol": "V2RETAIL",
+          "return": -9.99,
+          "score": 1.22
+        },
+        {
+          "symbol": "DCMSHRIRAM",
+          "return": 1.84,
+          "score": 1.16
+        },
+        {
+          "symbol": "JAMNAAUTO",
+          "return": -10.74,
+          "score": 1.08
+        },
+        {
+          "symbol": "JAIBALAJI",
+          "return": -38.33,
+          "score": 1.06
+        }
+      ]
+    }
+  ],
+  "current_performance": [
+    {
+      "month": "2026-12",
+      "portfolio_return": 1.99,
+      "benchmark_return": -4.12,
+      "holdings": [
+        {
+          "symbol": "LAURUSLABS",
+          "return": 2.24,
+          "score": 4.05
+        },
+        {
+          "symbol": "DIVISLAB",
+          "return": 9.31,
+          "score": 3.84
+        },
+        {
+          "symbol": "ATHERENERG",
+          "return": 4.85,
+          "score": 3.28
+        },
+        {
+          "symbol": "STLTECH",
+          "return": -9.32,
+          "score": 2.91
+        },
+        {
+          "symbol": "WELSPUNLIV",
+          "return": -5.99,
+          "score": 2.9
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "return": 1.02,
+          "score": 2.84
+        },
+        {
+          "symbol": "SANSERA",
+          "return": 13.15,
+          "score": 2.81
+        },
+        {
+          "symbol": "GREAVESCOT",
+          "return": 5.87,
+          "score": 2.66
+        },
+        {
+          "symbol": "THELEELA",
+          "return": 7.21,
+          "score": 2.62
+        },
+        {
+          "symbol": "PVRINOX",
+          "return": -1.75,
+          "score": 2.51
+        },
+        {
+          "symbol": "SAILIFE",
+          "return": 22.02,
+          "score": 2.49
+        },
+        {
+          "symbol": "ICIL",
+          "return": 3.87,
+          "score": 2.32
+        },
+        {
+          "symbol": "NEOGEN",
+          "return": -14.95,
+          "score": 2.3
+        },
+        {
+          "symbol": "GLAND",
+          "return": -2.82,
+          "score": 2.3
+        },
+        {
+          "symbol": "SHYAMMETL",
+          "return": -4.91,
+          "score": 2.26
+        }
+      ]
+    },
+    {
+      "month": "2026-11",
+      "portfolio_return": 3.35,
+      "benchmark_return": 13.44,
+      "holdings": [
+        {
+          "symbol": "STLTECH",
+          "return": -17.91,
+          "score": 5.78
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": 6.97,
+          "score": 4.77
+        },
+        {
+          "symbol": "SHILPAMED",
+          "return": -6.91,
+          "score": 4.18
+        },
+        {
+          "symbol": "WELCORP",
+          "return": -0.9,
+          "score": 3.11
+        },
+        {
+          "symbol": "HFCL",
+          "return": -17.74,
+          "score": 3.06
+        },
+        {
+          "symbol": "ATHERENERG",
+          "return": 13.29,
+          "score": 2.94
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": -1.25,
+          "score": 2.89
+        },
+        {
+          "symbol": "DIVISLAB",
+          "return": 22.81,
+          "score": 2.89
+        },
+        {
+          "symbol": "SANSERA",
+          "return": 20.24,
+          "score": 2.86
+        },
+        {
+          "symbol": "SONACOMS",
+          "return": 2.1,
+          "score": 2.58
+        },
+        {
+          "symbol": "GLAND",
+          "return": 12.04,
+          "score": 2.54
+        },
+        {
+          "symbol": "THELEELA",
+          "return": 11.43,
+          "score": 2.49
+        },
+        {
+          "symbol": "DIACABS",
+          "return": 3.69,
+          "score": 2.39
+        },
+        {
+          "symbol": "ALIVUS",
+          "return": 0.96,
+          "score": 2.37
+        },
+        {
+          "symbol": "ACUTAAS",
+          "return": 1.36,
+          "score": 2.31
+        }
+      ]
+    },
+    {
+      "month": "2026-10",
+      "portfolio_return": -5.04,
+      "benchmark_return": 1.91,
+      "holdings": [
+        {
+          "symbol": "STLTECH",
+          "return": -13.7,
+          "score": 6.19
+        },
+        {
+          "symbol": "WELCORP",
+          "return": -13.53,
+          "score": 4.9
+        },
+        {
+          "symbol": "SHILPAMED",
+          "return": -8.47,
+          "score": 4.22
+        },
+        {
+          "symbol": "CYIENTDLM",
+          "return": -17.29,
+          "score": 4.06
+        },
+        {
+          "symbol": "DIACABS",
+          "return": -2.99,
+          "score": 3.33
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": 21.88,
+          "score": 3.24
+        },
+        {
+          "symbol": "SANSERA",
+          "return": -7.92,
+          "score": 3.23
+        },
+        {
+          "symbol": "GMMPFAUDLR",
+          "return": -17.04,
+          "score": 2.98
+        },
+        {
+          "symbol": "HFCL",
+          "return": -2.97,
+          "score": 2.9
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": 8.94,
+          "score": 2.84
+        },
+        {
+          "symbol": "DIVISLAB",
+          "return": 5.42,
+          "score": 2.71
+        },
+        {
+          "symbol": "SONACOMS",
+          "return": 7.55,
+          "score": 2.28
+        },
+        {
+          "symbol": "MTARTECH",
+          "return": -16.47,
+          "score": 2.18
+        },
+        {
+          "symbol": "SYRMA",
+          "return": -8.84,
+          "score": 2.16
+        },
+        {
+          "symbol": "AKUMS",
+          "return": -10.22,
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "month": "2026-09",
+      "portfolio_return": 1.18,
+      "benchmark_return": -6.06,
+      "holdings": [
+        {
+          "symbol": "STLTECH",
+          "return": 23.29,
+          "score": 4.92
+        },
+        {
+          "symbol": "WELCORP",
+          "return": 13.3,
+          "score": 4.56
+        },
+        {
+          "symbol": "SHILPAMED",
+          "return": 10.23,
+          "score": 4.01
+        },
+        {
+          "symbol": "HFCL",
+          "return": -9.91,
+          "score": 3.74
+        },
+        {
+          "symbol": "ATHERENERG",
+          "return": -15.88,
+          "score": 3.43
+        },
+        {
+          "symbol": "DIACABS",
+          "return": 1.66,
+          "score": 3.11
+        },
+        {
+          "symbol": "CYIENTDLM",
+          "return": 8.05,
+          "score": 3.11
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": 4.82,
+          "score": 2.95
+        },
+        {
+          "symbol": "RRKABEL",
+          "return": -14.41,
+          "score": 2.69
+        },
+        {
+          "symbol": "SANSERA",
+          "return": 11.08,
+          "score": 2.54
+        },
+        {
+          "symbol": "AVALON",
+          "return": -3.1,
+          "score": 2.54
+        },
+        {
+          "symbol": "DIVISLAB",
+          "return": 0.43,
+          "score": 2.52
+        },
+        {
+          "symbol": "QUESS",
+          "return": -12.32,
+          "score": 2.5
+        },
+        {
+          "symbol": "SKYGOLD",
+          "return": 0.43,
+          "score": 2.41
+        },
+        {
+          "symbol": "AETHER",
+          "return": -0.04,
+          "score": 2.4
+        }
+      ]
+    },
+    {
+      "month": "2026-08",
+      "portfolio_return": 18.22,
+      "benchmark_return": -1.24,
+      "holdings": [
+        {
+          "symbol": "STLTECH",
+          "return": 24.54,
+          "score": 6.35
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": 5.16,
+          "score": 3.62
+        },
+        {
+          "symbol": "HFCL",
+          "return": 26.47,
+          "score": 3.61
+        },
+        {
+          "symbol": "DIACABS",
+          "return": 7.86,
+          "score": 3.33
+        },
+        {
+          "symbol": "ATHERENERG",
+          "return": 35.36,
+          "score": 2.77
+        },
+        {
+          "symbol": "RRKABEL",
+          "return": 11.18,
+          "score": 2.65
+        },
+        {
+          "symbol": "SANSERA",
+          "return": 18.95,
+          "score": 2.62
+        },
+        {
+          "symbol": "WELCORP",
+          "return": 43.0,
+          "score": 2.56
+        },
+        {
+          "symbol": "ASTRAMICRO",
+          "return": -11.29,
+          "score": 2.53
+        },
+        {
+          "symbol": "AVALON",
+          "return": 30.83,
+          "score": 2.39
+        },
+        {
+          "symbol": "AEGISLOG",
+          "return": -1.7,
+          "score": 2.38
+        },
+        {
+          "symbol": "GRWRHITECH",
+          "return": -0.73,
+          "score": 2.38
+        },
+        {
+          "symbol": "SHILPAMED",
+          "return": 54.08,
+          "score": 2.31
+        },
+        {
+          "symbol": "CYIENTDLM",
+          "return": 25.45,
+          "score": 2.14
+        },
+        {
+          "symbol": "SYRMA",
+          "return": 4.13,
+          "score": 2.11
+        }
+      ]
+    },
+    {
+      "month": "2026-07",
+      "portfolio_return": -3.79,
+      "benchmark_return": 2.17,
+      "holdings": [
+        {
+          "symbol": "STLTECH",
+          "return": -8.68,
+          "score": 7.58
+        },
+        {
+          "symbol": "HFCL",
+          "return": -9.38,
+          "score": 5.24
+        },
+        {
+          "symbol": "MTARTECH",
+          "return": -26.3,
+          "score": 4.41
+        },
+        {
+          "symbol": "ACUTAAS",
+          "return": -12.41,
+          "score": 2.83
+        },
+        {
+          "symbol": "WELCORP",
+          "return": 7.88,
+          "score": 2.79
+        },
+        {
+          "symbol": "THANGAMAYL",
+          "return": -18.88,
+          "score": 2.77
+        },
+        {
+          "symbol": "KIRLOSENG",
+          "return": -7.83,
+          "score": 2.64
+        },
+        {
+          "symbol": "SYRMA",
+          "return": -2.74,
+          "score": 2.6
+        },
+        {
+          "symbol": "SANSERA",
+          "return": 4.43,
+          "score": 2.41
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": 19.1,
+          "score": 2.39
+        },
+        {
+          "symbol": "ASTRAMICRO",
+          "return": 4.94,
+          "score": 2.38
+        },
+        {
+          "symbol": "ATHERENERG",
+          "return": 10.46,
+          "score": 2.36
+        },
+        {
+          "symbol": "KIRLPNU",
+          "return": -24.56,
+          "score": 2.32
+        },
+        {
+          "symbol": "AVALON",
+          "return": -0.39,
+          "score": 2.26
+        },
+        {
+          "symbol": "RRKABEL",
+          "return": 7.55,
+          "score": 2.18
+        }
+      ]
+    },
+    {
+      "month": "2026-06",
+      "portfolio_return": 3.33,
+      "benchmark_return": 1.35,
+      "holdings": [
+        {
+          "symbol": "STLTECH",
+          "return": 8.94,
+          "score": 8.47
+        },
+        {
+          "symbol": "MTARTECH",
+          "return": -3.42,
+          "score": 5.65
+        },
+        {
+          "symbol": "HFCL",
+          "return": 18.25,
+          "score": 4.64
+        },
+        {
+          "symbol": "TDPOWERSYS",
+          "return": -6.1,
+          "score": 2.66
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "return": -8.67,
+          "score": 2.64
+        },
+        {
+          "symbol": "WELCORP",
+          "return": 10.27,
+          "score": 2.59
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": 10.57,
+          "score": 2.51
+        },
+        {
+          "symbol": "THERMAX",
+          "return": 3.55,
+          "score": 2.51
+        },
+        {
+          "symbol": "GVT&D",
+          "return": -3.06,
+          "score": 2.48
+        },
+        {
+          "symbol": "POWERINDIA",
+          "return": -9.77,
+          "score": 2.37
+        },
+        {
+          "symbol": "KIRLOSENG",
+          "return": 22.47,
+          "score": 2.31
+        },
+        {
+          "symbol": "NATIONALUM",
+          "return": -20.18,
+          "score": 2.23
+        },
+        {
+          "symbol": "BHEL",
+          "return": -0.7,
+          "score": 2.2
+        },
+        {
+          "symbol": "ATHERENERG",
+          "return": 17.58,
+          "score": 2.18
+        },
+        {
+          "symbol": "SANSERA",
+          "return": 10.25,
+          "score": 2.07
+        }
+      ]
+    },
+    {
+      "month": "2026-05",
+      "portfolio_return": 12.25,
+      "benchmark_return": -1.87,
+      "holdings": [
+        {
+          "symbol": "MTARTECH",
+          "return": 17.6,
+          "score": 6.1
+        },
+        {
+          "symbol": "STLTECH",
+          "return": 77.62,
+          "score": 5.22
+        },
+        {
+          "symbol": "TDPOWERSYS",
+          "return": 14.39,
+          "score": 3.24
+        },
+        {
+          "symbol": "POWERINDIA",
+          "return": 13.47,
+          "score": 2.95
+        },
+        {
+          "symbol": "SANSERA",
+          "return": 13.76,
+          "score": 2.89
+        },
+        {
+          "symbol": "GVT&D",
+          "return": 14.41,
+          "score": 2.78
+        },
+        {
+          "symbol": "KRN",
+          "return": -15.14,
+          "score": 2.66
+        },
+        {
+          "symbol": "SCHNEIDER",
+          "return": 4.87,
+          "score": 2.62
+        },
+        {
+          "symbol": "KIRLOSENG",
+          "return": 13.34,
+          "score": 2.57
+        },
+        {
+          "symbol": "GESHIP",
+          "return": -10.76,
+          "score": 2.5
+        },
+        {
+          "symbol": "VOLTAMP",
+          "return": -20.19,
+          "score": 2.48
+        },
+        {
+          "symbol": "HFCL",
+          "return": 47.07,
+          "score": 2.26
+        },
+        {
+          "symbol": "ABB",
+          "return": -0.22,
+          "score": 2.25
+        },
+        {
+          "symbol": "WELCORP",
+          "return": 7.15,
+          "score": 2.24
+        },
+        {
+          "symbol": "NATIONALUM",
+          "return": 6.38,
+          "score": 2.24
+        }
+      ]
+    },
+    {
+      "month": "2026-04",
+      "portfolio_return": 16.51,
+      "benchmark_return": 7.46,
+      "holdings": [
+        {
+          "symbol": "MTARTECH",
+          "return": 78.88,
+          "score": 3.92
+        },
+        {
+          "symbol": "NATIONALUM",
+          "return": 0.72,
+          "score": 3.42
+        },
+        {
+          "symbol": "MCX",
+          "return": 21.29,
+          "score": 2.82
+        },
+        {
+          "symbol": "SANSERA",
+          "return": 15.83,
+          "score": 2.71
+        },
+        {
+          "symbol": "GESHIP",
+          "return": 8.82,
+          "score": 2.71
+        },
+        {
+          "symbol": "GVT&D",
+          "return": 18.75,
+          "score": 2.58
+        },
+        {
+          "symbol": "TDPOWERSYS",
+          "return": 32.49,
+          "score": 2.57
+        },
+        {
+          "symbol": "POWERINDIA",
+          "return": 32.92,
+          "score": 2.46
+        },
+        {
+          "symbol": "STLTECH",
+          "return": 58.49,
+          "score": 2.43
+        },
+        {
+          "symbol": "AETHER",
+          "return": 5.1,
+          "score": 2.4
+        },
+        {
+          "symbol": "AVANTIFEED",
+          "return": 14.12,
+          "score": 2.36
+        },
+        {
+          "symbol": "VEDL",
+          "return": -59.1,
+          "score": 2.26
+        },
+        {
+          "symbol": "BHARATFORG",
+          "return": 10.04,
+          "score": 2.25
+        },
+        {
+          "symbol": "THANGAMAYL",
+          "return": 11.44,
+          "score": 2.25
+        },
+        {
+          "symbol": "TORNTPHARM",
+          "return": -2.16,
+          "score": 2.25
+        }
+      ]
+    },
+    {
+      "month": "2026-03",
+      "portfolio_return": -12.38,
+      "benchmark_return": -11.31,
+      "holdings": [
+        {
+          "symbol": "MTARTECH",
+          "return": -5.51,
+          "score": 4.42
+        },
+        {
+          "symbol": "SBIN",
+          "return": -17.35,
+          "score": 3.24
+        },
+        {
+          "symbol": "ASHOKLEY",
+          "return": -22.95,
+          "score": 3.22
+        },
+        {
+          "symbol": "SANSERA",
+          "return": -5.7,
+          "score": 3.14
+        },
+        {
+          "symbol": "HINDCOPPER",
+          "return": -19.52,
+          "score": 2.92
+        },
+        {
+          "symbol": "BHARATFORG",
+          "return": -9.97,
+          "score": 2.72
+        },
+        {
+          "symbol": "KARURVYSYA",
+          "return": -8.13,
+          "score": 2.7
+        },
+        {
+          "symbol": "VEDL",
+          "return": -5.78,
+          "score": 2.62
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "return": -10.55,
+          "score": 2.58
+        },
+        {
+          "symbol": "SHRIRAMFIN",
+          "return": -16.47,
+          "score": 2.57
+        },
+        {
+          "symbol": "GVT&D",
+          "return": -0.41,
+          "score": 2.5
+        },
+        {
+          "symbol": "UNIONBANK",
+          "return": -15.81,
+          "score": 2.45
+        },
+        {
+          "symbol": "INDIANB",
+          "return": -11.91,
+          "score": 2.42
+        },
+        {
+          "symbol": "BANKINDIA",
+          "return": -19.65,
+          "score": 2.39
+        },
+        {
+          "symbol": "FORCEMOT",
+          "return": -16.0,
+          "score": 2.39
+        }
+      ]
+    },
+    {
+      "month": "2026-02",
+      "portfolio_return": 3.18,
+      "benchmark_return": -0.56,
+      "holdings": [
+        {
+          "symbol": "HINDCOPPER",
+          "return": -22.0,
+          "score": 5.28
+        },
+        {
+          "symbol": "NATIONALUM",
+          "return": 0.45,
+          "score": 4.11
+        },
+        {
+          "symbol": "ASHOKLEY",
+          "return": 9.43,
+          "score": 3.85
+        },
+        {
+          "symbol": "MCX",
+          "return": 6.23,
+          "score": 3.08
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "return": 3.92,
+          "score": 3.01
+        },
+        {
+          "symbol": "SHRIRAMFIN",
+          "return": 5.31,
+          "score": 2.99
+        },
+        {
+          "symbol": "VEDL",
+          "return": -4.85,
+          "score": 2.94
+        },
+        {
+          "symbol": "SBIN",
+          "return": 12.94,
+          "score": 2.87
+        },
+        {
+          "symbol": "HINDALCO",
+          "return": 0.51,
+          "score": 2.76
+        },
+        {
+          "symbol": "CUB",
+          "return": -0.37,
+          "score": 2.61
+        },
+        {
+          "symbol": "THANGAMAYL",
+          "return": 14.43,
+          "score": 2.47
+        },
+        {
+          "symbol": "MUTHOOTFIN",
+          "return": -9.36,
+          "score": 2.41
+        },
+        {
+          "symbol": "MTARTECH",
+          "return": 38.83,
+          "score": 2.4
+        },
+        {
+          "symbol": "UJJIVANSFB",
+          "return": -7.03,
+          "score": 2.38
+        },
+        {
+          "symbol": "JKTYRE",
+          "return": -0.75,
+          "score": 2.32
+        }
+      ]
+    },
+    {
+      "month": "2026-01",
+      "portfolio_return": 1.13,
+      "benchmark_return": -3.1,
+      "holdings": [
+        {
+          "symbol": "LTF",
+          "return": -9.37,
+          "score": 3.42
+        },
+        {
+          "symbol": "HINDCOPPER",
+          "return": 31.52,
+          "score": 3.34
+        },
+        {
+          "symbol": "M&MFIN",
+          "return": -6.7,
+          "score": 3.11
+        },
+        {
+          "symbol": "SHRIRAMFIN",
+          "return": 2.39,
+          "score": 3.06
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "return": 7.51,
+          "score": 2.67
+        },
+        {
+          "symbol": "NATIONALUM",
+          "return": 22.17,
+          "score": 2.66
+        },
+        {
+          "symbol": "ASHOKLEY",
+          "return": 9.77,
+          "score": 2.64
+        },
+        {
+          "symbol": "CUB",
+          "return": 4.3,
+          "score": 2.61
+        },
+        {
+          "symbol": "ABCAPITAL",
+          "return": -5.0,
+          "score": 2.51
+        },
+        {
+          "symbol": "FORCEMOT",
+          "return": -7.25,
+          "score": 2.48
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": -12.91,
+          "score": 2.45
+        },
+        {
+          "symbol": "IMFA",
+          "return": -22.07,
+          "score": 2.43
+        },
+        {
+          "symbol": "THANGAMAYL",
+          "return": 3.08,
+          "score": 2.43
+        },
+        {
+          "symbol": "MUTHOOTFIN",
+          "return": 0.74,
+          "score": 2.36
+        },
+        {
+          "symbol": "AUBANK",
+          "return": -1.22,
+          "score": 2.35
+        }
+      ]
+    }
+  ]
+}

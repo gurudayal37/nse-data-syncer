@@ -6,7 +6,7 @@ import { FnoTag } from '@/components/Fno'
 // holds next month, ranked on the latest close (web/src/data/strategy_picks.json, written
 // daily by scripts/generate_strategy_picks.py).
 
-type PicksKey = 'momentum' | 'simple_momentum_high_cap' | 'simple_momentum_nifty' | 'quick_momentum'
+type PicksKey = 'momentum' | 'simple_momentum_high_cap' | 'simple_momentum_nifty' | 'momentum_nifty' | 'quick_momentum'
 
 // none: no stop. circuit: GTT just inside the circuit limit (Momentum + Circuit Stop).
 // close10: close 10% below entry sells at the next open, with a GTT at -15% for gaps.
@@ -143,7 +143,7 @@ export default function CurrentSelection({ picksKey, stopRule = 'none' }: { pick
                     Returns are plain price returns; the score divides each by the stock&apos;s volatility.
                     On the last trading day of the month this is next month&apos;s portfolio: buy at the open on the first trading day.
                 </p>
-                {picksKey === 'simple_momentum_nifty' && picks.nifty_list && (
+                {(picksKey === 'simple_momentum_nifty' || picksKey === 'momentum_nifty') && picks.nifty_list && (
                     <p>Nifty Total Market list in force: {picks.nifty_list} (NSE&apos;s list is checked daily and saved whenever it changes).</p>
                 )}
                 {stopRule === 'circuit' && (

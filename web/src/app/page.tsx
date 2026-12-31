@@ -11,6 +11,7 @@ import GlobalSearch from '@/components/GlobalSearch'
 
 import momentumData from '@/data/backtest_results.json'
 import simpleMomentumData from '@/data/backtest_results_simple.json'
+import momentumNiftyData from '@/data/backtest_results_momentum_nifty.json'
 import simpleAllNiftyData from '@/data/backtest_results_simple_all_nifty.json'
 import weeklyMomentumData from '@/data/backtest_results_weekly.json'
 import simpleWeeklyData from '@/data/backtest_results_simple_weekly.json'
@@ -39,6 +40,14 @@ export default function HomePage() {
       bench: g(simpleMomentumData, 'backtest_metrics.return_metrics.benchmark_return') as number,
       sharpe: g(simpleMomentumData, 'backtest_metrics.risk_metrics.sharpe_ratio') as number,
       current: g(simpleMomentumData, 'current_metrics.return_metrics.net_return_after_fees') as number,
+    },
+    {
+      title: 'Momentum (Nifty)', subtitle: '3M + 6M + 1Y · Nifty TM', href: '/momentum-nifty-strategy',
+      dot: 'bg-lime-500', rebalancing: 'Monthly',
+      ret: g(momentumNiftyData, 'backtest_metrics.return_metrics.net_return_after_fees') as number,
+      bench: g(momentumNiftyData, 'backtest_metrics.return_metrics.benchmark_return') as number,
+      sharpe: g(momentumNiftyData, 'backtest_metrics.risk_metrics.sharpe_ratio') as number,
+      current: g(momentumNiftyData, 'current_metrics.return_metrics.net_return_after_fees') as number,
     },
     {
       title: 'Simple Momentum (High Cap)', subtitle: '>2000 Cr Market Cap', href: '/simple-momentum-all-nifty',

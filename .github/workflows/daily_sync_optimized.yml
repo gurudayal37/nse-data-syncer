@@ -317,8 +317,54 @@ jobs:
           commit_message: "Auto-update quick momentum 10pct stop strategy results [skip ci]"
           file_pattern: "web/src/data/backtest_results_quick_momentum_10pct_stop.json"
 
-  update-vcp-strategy:
+  update-momentum-nifty:
     needs: update-quick-momentum-10pct-stop
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run Momentum (Nifty) Strategy
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python scripts/backtest_momentum_nifty.py
+      - run: git pull origin main
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Auto-update momentum nifty strategy results [skip ci]"
+          file_pattern: "web/src/data/backtest_results_momentum_nifty.json"
+
+  update-momentum-nifty-10pct-stop:
+    needs: update-momentum-nifty
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run Momentum (Nifty) + 10% Stop Strategy
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python scripts/backtest_momentum_nifty_10pct_stop.py
+      - run: git pull origin main
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Auto-update momentum nifty 10pct stop strategy results [skip ci]"
+          file_pattern: "web/src/data/backtest_results_momentum_nifty_10pct_stop.json"
+
+  update-vcp-strategy:
+    needs: update-momentum-nifty-10pct-stop
     runs-on: ubuntu-latest
     permissions:
       contents: write
