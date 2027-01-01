@@ -46,45 +46,45 @@
   "current_metrics": {
     "time_metrics": {
       "start": "2026-01",
-      "end": "2026-12",
-      "period": "12 months (1.0 years)"
+      "end": "2027-01",
+      "period": "13 months (1.1 years)"
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 152479.51,
-      "total_fees_paid": 4712.86,
+      "end_value": 153882.32,
+      "total_fees_paid": 5264.74,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 52.48,
-      "benchmark_return": -3.13,
-      "expectancy": 3.94,
-      "net_return_after_fees": 47.77
+      "total_return": 53.88,
+      "benchmark_return": -3.26,
+      "expectancy": 3.7,
+      "net_return_after_fees": 48.62
     },
     "risk_metrics": {
       "max_drawdown": -12.0,
-      "max_drawdown_duration": 3,
-      "sharpe_ratio": 1.57,
-      "calmar_ratio": 4.37,
-      "omega_ratio": 3.08,
-      "sortino_ratio": 4.65
+      "max_drawdown_duration": 4,
+      "sharpe_ratio": 1.53,
+      "calmar_ratio": 4.07,
+      "omega_ratio": 3.12,
+      "sortino_ratio": 4.37
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
     },
     "trade_statistics": {
-      "total_trades": 12,
-      "total_closed_trades": 11,
+      "total_trades": 13,
+      "total_closed_trades": 12,
       "total_open_trades": 1,
-      "win_rate": 58.33,
+      "win_rate": 61.54,
       "best_trade": 20.95,
       "worst_trade": -9.16,
-      "avg_winning_trade": 10.0,
+      "avg_winning_trade": 8.86,
       "avg_losing_trade": -4.55,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1,
-      "profit_factor": 3.08,
-      "total_stock_transactions": 206
+      "profit_factor": 3.12,
+      "total_stock_transactions": 228
     }
   },
   "backtest_results": [
@@ -10842,6 +10842,118 @@
     }
   ],
   "current_performance": [
+    {
+      "month": "2027-01",
+      "portfolio_return": 0.92,
+      "benchmark_return": -0.14,
+      "holdings": [
+        {
+          "symbol": "NINSYS",
+          "return": 1.98,
+          "score": 3.93,
+          "entry_price": 1390.5,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "DIVISLAB",
+          "return": 0.13,
+          "score": 3.38,
+          "entry_price": 13080.0,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "SAILIFE",
+          "return": -3.18,
+          "score": 2.85,
+          "entry_price": 2186.3,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "SETL",
+          "return": 4.83,
+          "score": 2.68,
+          "entry_price": 502.95,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": 0.55,
+          "score": 2.67,
+          "entry_price": 2687.0,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "GLENMARK",
+          "return": 0.4,
+          "score": 2.66,
+          "entry_price": 3361.3,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "THELEELA",
+          "return": 1.03,
+          "score": 2.54,
+          "entry_price": 779.5,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "ATHERENERG",
+          "return": 0.3,
+          "score": 2.5,
+          "entry_price": 2097.7,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "SONACOMS",
+          "return": -0.84,
+          "score": 2.43,
+          "entry_price": 1034.0,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "SANSERA",
+          "return": -1.53,
+          "score": 2.36,
+          "entry_price": 5486.9,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "RUBICON",
+          "return": 1.08,
+          "score": 2.27,
+          "entry_price": 2128.6,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "KRISHANA",
+          "return": 0.67,
+          "score": 2.26,
+          "entry_price": 256.04,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "MBAPL",
+          "return": 2.11,
+          "score": 2.25,
+          "entry_price": 204.7,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "MENONBE",
+          "return": 3.12,
+          "score": 2.25,
+          "entry_price": 360.5,
+          "stop_triggered": false
+        },
+        {
+          "symbol": "SUDEEPPHRM",
+          "return": 3.18,
+          "score": 2.22,
+          "entry_price": 1549.0,
+          "stop_triggered": false
+        }
+      ]
+    },
     {
       "month": "2026-12",
       "portfolio_return": -4.55,
