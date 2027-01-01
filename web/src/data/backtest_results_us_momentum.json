@@ -46,42 +46,42 @@
   "current_metrics": {
     "time_metrics": {
       "start": "2026-01",
-      "end": "2026-12",
-      "period": "12 months (1.0 years)"
+      "end": "2027-01",
+      "period": "13 months (1.1 years)"
     },
     "capital_metrics": {
       "start_value": 100000,
       "end_value": 113529.87,
-      "total_fees_paid": 3889.11,
+      "total_fees_paid": 4325.81,
       "open_trade_pnl": 0
     },
     "return_metrics": {
       "total_return": 13.53,
       "benchmark_return": 6.3,
-      "expectancy": 1.97,
-      "net_return_after_fees": 9.64
+      "expectancy": 1.82,
+      "net_return_after_fees": 9.2
     },
     "risk_metrics": {
       "max_drawdown": -34.89,
-      "max_drawdown_duration": 6,
-      "sharpe_ratio": 0.53,
-      "calmar_ratio": 0.39,
+      "max_drawdown_duration": 7,
+      "sharpe_ratio": 0.51,
+      "calmar_ratio": 0.36,
       "omega_ratio": 1.45,
-      "sortino_ratio": 0.71
+      "sortino_ratio": 0.66
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
     },
     "trade_statistics": {
-      "total_trades": 12,
-      "win_rate": 58.33,
+      "total_trades": 13,
+      "win_rate": 53.85,
       "best_trade": 18.89,
       "worst_trade": -29.51,
       "avg_winning_trade": 10.91,
       "avg_losing_trade": -10.54,
       "profit_factor": 1.45,
-      "total_stock_transactions": 177,
-      "total_closed_trades": 11,
+      "total_stock_transactions": 199,
+      "total_closed_trades": 12,
       "total_open_trades": 1,
       "avg_winning_trade_duration": 1,
       "avg_losing_trade_duration": 1
@@ -7962,6 +7962,88 @@
     }
   ],
   "current_performance": [
+    {
+      "month": "2027-01",
+      "portfolio_return": 0.0,
+      "benchmark_return": 0.0,
+      "holdings": [
+        {
+          "symbol": "MRNA",
+          "return": 0.0,
+          "score": 3.34
+        },
+        {
+          "symbol": "S",
+          "return": 0.0,
+          "score": 2.99
+        },
+        {
+          "symbol": "APPN",
+          "return": 0.0,
+          "score": 2.43
+        },
+        {
+          "symbol": "SN",
+          "return": 0.0,
+          "score": 2.4
+        },
+        {
+          "symbol": "MSI",
+          "return": 0.0,
+          "score": 2.39
+        },
+        {
+          "symbol": "BAH",
+          "return": 0.0,
+          "score": 2.36
+        },
+        {
+          "symbol": "LH",
+          "return": 0.0,
+          "score": 2.33
+        },
+        {
+          "symbol": "REGN",
+          "return": 0.0,
+          "score": 2.27
+        },
+        {
+          "symbol": "RPRX",
+          "return": 0.0,
+          "score": 2.24
+        },
+        {
+          "symbol": "BOX",
+          "return": 0.0,
+          "score": 2.16
+        },
+        {
+          "symbol": "TAK",
+          "return": 0.0,
+          "score": 2.1
+        },
+        {
+          "symbol": "DGX",
+          "return": 0.0,
+          "score": 2.06
+        },
+        {
+          "symbol": "PSX",
+          "return": 0.0,
+          "score": 2.05
+        },
+        {
+          "symbol": "PANW",
+          "return": 0.0,
+          "score": 2.05
+        },
+        {
+          "symbol": "CBOE",
+          "return": 0.0,
+          "score": 2.02
+        }
+      ]
+    },
     {
       "month": "2026-12",
       "portfolio_return": -4.08,
