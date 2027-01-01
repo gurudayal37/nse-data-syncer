@@ -42,41 +42,41 @@
   "current_metrics": {
     "time_metrics": {
       "start": "2026-01",
-      "end": "2026-12",
-      "period": "12 months (1.0 years)"
+      "end": "2027-01",
+      "period": "13 months (1.1 years)"
     },
     "capital_metrics": {
       "start_value": 100000,
-      "end_value": 139382.58,
-      "total_fees_paid": 3076.2,
+      "end_value": 140149.18,
+      "total_fees_paid": 3358.42,
       "open_trade_pnl": 0
     },
     "return_metrics": {
-      "total_return": 39.38,
-      "benchmark_return": -3.13,
-      "expectancy": 3.25,
-      "net_return_after_fees": 36.31
+      "total_return": 40.15,
+      "benchmark_return": -3.26,
+      "expectancy": 3.04,
+      "net_return_after_fees": 36.79
     },
     "risk_metrics": {
       "max_drawdown": -9.91,
-      "max_drawdown_duration": 3,
-      "sharpe_ratio": 1.16,
-      "calmar_ratio": 3.98,
-      "omega_ratio": 2.25,
-      "sortino_ratio": 4.14
+      "max_drawdown_duration": 4,
+      "sharpe_ratio": 1.13,
+      "calmar_ratio": 3.69,
+      "omega_ratio": 2.26,
+      "sortino_ratio": 3.88
     },
     "exposure_metrics": {
       "max_gross_exposure": 100
     },
     "trade_statistics": {
-      "total_trades": 12,
-      "total_stock_transactions": 152,
-      "win_rate": 50.0,
+      "total_trades": 13,
+      "total_stock_transactions": 164,
+      "win_rate": 53.85,
       "best_trade": 21.8,
       "worst_trade": -8.84,
-      "avg_winning_trade": 11.71,
+      "avg_winning_trade": 10.12,
       "avg_losing_trade": -5.22,
-      "profit_factor": 2.25
+      "profit_factor": 2.26
     }
   },
   "backtest_results": [
@@ -15154,6 +15154,163 @@
     }
   ],
   "current_performance": [
+    {
+      "month": "2027-01",
+      "portfolio_return": 0.55,
+      "benchmark_return": -0.14,
+      "holdings": [
+        {
+          "symbol": "DIVISLAB",
+          "return": 0.13,
+          "score": 4.2,
+          "entry_price": 13080.0,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "SIGMAADV",
+          "return": -0.38,
+          "score": 3.97,
+          "entry_price": 925.45,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "KABRAEXTRU",
+          "return": -1.24,
+          "score": 3.95,
+          "entry_price": 756.5,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "MENONBE",
+          "return": 3.12,
+          "score": 3.45,
+          "entry_price": 360.5,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "NINSYS",
+          "return": 1.98,
+          "score": 3.45,
+          "entry_price": 1390.5,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "return": 0.55,
+          "score": 3.42,
+          "entry_price": 2687.0,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "TBZ",
+          "return": 4.27,
+          "score": 3.39,
+          "entry_price": 539.8,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "SPECTRUM",
+          "return": 0.17,
+          "score": 3.37,
+          "entry_price": 3907.3,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "SANSERA",
+          "return": -1.53,
+          "score": 3.34,
+          "entry_price": 5486.9,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "ATHERENERG",
+          "return": 0.3,
+          "score": 3.26,
+          "entry_price": 2097.7,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "SETL",
+          "return": 4.83,
+          "score": 3.24,
+          "entry_price": 502.95,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "MBAPL",
+          "return": 2.11,
+          "score": 3.2,
+          "entry_price": 204.7,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "SAILIFE",
+          "return": -3.18,
+          "score": 3.06,
+          "entry_price": 2186.3,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "RUBICON",
+          "return": 1.08,
+          "score": 2.98,
+          "entry_price": 2128.6,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        },
+        {
+          "symbol": "BLISSGVS",
+          "return": -4.03,
+          "score": 2.93,
+          "entry_price": 715.95,
+          "stop_triggered": false,
+          "stop_type": null,
+          "stop_date": null,
+          "exit_date": null
+        }
+      ]
+    },
     {
       "month": "2026-12",
       "portfolio_return": -2.64,
