@@ -9410,52 +9410,52 @@
         {
           "symbol": "MRNA",
           "return": 0.0,
-          "score": 4.8
+          "score": 4.93
         },
         {
           "symbol": "S",
           "return": 0.0,
-          "score": 3.33
+          "score": 3.4
         },
         {
           "symbol": "PSX",
           "return": 0.0,
-          "score": 3.1
+          "score": 3.14
         },
         {
           "symbol": "MPC",
           "return": 0.0,
-          "score": 2.99
+          "score": 3.09
         },
         {
           "symbol": "VLO",
           "return": 0.0,
-          "score": 2.81
+          "score": 2.91
         },
         {
           "symbol": "SN",
           "return": 0.0,
-          "score": 2.76
-        },
-        {
-          "symbol": "RPRX",
-          "return": 0.0,
-          "score": 2.7
+          "score": 2.73
         },
         {
           "symbol": "PANW",
           "return": 0.0,
-          "score": 2.56
+          "score": 2.65
+        },
+        {
+          "symbol": "RPRX",
+          "return": 0.0,
+          "score": 2.61
         },
         {
           "symbol": "APPN",
           "return": 0.0,
-          "score": 2.54
+          "score": 2.51
         },
         {
           "symbol": "LH",
           "return": 0.0,
-          "score": 2.46
+          "score": 2.49
         },
         {
           "symbol": "OKTA",
@@ -9463,24 +9463,24 @@
           "score": 2.46
         },
         {
-          "symbol": "MSI",
+          "symbol": "DGX",
           "return": 0.0,
-          "score": 2.4
+          "score": 2.45
         },
         {
           "symbol": "FTNT",
           "return": 0.0,
-          "score": 2.36
+          "score": 2.45
         },
         {
-          "symbol": "DGX",
+          "symbol": "RNG",
           "return": 0.0,
-          "score": 2.35
+          "score": 2.29
         },
         {
-          "symbol": "PAYC",
+          "symbol": "MSI",
           "return": 0.0,
-          "score": 2.32
+          "score": 2.28
         }
       ]
     },
