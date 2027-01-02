@@ -9410,37 +9410,32 @@
         {
           "symbol": "MRNA",
           "return": 0.0,
-          "score": 3.34
+          "score": 3.45
         },
         {
           "symbol": "S",
           "return": 0.0,
-          "score": 2.99
-        },
-        {
-          "symbol": "APPN",
-          "return": 0.0,
-          "score": 2.43
-        },
-        {
-          "symbol": "SN",
-          "return": 0.0,
-          "score": 2.4
-        },
-        {
-          "symbol": "MSI",
-          "return": 0.0,
-          "score": 2.39
-        },
-        {
-          "symbol": "BAH",
-          "return": 0.0,
-          "score": 2.36
+          "score": 2.98
         },
         {
           "symbol": "LH",
           "return": 0.0,
-          "score": 2.33
+          "score": 2.42
+        },
+        {
+          "symbol": "SN",
+          "return": 0.0,
+          "score": 2.37
+        },
+        {
+          "symbol": "APPN",
+          "return": 0.0,
+          "score": 2.3
+        },
+        {
+          "symbol": "MSI",
+          "return": 0.0,
+          "score": 2.27
         },
         {
           "symbol": "REGN",
@@ -9450,35 +9445,40 @@
         {
           "symbol": "RPRX",
           "return": 0.0,
+          "score": 2.25
+        },
+        {
+          "symbol": "BAH",
+          "return": 0.0,
           "score": 2.24
-        },
-        {
-          "symbol": "BOX",
-          "return": 0.0,
-          "score": 2.16
-        },
-        {
-          "symbol": "TAK",
-          "return": 0.0,
-          "score": 2.1
         },
         {
           "symbol": "DGX",
           "return": 0.0,
-          "score": 2.06
+          "score": 2.19
         },
         {
-          "symbol": "PSX",
+          "symbol": "BOX",
           "return": 0.0,
-          "score": 2.05
+          "score": 2.15
+        },
+        {
+          "symbol": "CBOE",
+          "return": 0.0,
+          "score": 2.14
         },
         {
           "symbol": "PANW",
           "return": 0.0,
-          "score": 2.05
+          "score": 2.13
         },
         {
-          "symbol": "CBOE",
+          "symbol": "TAK",
+          "return": 0.0,
+          "score": 2.11
+        },
+        {
+          "symbol": "PSX",
           "return": 0.0,
           "score": 2.02
         }
